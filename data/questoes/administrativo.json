@@ -3625,8 +3625,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00082",
@@ -3666,8 +3666,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00083",
@@ -3693,14 +3693,14 @@
       "Errado"
     ],
     "right": 1,
-    "comment": "Correto. A divergência interpretativa descrita no art. 1º, § 8º, não configura improbidade por si só.",
+    "comment": "A rejeição posterior de interpretação jurídica não implica automaticamente improbidade. A aplicação do art. 1º, § 8º, exige conferência dos efeitos da ADI 7.236 no STF; questão mantida pendente.",
     "optionComments": [
-      "Incorreto. A divergência interpretativa descrita no art. 1º, § 8º, não configura improbidade por si só.",
-      "Correto. A divergência interpretativa descrita no art. 1º, § 8º, não configura improbidade por si só."
+      "Incorreto. A rejeição posterior não implica automaticamente improbidade.",
+      "Correto quanto à ausência de automatismo; conferir os efeitos da ADI 7.236 antes da validação."
     ],
     "legalBasis": "Lei 8.429/1992, art. 1º, § 8º",
     "reference": "Lei 8.429/1992, art. 1º, § 8º",
-    "trap": "Correto. A divergência interpretativa descrita no art. 1º, § 8º, não configura improbidade por si só.",
+    "trap": "Não confundir divergência interpretativa com demonstração de dolo.",
     "sources": [
       {
         "title": "Lei 8.429/1992, art. 1º, § 8º",
@@ -3748,8 +3748,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00085",
@@ -3789,8 +3789,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00086",
@@ -3830,8 +3830,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00087",
@@ -3871,8 +3871,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00088",
@@ -3912,8 +3912,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00089",
@@ -3959,8 +3959,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00090",
@@ -4006,8 +4006,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00091",
@@ -4053,8 +4053,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00092",
@@ -4100,8 +4100,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00093",
@@ -4147,8 +4147,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00094",
@@ -4194,8 +4194,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00095",
@@ -4241,8 +4241,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00096",
@@ -4288,8 +4288,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00097",
@@ -4335,8 +4335,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00098",
@@ -4382,8 +4382,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00099",
@@ -4429,8 +4429,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00100",
@@ -4476,7 +4476,7 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   }
 ]
