@@ -25,8 +25,8 @@
     "right": 0,
     "comment": "O prazo geral interno é de 45 dias, ressalvada disposição contrária.",
     "optionComments": [
-      "Correto. O prazo geral interno é de 45 dias, ressalvada disposição contrária.",
-      "Incorreto. O prazo geral interno é de 45 dias, ressalvada disposição contrária."
+      "Correto. A regra supletiva é de 45 dias no território nacional.",
+      "Incorreto. Confunde a regra geral com eventual prazo especial fixado pela própria lei."
     ],
     "legalBasis": "LINDB, art. 1º",
     "reference": "LINDB, art. 1º",
@@ -66,8 +66,8 @@
     "right": 1,
     "comment": "A repristinação depende de disposição em contrário.",
     "optionComments": [
-      "Incorreto. A repristinação depende de disposição em contrário.",
-      "Correto. A repristinação depende de disposição em contrário."
+      "Incorreto. A revogação da norma revogadora não basta para restaurar a anterior.",
+      "Correto. O art. 2º, §3º, exige disposição em contrário para a restauração."
     ],
     "legalBasis": "LINDB, art. 2º, § 3º",
     "reference": "LINDB, art. 2º, § 3º",
@@ -107,8 +107,8 @@
     "right": 0,
     "comment": "São os mecanismos de integração expressamente previstos na LINDB.",
     "optionComments": [
-      "Correto. São os mecanismos de integração expressamente previstos na LINDB.",
-      "Incorreto. São os mecanismos de integração expressamente previstos na LINDB."
+      "Correto. Os três mecanismos constam do art. 4º.",
+      "Incorreto. A omissão legislativa não impede a integração por esses mecanismos."
     ],
     "legalBasis": "LINDB, art. 4º",
     "reference": "LINDB, art. 4º",
@@ -148,8 +148,8 @@
     "right": 1,
     "comment": "O efeito imediato deve respeitar direito adquirido, ato jurídico perfeito e coisa julgada.",
     "optionComments": [
-      "Incorreto. O efeito imediato deve respeitar direito adquirido, ato jurídico perfeito e coisa julgada.",
-      "Correto. O efeito imediato deve respeitar direito adquirido, ato jurídico perfeito e coisa julgada."
+      "Incorreto. Efeito imediato não autoriza violação do direito adquirido.",
+      "Correto. O art. 6º preserva também o ato jurídico perfeito e a coisa julgada."
     ],
     "legalBasis": "LINDB, art. 6º",
     "reference": "LINDB, art. 6º",
@@ -189,8 +189,8 @@
     "right": 0,
     "comment": "O dispositivo distingue início da personalidade e proteção do nascituro.",
     "optionComments": [
-      "Correto. O dispositivo distingue início da personalidade e proteção do nascituro.",
-      "Incorreto. O dispositivo distingue início da personalidade e proteção do nascituro."
+      "Correto. O art. 2º distingue nascimento com vida e tutela desde a concepção.",
+      "Incorreto. Negar a tutela do nascituro contraria a parte final do dispositivo."
     ],
     "legalBasis": "CC, art. 2º",
     "reference": "CC, art. 2º",
@@ -230,8 +230,8 @@
     "right": 1,
     "comment": "A incapacidade absoluta restringe-se aos menores de 16 anos.",
     "optionComments": [
-      "Incorreto. A incapacidade absoluta restringe-se aos menores de 16 anos.",
-      "Correto. A incapacidade absoluta restringe-se aos menores de 16 anos."
+      "Incorreto. A deficiência por si só não constitui incapacidade absoluta.",
+      "Correto. O art. 3º reserva a incapacidade absoluta aos menores de 16 anos."
     ],
     "legalBasis": "CC, art. 3º",
     "reference": "CC, art. 3º",
@@ -271,8 +271,8 @@
     "right": 1,
     "comment": "A concessão parental por instrumento público independe de homologação judicial.",
     "optionComments": [
-      "Incorreto. A concessão parental por instrumento público independe de homologação judicial.",
-      "Correto. A concessão parental por instrumento público independe de homologação judicial."
+      "Incorreto. A homologação judicial não é requisito da concessão parental por instrumento público.",
+      "Correto. A emancipação parental exige 16 anos completos e instrumento público, observadas as condições do art. 5º."
     ],
     "legalBasis": "CC, art. 5º, parágrafo único, I",
     "reference": "CC, art. 5º, parágrafo único, I",
@@ -312,8 +312,8 @@
     "right": 0,
     "comment": "A comoriência impede presumir uma ordem de falecimentos sem prova.",
     "optionComments": [
-      "Correto. A comoriência impede presumir uma ordem de falecimentos sem prova.",
-      "Incorreto. A comoriência impede presumir uma ordem de falecimentos sem prova."
+      "Correto. A impossibilidade de determinar a precedência autoriza a presunção de simultaneidade.",
+      "Incorreto. Não se pode presumir uma ordem sucessória entre os comorientes."
     ],
     "legalBasis": "CC, art. 8º",
     "reference": "CC, art. 8º",
@@ -356,11 +356,11 @@
     "right": 3,
     "comment": "A LINDB estabelece três meses para essa hipótese.",
     "optionComments": [
-      "Incorreto. A LINDB estabelece três meses para essa hipótese.",
-      "Incorreto. A LINDB estabelece três meses para essa hipótese.",
-      "Incorreto. A LINDB estabelece três meses para essa hipótese.",
-      "Correto. A LINDB estabelece três meses para essa hipótese.",
-      "Incorreto. A LINDB estabelece três meses para essa hipótese."
+      "Incorreto. Quinze dias não é o prazo do §1º.",
+      "Incorreto. Trinta dias não corresponde à regra de vigência externa.",
+      "Incorreto. Quarenta e cinco dias é o prazo geral interno.",
+      "Correto. Três meses é o prazo legal quando admitida a obrigatoriedade no exterior.",
+      "Incorreto. Seis meses excede o prazo legal."
     ],
     "legalBasis": "LINDB, art. 1º, § 1º",
     "reference": "LINDB, art. 1º, § 1º",
@@ -403,11 +403,11 @@
     "right": 1,
     "comment": "Correções a texto de lei em vigor consideram-se lei nova.",
     "optionComments": [
-      "Incorreto. Correções a texto de lei em vigor consideram-se lei nova.",
-      "Correto. Correções a texto de lei em vigor consideram-se lei nova.",
-      "Incorreto. Correções a texto de lei em vigor consideram-se lei nova.",
-      "Incorreto. Correções a texto de lei em vigor consideram-se lei nova.",
-      "Incorreto. Correções a texto de lei em vigor consideram-se lei nova."
+      "Incorreto. A correção tem tratamento normativo expresso.",
+      "Correto. O art. 1º, §4º, considera a correção de lei vigente lei nova.",
+      "Incorreto. Não há revogação total necessária.",
+      "Incorreto. Não se trata de decisão interpretativa judicial.",
+      "Incorreto. A correção textual não é costume."
     ],
     "legalBasis": "LINDB, art. 1º, § 4º",
     "reference": "LINDB, art. 1º, § 4º",
@@ -450,11 +450,11 @@
     "right": 2,
     "comment": "O art. 20 exige consideração das consequências práticas.",
     "optionComments": [
-      "Incorreto. O art. 20 exige consideração das consequências práticas.",
-      "Incorreto. O art. 20 exige consideração das consequências práticas.",
-      "Correto. O art. 20 exige consideração das consequências práticas.",
-      "Incorreto. O art. 20 exige consideração das consequências práticas.",
-      "Incorreto. O art. 20 exige consideração das consequências práticas."
+      "Incorreto. A motivação continua exigida.",
+      "Incorreto. Não existe consulta obrigatória ao Congresso nessa hipótese.",
+      "Correto. O art. 20 exige considerar as consequências práticas.",
+      "Incorreto. A motivação deve considerar a necessidade e adequação da medida, inclusive alternativas.",
+      "Incorreto. Não há autorização judicial prévia como requisito geral."
     ],
     "legalBasis": "LINDB, art. 20",
     "reference": "LINDB, art. 20",
@@ -497,11 +497,11 @@
     "right": 4,
     "comment": "O dispositivo exige dolo ou erro grosseiro para essa hipótese específica.",
     "optionComments": [
-      "Incorreto. O dispositivo exige dolo ou erro grosseiro para essa hipótese específica.",
-      "Incorreto. O dispositivo exige dolo ou erro grosseiro para essa hipótese específica.",
-      "Incorreto. O dispositivo exige dolo ou erro grosseiro para essa hipótese específica.",
-      "Incorreto. O dispositivo exige dolo ou erro grosseiro para essa hipótese específica.",
-      "Correto. O dispositivo exige dolo ou erro grosseiro para essa hipótese específica."
+      "Incorreto. Divergência interpretativa não basta por si só.",
+      "Incorreto. O dispositivo exige elemento subjetivo qualificado.",
+      "Incorreto. Culpa leve não satisfaz o requisito de erro grosseiro.",
+      "Incorreto. Resultado desfavorável isolado não demonstra dolo ou erro grosseiro.",
+      "Correto. Dolo ou erro grosseiro são os critérios expressos do art. 28."
     ],
     "legalBasis": "LINDB, art. 28",
     "reference": "LINDB, art. 28",
@@ -544,11 +544,11 @@
     "right": 0,
     "comment": "Os maiores de 16 e menores de 18 anos são relativamente incapazes.",
     "optionComments": [
-      "Correto. Os maiores de 16 e menores de 18 anos são relativamente incapazes.",
-      "Incorreto. Os maiores de 16 e menores de 18 anos são relativamente incapazes.",
-      "Incorreto. Os maiores de 16 e menores de 18 anos são relativamente incapazes.",
-      "Incorreto. Os maiores de 16 e menores de 18 anos são relativamente incapazes.",
-      "Incorreto. Os maiores de 16 e menores de 18 anos são relativamente incapazes."
+      "Correto. A faixa de 16 a 18 anos incompletos é de incapacidade relativa.",
+      "Incorreto. A incapacidade absoluta restringe-se aos menores de 16 anos.",
+      "Incorreto. Sem emancipação, não há plena capacidade pela idade.",
+      "Incorreto. A adolescente é pessoa natural.",
+      "Incorreto. A incapacidade etária decorre da lei, sem necessidade de interdição."
     ],
     "legalBasis": "CC, art. 4º, I",
     "reference": "CC, art. 4º, I",
@@ -591,11 +591,11 @@
     "right": 2,
     "comment": "O casamento é causa legal de cessação da incapacidade do menor.",
     "optionComments": [
-      "Incorreto. O casamento é causa legal de cessação da incapacidade do menor.",
-      "Incorreto. O casamento é causa legal de cessação da incapacidade do menor.",
-      "Correto. O casamento é causa legal de cessação da incapacidade do menor.",
-      "Incorreto. O casamento é causa legal de cessação da incapacidade do menor.",
-      "Incorreto. O casamento é causa legal de cessação da incapacidade do menor."
+      "Incorreto. O casamento válido não gera incapacidade.",
+      "Incorreto. A cessação da incapacidade não se limita a atos patrimoniais.",
+      "Correto. O casamento é causa legal de emancipação.",
+      "Incorreto. Não se exige decisão adicional de emancipação.",
+      "Incorreto. A personalidade civil não fica suspensa."
     ],
     "legalBasis": "CC, art. 5º, parágrafo único, II",
     "reference": "CC, art. 5º, parágrafo único, II",
@@ -638,11 +638,11 @@
     "right": 1,
     "comment": "A morte presumida pode ser declarada sem ausência, fixando-se a data provável da morte.",
     "optionComments": [
-      "Incorreto. A morte presumida pode ser declarada sem ausência, fixando-se a data provável da morte.",
-      "Correto. A morte presumida pode ser declarada sem ausência, fixando-se a data provável da morte.",
-      "Incorreto. A morte presumida pode ser declarada sem ausência, fixando-se a data provável da morte.",
-      "Incorreto. A morte presumida pode ser declarada sem ausência, fixando-se a data provável da morte.",
-      "Incorreto. A morte presumida pode ser declarada sem ausência, fixando-se a data provável da morte."
+      "Incorreto. A ausência não é indispensável nessa hipótese.",
+      "Correto. O art. 7º admite declaração após esgotadas buscas e averiguações, com fixação da data provável.",
+      "Incorreto. A hipótese exige declaração, não registro automático.",
+      "Incorreto. Morte presumida não se confunde com incapacidade.",
+      "Incorreto. Emancipação diz respeito à capacidade do menor."
     ],
     "legalBasis": "CC, art. 7º, I e parágrafo único",
     "reference": "CC, art. 7º, I e parágrafo único",
@@ -685,11 +685,11 @@
     "right": 3,
     "comment": "O art. 11 estabelece intransmissibilidade e irrenunciabilidade.",
     "optionComments": [
-      "Incorreto. O art. 11 estabelece intransmissibilidade e irrenunciabilidade.",
-      "Incorreto. O art. 11 estabelece intransmissibilidade e irrenunciabilidade.",
-      "Incorreto. O art. 11 estabelece intransmissibilidade e irrenunciabilidade.",
-      "Correto. O art. 11 estabelece intransmissibilidade e irrenunciabilidade.",
-      "Incorreto. O art. 11 estabelece intransmissibilidade e irrenunciabilidade."
+      "Incorreto. A transmissão onerosa não é a regra.",
+      "Incorreto. A irrenunciabilidade é a regra legal.",
+      "Incorreto. O art. 11 não estabelece prescrição anual geral.",
+      "Correto. O art. 11 prevê ambas as características, ressalvadas exceções legais.",
+      "Incorreto. A disponibilidade não é ilimitada."
     ],
     "legalBasis": "CC, art. 11",
     "reference": "CC, art. 11",
@@ -732,11 +732,11 @@
     "right": 4,
     "comment": "O nome civil compreende prenome e sobrenome.",
     "optionComments": [
-      "Incorreto. O nome civil compreende prenome e sobrenome.",
-      "Incorreto. O nome civil compreende prenome e sobrenome.",
-      "Incorreto. O nome civil compreende prenome e sobrenome.",
-      "Incorreto. O nome civil compreende prenome e sobrenome.",
-      "Correto. O nome civil compreende prenome e sobrenome."
+      "Incorreto. O prenome é apenas um componente.",
+      "Incorreto. O sobrenome não esgota o nome civil.",
+      "Incorreto. O pseudônimo possui proteção própria, mas não substitui a definição do art. 16.",
+      "Incorreto. Nome empresarial não define o nome da pessoa natural.",
+      "Correto. O art. 16 inclui prenome e sobrenome."
     ],
     "legalBasis": "CC, art. 16",
     "reference": "CC, art. 16",
@@ -779,11 +779,11 @@
     "right": 0,
     "comment": "O pseudônimo lícito goza da proteção conferida ao nome.",
     "optionComments": [
-      "Correto. O pseudônimo lícito goza da proteção conferida ao nome.",
-      "Incorreto. O pseudônimo lícito goza da proteção conferida ao nome.",
-      "Incorreto. O pseudônimo lícito goza da proteção conferida ao nome.",
-      "Incorreto. O pseudônimo lícito goza da proteção conferida ao nome.",
-      "Incorreto. O pseudônimo lícito goza da proteção conferida ao nome."
+      "Correto. O art. 19 equipara a proteção do pseudônimo lícito à do nome.",
+      "Incorreto. Registro de marca não é requisito do art. 19.",
+      "Incorreto. A proteção não depende do falecimento.",
+      "Incorreto. Existe proteção civil expressa.",
+      "Incorreto. A proteção não é exclusivamente penal."
     ],
     "legalBasis": "CC, art. 19",
     "reference": "CC, art. 19",
@@ -826,11 +826,11 @@
     "right": 2,
     "comment": "O art. 18 veda o uso não autorizado do nome em propaganda comercial.",
     "optionComments": [
-      "Incorreto. O art. 18 veda o uso não autorizado do nome em propaganda comercial.",
-      "Incorreto. O art. 18 veda o uso não autorizado do nome em propaganda comercial.",
-      "Correto. O art. 18 veda o uso não autorizado do nome em propaganda comercial.",
-      "Incorreto. O art. 18 veda o uso não autorizado do nome em propaganda comercial.",
-      "Incorreto. O art. 18 veda o uso não autorizado do nome em propaganda comercial."
+      "Incorreto. A ausência de lucro não substitui autorização para propaganda comercial.",
+      "Incorreto. A frequência do nome não constitui exceção legal.",
+      "Correto. O art. 18 veda o uso sem autorização em propaganda comercial.",
+      "Incorreto. A maioridade não dispensa autorização.",
+      "Incorreto. A vedação alcança o nome independentemente de fotografia."
     ],
     "legalBasis": "CC, art. 18",
     "reference": "CC, art. 18",
@@ -873,11 +873,11 @@
     "right": 1,
     "comment": "A disposição gratuita para finalidade científica ou altruística após a morte é válida e revogável.",
     "optionComments": [
-      "Incorreto. A disposição gratuita para finalidade científica ou altruística após a morte é válida e revogável.",
-      "Correto. A disposição gratuita para finalidade científica ou altruística após a morte é válida e revogável.",
-      "Incorreto. A disposição gratuita para finalidade científica ou altruística após a morte é válida e revogável.",
-      "Incorreto. A disposição gratuita para finalidade científica ou altruística após a morte é válida e revogável.",
-      "Incorreto. A disposição gratuita para finalidade científica ou altruística após a morte é válida e revogável."
+      "Incorreto. O art. 14 admite expressamente essa disposição gratuita.",
+      "Correto. A disposição gratuita científica ou altruística para depois da morte é válida e revogável a qualquer tempo.",
+      "Incorreto. A gratuidade é requisito da hipótese legal.",
+      "Incorreto. O parágrafo único assegura revogação a qualquer tempo.",
+      "Incorreto. Não se exige lei individual autorizativa."
     ],
     "legalBasis": "CC, art. 14",
     "reference": "CC, art. 14",
