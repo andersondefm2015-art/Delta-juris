@@ -890,5 +890,897 @@
     ],
     "status": "pendente_verificacao",
     "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00021",
+    "title": "Personalidade jurídica",
+    "disc": "Direito Civil",
+    "topic": "Pessoas jurídicas",
+    "subtopic": "Personalidade jurídica",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A existência legal das pessoas jurídicas de direito privado começa, em regra, com a inscrição do ato constitutivo no respectivo registro.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "A inscrição é constitutiva, observada eventual autorização exigida por lei.",
+    "optionComments": [
+      "Correto. A inscrição é constitutiva, observada eventual autorização exigida por lei.",
+      "Incorreto. A inscrição é constitutiva, observada eventual autorização exigida por lei."
+    ],
+    "legalBasis": "CC, art. 45",
+    "reference": "CC, art. 45",
+    "trap": "A inscrição é constitutiva, observada eventual autorização exigida por lei.",
+    "sources": [
+      {
+        "title": "CC, art. 45",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00022",
+    "title": "Desconsideração",
+    "disc": "Direito Civil",
+    "topic": "Pessoas jurídicas",
+    "subtopic": "Desconsideração",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A mera existência de grupo econômico autoriza, por si só, a desconsideração da personalidade jurídica.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "O § 4º exige os requisitos do caput; o grupo econômico isoladamente não basta.",
+    "optionComments": [
+      "Incorreto. O § 4º exige os requisitos do caput; o grupo econômico isoladamente não basta.",
+      "Correto. O § 4º exige os requisitos do caput; o grupo econômico isoladamente não basta."
+    ],
+    "legalBasis": "CC, art. 50",
+    "reference": "CC, art. 50",
+    "trap": "O § 4º exige os requisitos do caput; o grupo econômico isoladamente não basta.",
+    "sources": [
+      {
+        "title": "CC, art. 50",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00023",
+    "title": "Associações",
+    "disc": "Direito Civil",
+    "topic": "Pessoas jurídicas",
+    "subtopic": "Associações",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "As associações são constituídas pela união de pessoas organizadas para fins não econômicos.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "A finalidade não econômica caracteriza a associação.",
+    "optionComments": [
+      "Correto. A finalidade não econômica caracteriza a associação.",
+      "Incorreto. A finalidade não econômica caracteriza a associação."
+    ],
+    "legalBasis": "CC, art. 53",
+    "reference": "CC, art. 53",
+    "trap": "A finalidade não econômica caracteriza a associação.",
+    "sources": [
+      {
+        "title": "CC, art. 53",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00024",
+    "title": "Bens imóveis",
+    "disc": "Direito Civil",
+    "topic": "Bens",
+    "subtopic": "Bens imóveis",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O solo e tudo quanto se lhe incorporar natural ou artificialmente são bens imóveis.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "O art. 79 abrange o solo e suas incorporações.",
+    "optionComments": [
+      "Correto. O art. 79 abrange o solo e suas incorporações.",
+      "Incorreto. O art. 79 abrange o solo e suas incorporações."
+    ],
+    "legalBasis": "CC, art. 79",
+    "reference": "CC, art. 79",
+    "trap": "O art. 79 abrange o solo e suas incorporações.",
+    "sources": [
+      {
+        "title": "CC, art. 79",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00025",
+    "title": "Bens fungíveis",
+    "disc": "Direito Civil",
+    "topic": "Bens",
+    "subtopic": "Bens fungíveis",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Todo bem móvel é necessariamente fungível.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "Fungíveis são os móveis substituíveis por outros da mesma espécie, qualidade e quantidade.",
+    "optionComments": [
+      "Incorreto. Fungíveis são os móveis substituíveis por outros da mesma espécie, qualidade e quantidade.",
+      "Correto. Fungíveis são os móveis substituíveis por outros da mesma espécie, qualidade e quantidade."
+    ],
+    "legalBasis": "CC, art. 85",
+    "reference": "CC, art. 85",
+    "trap": "Fungíveis são os móveis substituíveis por outros da mesma espécie, qualidade e quantidade.",
+    "sources": [
+      {
+        "title": "CC, art. 85",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00026",
+    "title": "Condição",
+    "disc": "Direito Civil",
+    "topic": "Negócios jurídicos",
+    "subtopic": "Condição",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A condição subordina os efeitos do negócio a evento futuro e certo.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "A condição exige evento futuro e incerto, ao contrário do termo.",
+    "optionComments": [
+      "Incorreto. A condição exige evento futuro e incerto, ao contrário do termo.",
+      "Correto. A condição exige evento futuro e incerto, ao contrário do termo."
+    ],
+    "legalBasis": "CC, art. 121",
+    "reference": "CC, art. 121",
+    "trap": "A condição exige evento futuro e incerto, ao contrário do termo.",
+    "sources": [
+      {
+        "title": "CC, art. 121",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00027",
+    "title": "Termo inicial",
+    "disc": "Direito Civil",
+    "topic": "Negócios jurídicos",
+    "subtopic": "Termo inicial",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O termo inicial suspende o exercício, mas não a aquisição do direito.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "O termo inicial não impede a aquisição do direito.",
+    "optionComments": [
+      "Correto. O termo inicial não impede a aquisição do direito.",
+      "Incorreto. O termo inicial não impede a aquisição do direito."
+    ],
+    "legalBasis": "CC, art. 131",
+    "reference": "CC, art. 131",
+    "trap": "O termo inicial não impede a aquisição do direito.",
+    "sources": [
+      {
+        "title": "CC, art. 131",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00028",
+    "title": "Encargo",
+    "disc": "Direito Civil",
+    "topic": "Negócios jurídicos",
+    "subtopic": "Encargo",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O encargo suspende necessariamente a aquisição do direito.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "O encargo não suspende aquisição nem exercício, salvo imposição expressa como condição suspensiva.",
+    "optionComments": [
+      "Incorreto. O encargo não suspende aquisição nem exercício, salvo imposição expressa como condição suspensiva.",
+      "Correto. O encargo não suspende aquisição nem exercício, salvo imposição expressa como condição suspensiva."
+    ],
+    "legalBasis": "CC, art. 136",
+    "reference": "CC, art. 136",
+    "trap": "O encargo não suspende aquisição nem exercício, salvo imposição expressa como condição suspensiva.",
+    "sources": [
+      {
+        "title": "CC, art. 136",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00029",
+    "title": "Desconsideração inversa",
+    "disc": "Direito Civil",
+    "topic": "Pessoas jurídicas",
+    "subtopic": "Desconsideração inversa",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Um sócio utiliza abusivamente a sociedade para ocultar patrimônio pessoal. Demonstrados os requisitos legais, qual medida é admitida?",
+    "opts": [
+      "Extinção automática da sociedade",
+      "Extensão de obrigações do sócio à pessoa jurídica",
+      "Responsabilidade penal automática dos demais sócios",
+      "Anulação de todos os contratos sociais",
+      "Desconsideração baseada exclusivamente na insolvência"
+    ],
+    "right": 1,
+    "comment": "A desconsideração inversa é expressamente admitida pelo § 3º.",
+    "optionComments": [
+      "Incorreto. A desconsideração inversa é expressamente admitida pelo § 3º.",
+      "Correto. A desconsideração inversa é expressamente admitida pelo § 3º.",
+      "Incorreto. A desconsideração inversa é expressamente admitida pelo § 3º.",
+      "Incorreto. A desconsideração inversa é expressamente admitida pelo § 3º.",
+      "Incorreto. A desconsideração inversa é expressamente admitida pelo § 3º."
+    ],
+    "legalBasis": "CC, art. 50, § 3º",
+    "reference": "CC, art. 50, § 3º",
+    "trap": "A desconsideração inversa é expressamente admitida pelo § 3º.",
+    "sources": [
+      {
+        "title": "CC, art. 50, § 3º",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00030",
+    "title": "Exclusão de associado",
+    "disc": "Direito Civil",
+    "topic": "Pessoas jurídicas",
+    "subtopic": "Exclusão de associado",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Uma associação pretende excluir associado por justa causa. Qual garantia deve observar?",
+    "opts": [
+      "Exclusão verbal sem procedimento",
+      "Autorização do Ministério Público em todos os casos",
+      "Defesa e recurso nos termos do estatuto",
+      "Consentimento unânime dos associados",
+      "Sentença penal condenatória"
+    ],
+    "right": 2,
+    "comment": "A exclusão exige justa causa reconhecida em procedimento com defesa e recurso.",
+    "optionComments": [
+      "Incorreto. A exclusão exige justa causa reconhecida em procedimento com defesa e recurso.",
+      "Incorreto. A exclusão exige justa causa reconhecida em procedimento com defesa e recurso.",
+      "Correto. A exclusão exige justa causa reconhecida em procedimento com defesa e recurso.",
+      "Incorreto. A exclusão exige justa causa reconhecida em procedimento com defesa e recurso.",
+      "Incorreto. A exclusão exige justa causa reconhecida em procedimento com defesa e recurso."
+    ],
+    "legalBasis": "CC, art. 57",
+    "reference": "CC, art. 57",
+    "trap": "A exclusão exige justa causa reconhecida em procedimento com defesa e recurso.",
+    "sources": [
+      {
+        "title": "CC, art. 57",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00031",
+    "title": "Bens públicos",
+    "disc": "Direito Civil",
+    "topic": "Bens",
+    "subtopic": "Bens públicos",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Um particular ocupa imóvel público por décadas. Qual consequência decorre exclusivamente desse tempo de posse?",
+    "opts": [
+      "Usucapião extraordinária",
+      "Usucapião especial urbana",
+      "Aquisição automática do domínio útil",
+      "Nenhuma aquisição por usucapião",
+      "Conversão obrigatória em bem particular"
+    ],
+    "right": 3,
+    "comment": "Bens públicos não estão sujeitos a usucapião.",
+    "optionComments": [
+      "Incorreto. Bens públicos não estão sujeitos a usucapião.",
+      "Incorreto. Bens públicos não estão sujeitos a usucapião.",
+      "Incorreto. Bens públicos não estão sujeitos a usucapião.",
+      "Correto. Bens públicos não estão sujeitos a usucapião.",
+      "Incorreto. Bens públicos não estão sujeitos a usucapião."
+    ],
+    "legalBasis": "CC, art. 102",
+    "reference": "CC, art. 102",
+    "trap": "Bens públicos não estão sujeitos a usucapião.",
+    "sources": [
+      {
+        "title": "CC, art. 102",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00032",
+    "title": "Erro substancial",
+    "disc": "Direito Civil",
+    "topic": "Negócios jurídicos",
+    "subtopic": "Erro substancial",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Uma pessoa celebra negócio sob erro substancial perceptível por pessoa de diligência normal, consideradas as circunstâncias. Qual a consequência prevista?",
+    "opts": [
+      "Anulabilidade",
+      "Nulidade absoluta automática",
+      "Inexistência material",
+      "Conversão obrigatória em doação",
+      "Validade necessariamente inquestionável"
+    ],
+    "right": 0,
+    "comment": "O erro substancial nas condições legais torna o negócio anulável.",
+    "optionComments": [
+      "Correto. O erro substancial nas condições legais torna o negócio anulável.",
+      "Incorreto. O erro substancial nas condições legais torna o negócio anulável.",
+      "Incorreto. O erro substancial nas condições legais torna o negócio anulável.",
+      "Incorreto. O erro substancial nas condições legais torna o negócio anulável.",
+      "Incorreto. O erro substancial nas condições legais torna o negócio anulável."
+    ],
+    "legalBasis": "CC, art. 138",
+    "reference": "CC, art. 138",
+    "trap": "O erro substancial nas condições legais torna o negócio anulável.",
+    "sources": [
+      {
+        "title": "CC, art. 138",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00033",
+    "title": "Dolo acidental",
+    "disc": "Direito Civil",
+    "topic": "Negócios jurídicos",
+    "subtopic": "Dolo acidental",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O contratante teria celebrado o negócio mesmo sem o dolo, mas em condições diferentes. Qual efeito produz o dolo acidental?",
+    "opts": [
+      "Nulidade absoluta",
+      "Anulação obrigatória",
+      "Extinção da personalidade",
+      "Resolução penal automática",
+      "Obrigação de satisfazer perdas e danos"
+    ],
+    "right": 4,
+    "comment": "O dolo acidental só obriga à satisfação das perdas e danos.",
+    "optionComments": [
+      "Incorreto. O dolo acidental só obriga à satisfação das perdas e danos.",
+      "Incorreto. O dolo acidental só obriga à satisfação das perdas e danos.",
+      "Incorreto. O dolo acidental só obriga à satisfação das perdas e danos.",
+      "Incorreto. O dolo acidental só obriga à satisfação das perdas e danos.",
+      "Correto. O dolo acidental só obriga à satisfação das perdas e danos."
+    ],
+    "legalBasis": "CC, art. 146",
+    "reference": "CC, art. 146",
+    "trap": "O dolo acidental só obriga à satisfação das perdas e danos.",
+    "sources": [
+      {
+        "title": "CC, art. 146",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00034",
+    "title": "Estado de perigo",
+    "disc": "Direito Civil",
+    "topic": "Negócios jurídicos",
+    "subtopic": "Estado de perigo",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Para salvar familiar de grave dano conhecido pela outra parte, alguém assume obrigação excessivamente onerosa. Qual defeito está caracterizado?",
+    "opts": [
+      "Simulação",
+      "Estado de perigo",
+      "Erro de cálculo",
+      "Dolo acidental",
+      "Condição resolutiva"
+    ],
+    "right": 1,
+    "comment": "O estado de perigo envolve necessidade de salvamento e obrigação excessivamente onerosa.",
+    "optionComments": [
+      "Incorreto. O estado de perigo envolve necessidade de salvamento e obrigação excessivamente onerosa.",
+      "Correto. O estado de perigo envolve necessidade de salvamento e obrigação excessivamente onerosa.",
+      "Incorreto. O estado de perigo envolve necessidade de salvamento e obrigação excessivamente onerosa.",
+      "Incorreto. O estado de perigo envolve necessidade de salvamento e obrigação excessivamente onerosa.",
+      "Incorreto. O estado de perigo envolve necessidade de salvamento e obrigação excessivamente onerosa."
+    ],
+    "legalBasis": "CC, art. 156",
+    "reference": "CC, art. 156",
+    "trap": "O estado de perigo envolve necessidade de salvamento e obrigação excessivamente onerosa.",
+    "sources": [
+      {
+        "title": "CC, art. 156",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00035",
+    "title": "Lesão",
+    "disc": "Direito Civil",
+    "topic": "Negócios jurídicos",
+    "subtopic": "Lesão",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Por premente necessidade, alguém assume prestação manifestamente desproporcional à contraprestação. Qual instituto é aplicável?",
+    "opts": [
+      "Comoriência",
+      "Encargo",
+      "Lesão",
+      "Termo",
+      "Representação legal"
+    ],
+    "right": 2,
+    "comment": "A lesão exige premente necessidade ou inexperiência e desproporção manifesta.",
+    "optionComments": [
+      "Incorreto. A lesão exige premente necessidade ou inexperiência e desproporção manifesta.",
+      "Incorreto. A lesão exige premente necessidade ou inexperiência e desproporção manifesta.",
+      "Correto. A lesão exige premente necessidade ou inexperiência e desproporção manifesta.",
+      "Incorreto. A lesão exige premente necessidade ou inexperiência e desproporção manifesta.",
+      "Incorreto. A lesão exige premente necessidade ou inexperiência e desproporção manifesta."
+    ],
+    "legalBasis": "CC, art. 157",
+    "reference": "CC, art. 157",
+    "trap": "A lesão exige premente necessidade ou inexperiência e desproporção manifesta.",
+    "sources": [
+      {
+        "title": "CC, art. 157",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00036",
+    "title": "Simulação",
+    "disc": "Direito Civil",
+    "topic": "Negócios jurídicos",
+    "subtopic": "Simulação",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "As partes simulam negócio jurídico. Qual regra se aplica?",
+    "opts": [
+      "O negócio simulado é sempre anulável",
+      "O negócio dissimulado nunca subsiste",
+      "A simulação é irrelevante entre as partes",
+      "O negócio simulado é nulo, podendo subsistir o dissimulado se válido na substância e na forma",
+      "A simulação gera apenas multa administrativa"
+    ],
+    "right": 3,
+    "comment": "A simulação gera nulidade, ressalvada a subsistência do negócio dissimulado válido.",
+    "optionComments": [
+      "Incorreto. A simulação gera nulidade, ressalvada a subsistência do negócio dissimulado válido.",
+      "Incorreto. A simulação gera nulidade, ressalvada a subsistência do negócio dissimulado válido.",
+      "Incorreto. A simulação gera nulidade, ressalvada a subsistência do negócio dissimulado válido.",
+      "Correto. A simulação gera nulidade, ressalvada a subsistência do negócio dissimulado válido.",
+      "Incorreto. A simulação gera nulidade, ressalvada a subsistência do negócio dissimulado válido."
+    ],
+    "legalBasis": "CC, art. 167",
+    "reference": "CC, art. 167",
+    "trap": "A simulação gera nulidade, ressalvada a subsistência do negócio dissimulado válido.",
+    "sources": [
+      {
+        "title": "CC, art. 167",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00037",
+    "title": "Confirmação",
+    "disc": "Direito Civil",
+    "topic": "Negócios jurídicos",
+    "subtopic": "Confirmação",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Qual negócio pode ser confirmado pelas partes, ressalvado direito de terceiro?",
+    "opts": [
+      "Negócio anulável",
+      "Negócio nulo por objeto ilícito",
+      "Negócio nulo por simulação",
+      "Negócio nulo por forma legal essencial desrespeitada",
+      "Negócio nulo por motivo determinante ilícito comum"
+    ],
+    "right": 0,
+    "comment": "O negócio anulável admite confirmação; o nulo não.",
+    "optionComments": [
+      "Correto. O negócio anulável admite confirmação; o nulo não.",
+      "Incorreto. O negócio anulável admite confirmação; o nulo não.",
+      "Incorreto. O negócio anulável admite confirmação; o nulo não.",
+      "Incorreto. O negócio anulável admite confirmação; o nulo não.",
+      "Incorreto. O negócio anulável admite confirmação; o nulo não."
+    ],
+    "legalBasis": "CC, art. 172",
+    "reference": "CC, art. 172",
+    "trap": "O negócio anulável admite confirmação; o nulo não.",
+    "sources": [
+      {
+        "title": "CC, art. 172",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00038",
+    "title": "Coação",
+    "disc": "Direito Civil",
+    "topic": "Negócios jurídicos",
+    "subtopic": "Coação",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Qual situação não constitui coação nos termos do Código Civil?",
+    "opts": [
+      "Ameaça de dano iminente e considerável à pessoa",
+      "Ameaça grave contra familiar",
+      "Ameaça ilícita de dano considerável aos bens",
+      "Ameaça grave apta a incutir fundado temor",
+      "Ameaça do exercício normal de um direito"
+    ],
+    "right": 4,
+    "comment": "O exercício normal de direito e o simples temor reverencial não constituem coação.",
+    "optionComments": [
+      "Incorreto. O exercício normal de direito e o simples temor reverencial não constituem coação.",
+      "Incorreto. O exercício normal de direito e o simples temor reverencial não constituem coação.",
+      "Incorreto. O exercício normal de direito e o simples temor reverencial não constituem coação.",
+      "Incorreto. O exercício normal de direito e o simples temor reverencial não constituem coação.",
+      "Correto. O exercício normal de direito e o simples temor reverencial não constituem coação."
+    ],
+    "legalBasis": "CC, art. 153",
+    "reference": "CC, art. 153",
+    "trap": "O exercício normal de direito e o simples temor reverencial não constituem coação.",
+    "sources": [
+      {
+        "title": "CC, art. 153",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00039",
+    "title": "Nulidade",
+    "disc": "Direito Civil",
+    "topic": "Negócios jurídicos",
+    "subtopic": "Nulidade",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Qual afirmação sobre negócio jurídico nulo está correta?",
+    "opts": [
+      "Convalesce automaticamente em quatro anos",
+      "Não é suscetível de confirmação nem convalesce pelo decurso do tempo",
+      "Só pode ser reconhecido mediante confirmação das partes",
+      "Sempre produz os mesmos efeitos de negócio válido",
+      "É necessariamente convertido em negócio oneroso"
+    ],
+    "right": 1,
+    "comment": "A nulidade não se sana por confirmação ou decurso do tempo.",
+    "optionComments": [
+      "Incorreto. A nulidade não se sana por confirmação ou decurso do tempo.",
+      "Correto. A nulidade não se sana por confirmação ou decurso do tempo.",
+      "Incorreto. A nulidade não se sana por confirmação ou decurso do tempo.",
+      "Incorreto. A nulidade não se sana por confirmação ou decurso do tempo.",
+      "Incorreto. A nulidade não se sana por confirmação ou decurso do tempo."
+    ],
+    "legalBasis": "CC, art. 169",
+    "reference": "CC, art. 169",
+    "trap": "A nulidade não se sana por confirmação ou decurso do tempo.",
+    "sources": [
+      {
+        "title": "CC, art. 169",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00040",
+    "title": "Fraude contra credores",
+    "disc": "Direito Civil",
+    "topic": "Negócios jurídicos",
+    "subtopic": "Fraude contra credores",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Devedor insolvente transmite gratuitamente patrimônio, prejudicando credor quirografário anterior. Qual medida é prevista no Código Civil?",
+    "opts": [
+      "Usucapião do bem pelo credor",
+      "Emancipação do devedor",
+      "Anulação do negócio por fraude contra credores",
+      "Conversão automática do credor em sócio",
+      "Extinção automática da dívida"
+    ],
+    "right": 2,
+    "comment": "O art. 158 permite anular transmissões gratuitas fraudulentas por credores quirografários anteriores.",
+    "optionComments": [
+      "Incorreto. O art. 158 permite anular transmissões gratuitas fraudulentas por credores quirografários anteriores.",
+      "Incorreto. O art. 158 permite anular transmissões gratuitas fraudulentas por credores quirografários anteriores.",
+      "Correto. O art. 158 permite anular transmissões gratuitas fraudulentas por credores quirografários anteriores.",
+      "Incorreto. O art. 158 permite anular transmissões gratuitas fraudulentas por credores quirografários anteriores.",
+      "Incorreto. O art. 158 permite anular transmissões gratuitas fraudulentas por credores quirografários anteriores."
+    ],
+    "legalBasis": "CC, art. 158",
+    "reference": "CC, art. 158",
+    "trap": "O art. 158 permite anular transmissões gratuitas fraudulentas por credores quirografários anteriores.",
+    "sources": [
+      {
+        "title": "CC, art. 158",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
   }
 ]
