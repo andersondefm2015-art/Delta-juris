@@ -94,3 +94,4477 @@
     "careers": [
       "Delegado PC",
       "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Durante intervenção federal, é possível promulgar emenda constitucional sobre matéria sem relação com a intervenção.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "Correto. A vedação circunstancial alcança a alteração da Constituição durante a intervenção federal, independentemente do tema da emenda.",
+    "optionComments": [
+      "Incorreto. A vedação circunstancial alcança a alteração da Constituição durante a intervenção federal, independentemente do tema da emenda.",
+      "Correto. A vedação circunstancial alcança a alteração da Constituição durante a intervenção federal, independentemente do tema da emenda."
+    ],
+    "legalBasis": "CF, art. 60, § 1º",
+    "reference": "CF, art. 60, § 1º",
+    "trap": "A ausência de relação temática não afasta o limite.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00004",
+    "title": "Iniciativa estadual",
+    "disc": "Direito Constitucional",
+    "topic": "Teoria da Constituição e poder constituinte",
+    "subtopic": "Iniciativa estadual",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Uma PEC proposta por mais da metade das Assembleias Legislativas das unidades da Federação, cada uma manifestando-se pela maioria relativa de seus membros, satisfaz a hipótese estadual de iniciativa.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "Correto. A iniciativa coletiva estadual exige mais da metade das Assembleias e manifestação pela maioria relativa em cada uma.",
+    "optionComments": [
+      "Correto. A iniciativa coletiva estadual exige mais da metade das Assembleias e manifestação pela maioria relativa em cada uma.",
+      "Incorreto. A iniciativa coletiva estadual exige mais da metade das Assembleias e manifestação pela maioria relativa em cada uma."
+    ],
+    "legalBasis": "CF, art. 60, III",
+    "reference": "CF, art. 60, III",
+    "trap": "Não trocar maioria relativa por absoluta.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00005",
+    "title": "Reapresentação de PEC",
+    "disc": "Direito Constitucional",
+    "topic": "Teoria da Constituição e poder constituinte",
+    "subtopic": "Reapresentação de PEC",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "PEC rejeitada pode ser reapresentada na mesma sessão legislativa se houver aprovação da maioria absoluta dos deputados.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "Correto. A vedação de reapresentação na mesma sessão legislativa não contém essa ressalva.",
+    "optionComments": [
+      "Incorreto. A vedação de reapresentação na mesma sessão legislativa não contém essa ressalva.",
+      "Correto. A vedação de reapresentação na mesma sessão legislativa não contém essa ressalva."
+    ],
+    "legalBasis": "CF, art. 60, § 5º",
+    "reference": "CF, art. 60, § 5º",
+    "trap": "Não importar a exceção do art. 67 para PEC.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00006",
+    "title": "Eficácia contida",
+    "disc": "Direito Constitucional",
+    "topic": "Teoria da Constituição e poder constituinte",
+    "subtopic": "Eficácia contida",
+    "contentType": "doutrina",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A liberdade profissional prevista no art. 5º, XIII, é exemplo clássico de norma de eficácia contida.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "Correto. A liberdade pode ser exercida desde logo, mas a lei pode estabelecer qualificações profissionais constitucionalmente legítimas.",
+    "optionComments": [
+      "Correto. A liberdade pode ser exercida desde logo, mas a lei pode estabelecer qualificações profissionais constitucionalmente legítimas.",
+      "Incorreto. A liberdade pode ser exercida desde logo, mas a lei pode estabelecer qualificações profissionais constitucionalmente legítimas."
+    ],
+    "legalBasis": "CF, art. 5º, XIII; classificação doutrinária",
+    "reference": "CF, art. 5º, XIII; classificação doutrinária",
+    "trap": "Restrição posterior não equivale à necessidade de regulamentação inicial.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": null
+  },
+  {
+    "id": "DC-00007",
+    "title": "Eficácia limitada",
+    "disc": "Direito Constitucional",
+    "topic": "Teoria da Constituição e poder constituinte",
+    "subtopic": "Eficácia limitada",
+    "contentType": "doutrina",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Normas constitucionais de eficácia limitada são juridicamente irrelevantes até que sobrevenha regulamentação.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "Correto. Embora dependam de integração para produzir integralmente seus efeitos positivos, vinculam os poderes públicos e servem de parâmetro de compatibilidade normativa.",
+    "optionComments": [
+      "Incorreto. Embora dependam de integração para produzir integralmente seus efeitos positivos, vinculam os poderes públicos e servem de parâmetro de compatibilidade normativa.",
+      "Correto. Embora dependam de integração para produzir integralmente seus efeitos positivos, vinculam os poderes públicos e servem de parâmetro de compatibilidade normativa."
+    ],
+    "legalBasis": "CF, art. 5º, LXXI; teoria da eficácia",
+    "reference": "CF, art. 5º, LXXI; teoria da eficácia",
+    "trap": "Eficácia limitada não é ausência total de eficácia.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": null
+  },
+  {
+    "id": "DC-00008",
+    "title": "Titularidade do poder",
+    "disc": "Direito Constitucional",
+    "topic": "Teoria da Constituição e poder constituinte",
+    "subtopic": "Titularidade do poder",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Na ordem constitucional brasileira, o povo pode exercer o poder diretamente, nas hipóteses constitucionais, além de fazê-lo por representantes.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "Correto. A Constituição combina representação política e mecanismos de participação direta.",
+    "optionComments": [
+      "Correto. A Constituição combina representação política e mecanismos de participação direta.",
+      "Incorreto. A Constituição combina representação política e mecanismos de participação direta."
+    ],
+    "legalBasis": "CF, art. 1º, parágrafo único; art. 14",
+    "reference": "CF, art. 1º, parágrafo único; art. 14",
+    "trap": "Não reduzir a soberania popular ao voto representativo.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Constituição Federal — TSE",
+        "url": "https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00009",
+    "title": "Promulgação da emenda",
+    "disc": "Direito Constitucional",
+    "topic": "Teoria da Constituição e poder constituinte",
+    "subtopic": "Promulgação da emenda",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Após aprovação regular de PEC nas duas Casas, o Presidente da República anuncia que vetará parte do texto. Qual providência é constitucionalmente adequada?",
+    "opts": [
+      "Submeter a PEC ao veto parcial.",
+      "Promulgar pelas Mesas da Câmara e do Senado.",
+      "Remeter ao STF para sanção.",
+      "Realizar referendo obrigatório.",
+      "Promulgar somente pela Mesa do Senado."
+    ],
+    "right": 1,
+    "comment": "A promulgação compete às duas Mesas, sem sanção presidencial.",
+    "optionComments": [
+      "Emendas não se submetem a veto presidencial.",
+      "A promulgação compete às duas Mesas, sem sanção presidencial.",
+      "O STF não sanciona emendas.",
+      "Não há referendo obrigatório nesse procedimento.",
+      "A competência é conjunta."
+    ],
+    "legalBasis": "CF, art. 60, § 3º",
+    "reference": "CF, art. 60, § 3º",
+    "trap": "Não aplicar o rito de sanção das leis à PEC.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00010",
+    "title": "Quórum de reforma",
+    "disc": "Direito Constitucional",
+    "topic": "Teoria da Constituição e poder constituinte",
+    "subtopic": "Quórum de reforma",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Uma PEC recebeu 308 votos na Câmara, em apenas um turno, e 49 votos no Senado em dois turnos. Qual conclusão?",
+    "opts": [
+      "Está aprovada.",
+      "Depende de sanção.",
+      "O Senado deve votar novamente por maioria simples.",
+      "Ainda precisa de segundo turno na Câmara, com três quintos.",
+      "Basta sessão conjunta."
+    ],
+    "right": 3,
+    "comment": "A Câmara precisa aprovar a PEC em dois turnos, com pelo menos 308 votos em cada; o Senado precisa de 49 votos em cada turno. Não há sanção presidencial.",
+    "optionComments": [
+      "Um único turno na Câmara não basta.",
+      "PEC não se submete à sanção presidencial.",
+      "O Senado exige três quintos, não maioria simples.",
+      "Correta: falta o segundo turno na Câmara com 308 votos favoráveis.",
+      "A votação ocorre separadamente em cada Casa."
+    ],
+    "legalBasis": "CF, art. 60, § 2º",
+    "reference": "CF, art. 60, § 2º",
+    "trap": "Quórum suficiente em um turno não supre o outro.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00011",
+    "title": "Cláusulas pétreas",
+    "disc": "Direito Constitucional",
+    "topic": "Teoria da Constituição e poder constituinte",
+    "subtopic": "Cláusulas pétreas",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Muito difícil",
+    "prompt": "PEC pretende extinguir a independência do Judiciário, subordinando suas decisões ao Executivo. A comissão sustenta que somente a revogação literal do art. 2º seria proibida. Assinale a conclusão correta.",
+    "opts": [
+      "A proposta é inadmissível por tender a abolir a separação dos Poderes.",
+      "É válida se aprovada por unanimidade.",
+      "É válida mediante plebiscito.",
+      "Somente o federalismo é protegido.",
+      "A vedação vale apenas para leis ordinárias."
+    ],
+    "right": 0,
+    "comment": "O art. 60, § 4º, III, impede até a deliberação de PEC tendente a abolir a separação dos Poderes, inclusive por esvaziamento material.",
+    "optionComments": [
+      "Correta: a subordinação das decisões judiciais ao Executivo compromete a separação dos Poderes.",
+      "Unanimidade não supera limite material ao poder de reforma.",
+      "Plebiscito não afasta cláusula pétrea.",
+      "A separação dos Poderes também é protegida.",
+      "O limite incide precisamente sobre propostas de emenda."
+    ],
+    "legalBasis": "CF, art. 60, § 4º, III",
+    "reference": "CF, art. 60, § 4º, III",
+    "trap": "A expressão tendente a abolir alcança esvaziamentos indiretos.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00012",
+    "title": "Recepção",
+    "disc": "Direito Constitucional",
+    "topic": "Teoria da Constituição e poder constituinte",
+    "subtopic": "Recepção",
+    "contentType": "doutrina",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Muito difícil",
+    "prompt": "Lei ordinária anterior à Constituição disciplina matéria que a nova ordem reserva à lei complementar. Seu conteúdo é integralmente compatível com a nova Constituição. Considerando a teoria da recepção, assinale a alternativa correta.",
+    "opts": [
+      "É automaticamente nula pela forma original.",
+      "Deve ser republicada como emenda.",
+      "Pode ser recebida com força de lei complementar na matéria reservada.",
+      "É recebida com hierarquia constitucional.",
+      "Depende sempre de ratificação expressa."
+    ],
+    "right": 2,
+    "comment": "A forma exigida pela nova ordem rege alterações futuras; a compatibilidade material permite a recepção.",
+    "optionComments": [
+      "A recepção examina compatibilidade material.",
+      "Republicação como emenda não é requisito.",
+      "A forma exigida pela nova ordem rege alterações futuras; a compatibilidade material permite a recepção.",
+      "Recepção não a transforma em norma constitucional.",
+      "A recepção não exige ratificação geral."
+    ],
+    "legalBasis": "Teoria da recepção constitucional; CF, art. 59",
+    "reference": "Teoria da recepção constitucional; CF, art. 59",
+    "trap": "Não confundir recepção material com validade formal originária.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": null
+  },
+  {
+    "id": "DC-00013",
+    "title": "Mutação constitucional",
+    "disc": "Direito Constitucional",
+    "topic": "Teoria da Constituição e poder constituinte",
+    "subtopic": "Mutação constitucional",
+    "contentType": "doutrina",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Muito difícil",
+    "prompt": "Sem alteração da redação constitucional, a interpretação consolidada de uma disposição evolui dentro de seus limites semânticos e estruturais. Qual fenômeno descreve essa hipótese?",
+    "opts": [
+      "Repristinação.",
+      "Revisão constitucional formal.",
+      "Desconstitucionalização.",
+      "Recepção.",
+      "Mutação constitucional."
+    ],
+    "right": 4,
+    "comment": "É mudança informal de sentido, sujeita aos limites da Constituição.",
+    "optionComments": [
+      "Repristinação refere-se ao retorno de norma revogada.",
+      "Revisão pressupõe mudança formal.",
+      "Refere-se à subsistência de antigas normas constitucionais como infraconstitucionais.",
+      "Recepção examina normas anteriores à nova ordem.",
+      "É mudança informal de sentido, sujeita aos limites da Constituição."
+    ],
+    "legalBasis": "Teoria da mutação constitucional; CF, art. 60 (contraste)",
+    "reference": "Teoria da mutação constitucional; CF, art. 60 (contraste)",
+    "trap": "Mudança interpretativa não autoriza reescrever livremente a Constituição.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": null
+  },
+  {
+    "id": "DC-00014",
+    "title": "Mandado de injunção",
+    "disc": "Direito Constitucional",
+    "topic": "Teoria da Constituição e poder constituinte",
+    "subtopic": "Mandado de injunção",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Muito difícil",
+    "prompt": "Servidor demonstra que a ausência de norma regulamentadora inviabiliza o exercício de direito constitucional de sua titularidade. Qual instrumento constitucional se destina especificamente a enfrentar essa inviabilidade?",
+    "opts": [
+      "Habeas data.",
+      "Mandado de injunção.",
+      "Habeas corpus em qualquer hipótese.",
+      "Ação popular independentemente de lesão.",
+      "Reclamação administrativa obrigatória."
+    ],
+    "right": 1,
+    "comment": "O remédio enfrenta omissão normativa que inviabiliza o exercício do direito constitucional.",
+    "optionComments": [
+      "Destina-se a dados pessoais.",
+      "O remédio enfrenta omissão normativa que inviabiliza o exercício do direito constitucional.",
+      "Protege a liberdade de locomoção.",
+      "Tem objetos e requisitos próprios.",
+      "Não é o remédio constitucional específico."
+    ],
+    "legalBasis": "CF, art. 5º, LXXI",
+    "reference": "CF, art. 5º, LXXI",
+    "trap": "Distinguir omissão normativa de simples ilegalidade administrativa.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Constituição Federal — TSE",
+        "url": "https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00015",
+    "title": "Iniciativa de PEC",
+    "disc": "Direito Constitucional",
+    "topic": "Teoria da Constituição e poder constituinte",
+    "subtopic": "Iniciativa de PEC",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "É legitimado a apresentar proposta de emenda à Constituição Federal:",
+    "opts": [
+      "Qualquer governador isoladamente.",
+      "O presidente do STF.",
+      "Um quinto dos senadores.",
+      "O Presidente da República.",
+      "Qualquer comissão parlamentar."
+    ],
+    "right": 3,
+    "comment": "Está expressamente legitimado.",
+    "optionComments": [
+      "Não há essa hipótese.",
+      "Não integra o rol.",
+      "O mínimo parlamentar é um terço.",
+      "Está expressamente legitimado.",
+      "Comissão não é legitimada de forma autônoma."
+    ],
+    "legalBasis": "CF, art. 60, I a III",
+    "reference": "CF, art. 60, I a III",
+    "trap": "Não confundir iniciativa de lei com iniciativa de PEC.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00016",
+    "title": "Hierarquia dos tratados",
+    "disc": "Direito Constitucional",
+    "topic": "Teoria da Constituição e poder constituinte",
+    "subtopic": "Hierarquia dos tratados",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Muito difícil",
+    "prompt": "Tratado de direitos humanos aprovado em cada Casa do Congresso, em dois turnos, por três quintos dos respectivos membros, será equivalente a:",
+    "opts": [
+      "Lei ordinária.",
+      "Decreto autônomo.",
+      "Emenda constitucional.",
+      "Lei delegada.",
+      "Resolução do Senado."
+    ],
+    "right": 2,
+    "comment": "É a equivalência expressamente prevista.",
+    "optionComments": [
+      "O rito especial confere equivalência constitucional.",
+      "Não se trata de decreto autônomo.",
+      "É a equivalência expressamente prevista.",
+      "Não há delegação legislativa.",
+      "A aprovação ocorre nas duas Casas."
+    ],
+    "legalBasis": "CF, art. 5º, § 3º",
+    "reference": "CF, art. 5º, § 3º",
+    "trap": "O rito qualificado é indispensável para essa equivalência.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Constituição Federal — TSE",
+        "url": "https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00017",
+    "title": "Fundamentos e objetivos",
+    "disc": "Direito Constitucional",
+    "topic": "Teoria da Constituição e poder constituinte",
+    "subtopic": "Fundamentos e objetivos",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Qual elemento é expressamente classificado como fundamento da República, e não como objetivo fundamental ou princípio internacional?",
+    "opts": [
+      "Defesa da paz.",
+      "Redução das desigualdades regionais.",
+      "Solução pacífica dos conflitos.",
+      "Garantia do desenvolvimento nacional.",
+      "Pluralismo político."
+    ],
+    "right": 4,
+    "comment": "Fundamento previsto no art. 1º.",
+    "optionComments": [
+      "Princípio internacional.",
+      "Objetivo fundamental.",
+      "Princípio internacional.",
+      "Objetivo fundamental.",
+      "Fundamento previsto no art. 1º."
+    ],
+    "legalBasis": "CF, arts. 1º, 3º e 4º",
+    "reference": "CF, arts. 1º, 3º e 4º",
+    "trap": "Separar os três róis constitucionais.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Constituição Federal — TSE",
+        "url": "https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00018",
+    "title": "Limites circunstanciais",
+    "disc": "Direito Constitucional",
+    "topic": "Teoria da Constituição e poder constituinte",
+    "subtopic": "Limites circunstanciais",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Qual situação impede a alteração formal da Constituição Federal?",
+    "opts": [
+      "Estado de defesa.",
+      "Recesso parlamentar, por si só.",
+      "Ano eleitoral.",
+      "Calamidade municipal, por si só.",
+      "Vacância ministerial."
+    ],
+    "right": 0,
+    "comment": "É limite circunstancial expresso.",
+    "optionComments": [
+      "É limite circunstancial expresso.",
+      "Não integra o rol do § 1º.",
+      "Não é limite circunstancial constitucional.",
+      "Não equivale automaticamente a estado de defesa.",
+      "Não impede reforma constitucional."
+    ],
+    "legalBasis": "CF, art. 60, § 1º",
+    "reference": "CF, art. 60, § 1º",
+    "trap": "Não ampliar o rol de limites circunstanciais.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00019",
+    "title": "Direitos fundamentais",
+    "disc": "Direito Constitucional",
+    "topic": "Teoria da Constituição e poder constituinte",
+    "subtopic": "Direitos fundamentais",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Sobre a aplicação das normas definidoras de direitos e garantias fundamentais, assinale a alternativa correta.",
+    "opts": [
+      "Todas são necessariamente de eficácia plena.",
+      "A Constituição determina aplicação imediata.",
+      "Dependem sempre de lei complementar.",
+      "São apenas recomendações políticas.",
+      "Somente direitos individuais possuem força normativa."
+    ],
+    "right": 1,
+    "comment": "É a diretriz expressa; certas normas ainda exigem concretização legislativa.",
+    "optionComments": [
+      "Aplicação imediata não elimina diferentes graus de eficácia.",
+      "É a diretriz expressa; certas normas ainda exigem concretização legislativa.",
+      "Não existe essa exigência geral.",
+      "Possuem força normativa.",
+      "A força normativa não se restringe a essa categoria."
+    ],
+    "legalBasis": "CF, art. 5º, § 1º",
+    "reference": "CF, art. 5º, § 1º",
+    "trap": "Aplicação imediata não significa eficácia plena universal.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Constituição Federal — TSE",
+        "url": "https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00020",
+    "title": "Federalismo e soberania",
+    "disc": "Direito Constitucional",
+    "topic": "Teoria da Constituição e poder constituinte",
+    "subtopic": "Federalismo e soberania",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Muito difícil",
+    "prompt": "Um Estado-membro aprova ato declarando sua independência da Federação brasileira. Qual fundamento constitucional impede essa pretensão?",
+    "opts": [
+      "A autonomia estadual é soberania internacional.",
+      "A União pode admitir secessão por lei ordinária.",
+      "A separação depende apenas de referendo estadual.",
+      "A forma federativa e a união indissolúvel impedem a secessão unilateral.",
+      "A Federação é mera opção administrativa revogável."
+    ],
+    "right": 3,
+    "comment": "A Federação é indissolúvel e protegida contra propostas tendentes à sua abolição.",
+    "optionComments": [
+      "Autonomia não equivale a soberania.",
+      "Lei ordinária não supera a indissolubilidade.",
+      "Referendo não cria direito de secessão.",
+      "A Federação é indissolúvel e protegida contra propostas tendentes à sua abolição.",
+      "É elemento estrutural constitucional."
+    ],
+    "legalBasis": "CF, arts. 1º, 18 e 60, § 4º, I",
+    "reference": "CF, arts. 1º, 18 e 60, § 4º, I",
+    "trap": "Autonomia dos entes não significa direito de secessão.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Constituição Federal — TSE",
+        "url": "https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00021",
+    "title": "Inviolabilidade domiciliar",
+    "disc": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "subtopic": "Inviolabilidade domiciliar",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Durante a noite, a mera existência de mandado judicial de busca autoriza ingresso domiciliar sem consentimento, ainda que ausentes flagrante, desastre ou necessidade de socorro.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "Item errado: à noite, a ordem judicial isolada não basta.",
+    "optionComments": [
+      "Alternativa incorreta. Item errado: à noite, a ordem judicial isolada não basta.",
+      "Alternativa correta. Item errado: à noite, a ordem judicial isolada não basta."
+    ],
+    "legalBasis": "CF, art. 5º, XI",
+    "reference": "CF, art. 5º, XI",
+    "trap": "Distinguir mandado de flagrante.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Constituição Federal — TSE",
+        "url": "https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00022",
+    "title": "Reunião",
+    "disc": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "subtopic": "Reunião",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Uma reunião pacífica, sem armas, em local aberto ao público, exige autorização prévia da autoridade competente.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "Item errado: a Constituição exige prévio aviso e respeito à reunião anteriormente convocada.",
+    "optionComments": [
+      "Alternativa incorreta. Item errado: a Constituição exige prévio aviso e respeito à reunião anteriormente convocada.",
+      "Alternativa correta. Item errado: a Constituição exige prévio aviso e respeito à reunião anteriormente convocada."
+    ],
+    "legalBasis": "CF, art. 5º, XVI",
+    "reference": "CF, art. 5º, XVI",
+    "trap": "Aviso não equivale a autorização.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Constituição Federal — TSE",
+        "url": "https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00023",
+    "title": "Associação",
+    "disc": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "subtopic": "Associação",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "A suspensão compulsória das atividades de associação exige decisão judicial, mas não necessariamente trânsito em julgado.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "Item correto: o trânsito em julgado é exigido para dissolução compulsória.",
+    "optionComments": [
+      "Alternativa correta. Item correto: o trânsito em julgado é exigido para dissolução compulsória.",
+      "Alternativa incorreta. Item correto: o trânsito em julgado é exigido para dissolução compulsória."
+    ],
+    "legalBasis": "CF, art. 5º, XIX",
+    "reference": "CF, art. 5º, XIX",
+    "trap": "Suspensão e dissolução têm requisitos distintos.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Constituição Federal — TSE",
+        "url": "https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00024",
+    "title": "Propriedade",
+    "disc": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "subtopic": "Propriedade",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Em situação de iminente perigo público, o uso de propriedade particular pela autoridade competente gera direito a indenização ulterior se houver dano.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "Item correto: a requisição administrativa segue essa regra.",
+    "optionComments": [
+      "Alternativa correta. Item correto: a requisição administrativa segue essa regra.",
+      "Alternativa incorreta. Item correto: a requisição administrativa segue essa regra."
+    ],
+    "legalBasis": "CF, art. 5º, XXV",
+    "reference": "CF, art. 5º, XXV",
+    "trap": "Não confundir requisição e desapropriação.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Constituição Federal — TSE",
+        "url": "https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00025",
+    "title": "Prova ilícita",
+    "disc": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "subtopic": "Prova ilícita",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "A Constituição admite expressamente provas obtidas por meios ilícitos quando o crime investigado for hediondo.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "Item errado: a gravidade do crime não cria a exceção descrita.",
+    "optionComments": [
+      "Alternativa incorreta. Item errado: a gravidade do crime não cria a exceção descrita.",
+      "Alternativa correta. Item errado: a gravidade do crime não cria a exceção descrita."
+    ],
+    "legalBasis": "CF, art. 5º, LVI",
+    "reference": "CF, art. 5º, LVI",
+    "trap": "Gravidade não é autorização constitucional.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Constituição Federal — TSE",
+        "url": "https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00026",
+    "title": "Prisão civil",
+    "disc": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "subtopic": "Prisão civil",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "O texto constitucional prevê expressamente a possibilidade de prisão civil por inadimplemento voluntário e inescusável de obrigação alimentícia.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "Item correto: a hipótese consta do texto constitucional.",
+    "optionComments": [
+      "Alternativa correta. Item correto: a hipótese consta do texto constitucional.",
+      "Alternativa incorreta. Item correto: a hipótese consta do texto constitucional."
+    ],
+    "legalBasis": "CF, art. 5º, LXVII",
+    "reference": "CF, art. 5º, LXVII",
+    "trap": "A questão trata da obrigação alimentar, não do depositário infiel.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Constituição Federal — TSE",
+        "url": "https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00027",
+    "title": "Assistência jurídica",
+    "disc": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "subtopic": "Assistência jurídica",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "A assistência jurídica integral e gratuita é assegurada pelo Estado aos que comprovarem insuficiência de recursos.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "Item correto: a garantia abrange assistência jurídica integral.",
+    "optionComments": [
+      "Alternativa correta. Item correto: a garantia abrange assistência jurídica integral.",
+      "Alternativa incorreta. Item correto: a garantia abrange assistência jurídica integral."
+    ],
+    "legalBasis": "CF, art. 5º, LXXIV",
+    "reference": "CF, art. 5º, LXXIV",
+    "trap": "Assistência jurídica é mais ampla que gratuidade processual.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Constituição Federal — TSE",
+        "url": "https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00028",
+    "title": "Dados pessoais",
+    "disc": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "subtopic": "Dados pessoais",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "A proteção constitucional dos dados pessoais exclui expressamente os dados tratados em meios digitais.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "Item errado: o inciso LXXIX contempla expressamente meios digitais.",
+    "optionComments": [
+      "Alternativa incorreta. Item errado: o inciso LXXIX contempla expressamente meios digitais.",
+      "Alternativa correta. Item errado: o inciso LXXIX contempla expressamente meios digitais."
+    ],
+    "legalBasis": "CF, art. 5º, LXXIX",
+    "reference": "CF, art. 5º, LXXIX",
+    "trap": "A proteção não se restringe a registros físicos.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Constituição Federal — TSE",
+        "url": "https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00029",
+    "title": "Habeas corpus",
+    "disc": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "subtopic": "Habeas corpus",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Um investigado sofre ameaça concreta de prisão ilegal. Qual instrumento constitucional é especificamente destinado à tutela da liberdade de locomoção?",
+    "opts": [
+      "Habeas data",
+      "Mandado de injunção",
+      "Habeas corpus",
+      "Ação popular",
+      "Direito de certidão"
+    ],
+    "right": 2,
+    "comment": "O HC protege a locomoção contra ilegalidade ou abuso de poder, inclusive ameaça.",
+    "optionComments": [
+      "Tutela dados pessoais.",
+      "Combate omissão normativa impeditiva.",
+      "O HC protege a locomoção contra ilegalidade ou abuso de poder, inclusive ameaça.",
+      "Tutela bens jurídicos coletivos especificados na Constituição.",
+      "Não é ação destinada à liberdade de locomoção."
+    ],
+    "legalBasis": "CF, art. 5º, LXVIII",
+    "reference": "CF, art. 5º, LXVIII",
+    "trap": "HC também pode ser preventivo.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Constituição Federal — TSE",
+        "url": "https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00030",
+    "title": "Habeas data",
+    "disc": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "subtopic": "Habeas data",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Uma pessoa pretende retificar informação sobre si em cadastro governamental. Considerando apenas o objeto constitucional do remédio, qual é o instrumento específico?",
+    "opts": [
+      "Mandado de injunção",
+      "Habeas data",
+      "Habeas corpus",
+      "Ação popular",
+      "Ação direta de inconstitucionalidade"
+    ],
+    "right": 1,
+    "comment": "O HD permite retificação de dados pessoais em registros governamentais ou de caráter público. O enunciado limita-se ao objeto constitucional, sem examinar os requisitos processuais da impetração.",
+    "optionComments": [
+      "Pressupõe omissão normativa.",
+      "O HD permite retificação de dados pessoais em registros governamentais ou de caráter público. O enunciado limita-se ao objeto constitucional, sem examinar os requisitos processuais da impetração.",
+      "Protege locomoção.",
+      "Impugna atos lesivos a bens coletivos previstos na CF.",
+      "Controle abstrato não é instrumento de retificação individual."
+    ],
+    "legalBasis": "CF, art. 5º, LXXII",
+    "reference": "CF, art. 5º, LXXII",
+    "trap": "O objeto é dado do próprio impetrante; requisitos processuais são questão distinta.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Constituição Federal — TSE",
+        "url": "https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00031",
+    "title": "Mandado de segurança",
+    "disc": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "subtopic": "Mandado de segurança",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Uma autoridade pública viola direito líquido e certo documentalmente demonstrável, não tutelado por HC ou HD. Qual garantia é especificamente prevista para esse caso?",
+    "opts": [
+      "Ação popular",
+      "Habeas corpus",
+      "Habeas data",
+      "Mandado de segurança",
+      "Mandado de injunção"
+    ],
+    "right": 3,
+    "comment": "O MS protege direito líquido e certo contra ilegalidade ou abuso de poder nas condições descritas.",
+    "optionComments": [
+      "Não é remédio geral para direito individual.",
+      "Exige ameaça ou lesão à locomoção.",
+      "Tem objeto ligado a dados pessoais.",
+      "O MS protege direito líquido e certo contra ilegalidade ou abuso de poder nas condições descritas.",
+      "Exige omissão normativa impeditiva."
+    ],
+    "legalBasis": "CF, art. 5º, LXIX",
+    "reference": "CF, art. 5º, LXIX",
+    "trap": "O MS é residual em relação ao HC e HD.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Constituição Federal — TSE",
+        "url": "https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00032",
+    "title": "Mandado de segurança coletivo",
+    "disc": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "subtopic": "Mandado de segurança coletivo",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Qual entidade possui legitimidade constitucional expressa para impetrar mandado de segurança coletivo, independentemente do requisito de um ano previsto para associações?",
+    "opts": [
+      "Partido político com representação no Congresso Nacional",
+      "Qualquer eleitor",
+      "Empresa privada em nome de consumidores",
+      "Grupo informal de moradores",
+      "Partido sem representação parlamentar no Congresso"
+    ],
+    "right": 0,
+    "comment": "A representação no Congresso satisfaz o requisito constitucional específico.",
+    "optionComments": [
+      "A representação no Congresso satisfaz o requisito constitucional específico.",
+      "Cidadania é requisito da ação popular, não dessa hipótese.",
+      "Não consta do rol constitucional indicado.",
+      "Não corresponde a entidade legitimada.",
+      "Falta representação no Congresso."
+    ],
+    "legalBasis": "CF, art. 5º, LXX",
+    "reference": "CF, art. 5º, LXX",
+    "trap": "Não estender automaticamente o requisito temporal das associações aos partidos.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Constituição Federal — TSE",
+        "url": "https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00033",
+    "title": "Mandado de injunção",
+    "disc": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "subtopic": "Mandado de injunção",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "A ausência de norma regulamentadora torna inviável o exercício de prerrogativa inerente à cidadania. Qual remédio constitucional foi concebido para essa situação?",
+    "opts": [
+      "Habeas data",
+      "Ação popular",
+      "Mandado de injunção",
+      "Habeas corpus",
+      "Direito de petição"
+    ],
+    "right": 2,
+    "comment": "O MI enfrenta a inviabilidade do exercício de direitos e prerrogativas por falta de regulamentação.",
+    "optionComments": [
+      "Não combate omissão normativa.",
+      "Tem objeto diverso.",
+      "O MI enfrenta a inviabilidade do exercício de direitos e prerrogativas por falta de regulamentação.",
+      "Tutela liberdade de locomoção.",
+      "Não substitui o remédio jurisdicional específico."
+    ],
+    "legalBasis": "CF, art. 5º, LXXI",
+    "reference": "CF, art. 5º, LXXI",
+    "trap": "Não basta mera insatisfação com norma existente.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Constituição Federal — TSE",
+        "url": "https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00034",
+    "title": "Ação popular",
+    "disc": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "subtopic": "Ação popular",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Um cidadão pretende anular ato lesivo à moralidade administrativa. Qual alternativa descreve corretamente a garantia constitucional?",
+    "opts": [
+      "Somente o Ministério Público pode ajuizar.",
+      "O autor sempre paga custas.",
+      "A ação só protege patrimônio econômico.",
+      "A legitimidade é de qualquer pessoa jurídica.",
+      "O cidadão pode ajuizar ação popular, com isenção de custas e sucumbência salvo comprovada má-fé."
+    ],
+    "right": 4,
+    "comment": "A alternativa reúne legitimidade, objeto e regime de despesas previstos na CF.",
+    "optionComments": [
+      "A CF atribui legitimidade ao cidadão.",
+      "Há isenção constitucional ressalvada má-fé.",
+      "Moralidade administrativa também é protegida.",
+      "A legitimidade constitucional é do cidadão.",
+      "A alternativa reúne legitimidade, objeto e regime de despesas previstos na CF."
+    ],
+    "legalBasis": "CF, art. 5º, LXXIII",
+    "reference": "CF, art. 5º, LXXIII",
+    "trap": "Lesão à moralidade não exige necessariamente dano econômico.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Constituição Federal — TSE",
+        "url": "https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00035",
+    "title": "Direito de petição",
+    "disc": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "subtopic": "Direito de petição",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Sobre o direito de petição aos Poderes Públicos, assinale a alternativa correta.",
+    "opts": [
+      "Depende de taxa.",
+      "É exclusivo de advogados.",
+      "É assegurado independentemente de taxas para defesa de direitos ou contra ilegalidade ou abuso de poder.",
+      "É exclusivo de servidores públicos.",
+      "Exige ação judicial prévia."
+    ],
+    "right": 2,
+    "comment": "Corresponde à garantia constitucional.",
+    "optionComments": [
+      "A CF dispensa taxas.",
+      "Não há exclusividade constitucional de advogado.",
+      "Corresponde à garantia constitucional.",
+      "Não há restrição a servidores.",
+      "Não depende de ação judicial prévia."
+    ],
+    "legalBasis": "CF, art. 5º, XXXIV, a",
+    "reference": "CF, art. 5º, XXXIV, a",
+    "trap": "Petição não se confunde com ação judicial.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Constituição Federal — TSE",
+        "url": "https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00036",
+    "title": "Extradição",
+    "disc": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "subtopic": "Extradição",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Segundo a Constituição, o brasileiro naturalizado pode ser extraditado em qual hipótese?",
+    "opts": [
+      "Qualquer crime posterior à naturalização.",
+      "Crime comum anterior à naturalização ou comprovado envolvimento em tráfico ilícito de entorpecentes e drogas afins, na forma da lei.",
+      "Crime de opinião exclusivamente.",
+      "Qualquer infração administrativa.",
+      "Nunca, em nenhuma hipótese."
+    ],
+    "right": 1,
+    "comment": "São as exceções constitucionais aplicáveis ao naturalizado.",
+    "optionComments": [
+      "Crime comum posterior não satisfaz essa hipótese.",
+      "São as exceções constitucionais aplicáveis ao naturalizado.",
+      "Crime de opinião não autoriza extradição de estrangeiro.",
+      "Infração administrativa não é hipótese indicada.",
+      "A vedação não é absoluta para naturalizados."
+    ],
+    "legalBasis": "CF, art. 5º, LI e LII",
+    "reference": "CF, art. 5º, LI e LII",
+    "trap": "Distinguir brasileiro nato e naturalizado.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Constituição Federal — TSE",
+        "url": "https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00037",
+    "title": "Penas proibidas",
+    "disc": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "subtopic": "Penas proibidas",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Qual pena é vedada pela Constituição sem a ressalva de guerra declarada prevista para a pena de morte?",
+    "opts": [
+      "Multa",
+      "Perda de bens",
+      "Suspensão de direitos",
+      "Banimento",
+      "Privação de liberdade"
+    ],
+    "right": 3,
+    "comment": "Banimento integra o rol de penas proibidas.",
+    "optionComments": [
+      "É modalidade admitida.",
+      "É modalidade admitida.",
+      "É modalidade admitida.",
+      "Banimento integra o rol de penas proibidas.",
+      "É modalidade admitida."
+    ],
+    "legalBasis": "CF, art. 5º, XLVI e XLVII",
+    "reference": "CF, art. 5º, XLVI e XLVII",
+    "trap": "A exceção de guerra declarada refere-se à pena de morte.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Constituição Federal — TSE",
+        "url": "https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00038",
+    "title": "Identificação criminal",
+    "disc": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "subtopic": "Identificação criminal",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Uma pessoa civilmente identificada é investigada. Segundo o texto constitucional, a identificação criminal:",
+    "opts": [
+      "É sempre obrigatória.",
+      "É sempre proibida.",
+      "Depende exclusivamente da vontade da vítima.",
+      "É obrigatória para toda contravenção.",
+      "Não será realizada, salvo nas hipóteses previstas em lei."
+    ],
+    "right": 4,
+    "comment": "A identificação civil afasta a criminal como regra, ressalvadas hipóteses legais.",
+    "optionComments": [
+      "A regra constitucional é a dispensa.",
+      "Há exceções legais.",
+      "A vítima não define a exceção constitucional.",
+      "Não existe essa regra constitucional.",
+      "A identificação civil afasta a criminal como regra, ressalvadas hipóteses legais."
+    ],
+    "legalBasis": "CF, art. 5º, LVIII",
+    "reference": "CF, art. 5º, LVIII",
+    "trap": "Não transformar regra em proibição absoluta.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Constituição Federal — TSE",
+        "url": "https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00039",
+    "title": "Contraditório",
+    "disc": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "subtopic": "Contraditório",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "A Constituição assegura contraditório e ampla defesa expressamente:",
+    "opts": [
+      "A litigantes em processo judicial ou administrativo e aos acusados em geral.",
+      "Somente ao réu preso.",
+      "Somente no processo penal.",
+      "Apenas após sentença.",
+      "Somente em processo judicial."
+    ],
+    "right": 0,
+    "comment": "A garantia possui esse alcance constitucional.",
+    "optionComments": [
+      "A garantia possui esse alcance constitucional.",
+      "Não depende de prisão.",
+      "Também abrange processos administrativos.",
+      "Não se limita à fase posterior à sentença.",
+      "A CF inclui expressamente processo administrativo."
+    ],
+    "legalBasis": "CF, art. 5º, LV",
+    "reference": "CF, art. 5º, LV",
+    "trap": "Não restringir a garantia ao processo penal.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Constituição Federal — TSE",
+        "url": "https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00040",
+    "title": "Gratuidade constitucional",
+    "disc": "Direito Constitucional",
+    "topic": "Direitos e garantias fundamentais",
+    "subtopic": "Gratuidade constitucional",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Quais ações são expressamente gratuitas por determinação do art. 5º, LXXVII?",
+    "opts": [
+      "Mandado de segurança e ação popular em qualquer situação",
+      "Habeas corpus e habeas data",
+      "Mandado de injunção e mandado de segurança",
+      "Todas as ações judiciais",
+      "Apenas habeas corpus"
+    ],
+    "right": 1,
+    "comment": "Ambas são expressamente gratuitas.",
+    "optionComments": [
+      "A ação popular tem disciplina própria; MS não consta desse inciso.",
+      "Ambas são expressamente gratuitas.",
+      "Não são as ações enumeradas no inciso.",
+      "Não existe gratuidade universal.",
+      "O habeas data também está incluído."
+    ],
+    "legalBasis": "CF, art. 5º, LXXVII",
+    "reference": "CF, art. 5º, LXXVII",
+    "trap": "Distinguir gratuidade expressa e assistência jurídica.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Constituição Federal — TSE",
+        "url": "https://www.tse.jus.br/legislacao/codigo-eleitoral/constituicao-federal/constituicao-da-republica-federativa-do-brasil"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00041",
+    "title": "Reserva de plenário",
+    "disc": "Direito Constitucional",
+    "topic": "Controle de constitucionalidade",
+    "subtopic": "Reserva de plenário",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A declaração de inconstitucionalidade por tribunal exige maioria absoluta dos membros do tribunal ou do órgão especial.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "A reserva de plenário exige maioria absoluta, não maioria simples.",
+    "optionComments": [
+      "A reserva de plenário exige maioria absoluta, não maioria simples.",
+      "Incorreto: A reserva de plenário exige maioria absoluta, não maioria simples."
+    ],
+    "legalBasis": "CF, art. 97",
+    "reference": "CF, art. 97",
+    "trap": "Distinguir a regra específica de institutos próximos: Reserva de plenário.",
+    "sources": [
+      {
+        "title": "CF, art. 97 — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00042",
+    "title": "Controle difuso",
+    "disc": "Direito Constitucional",
+    "topic": "Controle de constitucionalidade",
+    "subtopic": "Controle difuso",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O controle difuso é reservado exclusivamente ao STF.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "Juízes e tribunais podem exercer controle incidental, observadas as regras aplicáveis.",
+    "optionComments": [
+      "Incorreto: Juízes e tribunais podem exercer controle incidental, observadas as regras aplicáveis.",
+      "Juízes e tribunais podem exercer controle incidental, observadas as regras aplicáveis."
+    ],
+    "legalBasis": "CF, arts. 97 e 102, III",
+    "reference": "CF, arts. 97 e 102, III",
+    "trap": "Distinguir a regra específica de institutos próximos: Controle difuso.",
+    "sources": [
+      {
+        "title": "CF, arts. 97 e 102, III — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00043",
+    "title": "ADI federal",
+    "disc": "Direito Constitucional",
+    "topic": "Controle de constitucionalidade",
+    "subtopic": "ADI federal",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O STF julga ADI contra lei ou ato normativo federal ou estadual.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "A competência originária indicada abrange atos federais e estaduais, não municipais.",
+    "optionComments": [
+      "A competência originária indicada abrange atos federais e estaduais, não municipais.",
+      "Incorreto: A competência originária indicada abrange atos federais e estaduais, não municipais."
+    ],
+    "legalBasis": "CF, art. 102, I, a",
+    "reference": "CF, art. 102, I, a",
+    "trap": "Distinguir a regra específica de institutos próximos: ADI federal.",
+    "sources": [
+      {
+        "title": "CF, art. 102, I, a — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00044",
+    "title": "ADC",
+    "disc": "Direito Constitucional",
+    "topic": "Controle de constitucionalidade",
+    "subtopic": "ADC",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A ADC perante o STF pode ter por objeto lei estadual.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "A Constituição restringe o objeto da ADC federal a atos federais.",
+    "optionComments": [
+      "Incorreto: A Constituição restringe o objeto da ADC federal a atos federais.",
+      "A Constituição restringe o objeto da ADC federal a atos federais."
+    ],
+    "legalBasis": "CF, art. 102, I, a",
+    "reference": "CF, art. 102, I, a",
+    "trap": "Distinguir a regra específica de institutos próximos: ADC.",
+    "sources": [
+      {
+        "title": "CF, art. 102, I, a — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00045",
+    "title": "Legitimidade do PGR",
+    "disc": "Direito Constitucional",
+    "topic": "Controle de constitucionalidade",
+    "subtopic": "Legitimidade do PGR",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O Procurador-Geral da República pode propor ADI e ADC.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "A legitimidade decorre diretamente do art. 103.",
+    "optionComments": [
+      "A legitimidade decorre diretamente do art. 103.",
+      "Incorreto: A legitimidade decorre diretamente do art. 103."
+    ],
+    "legalBasis": "CF, art. 103, VI",
+    "reference": "CF, art. 103, VI",
+    "trap": "Distinguir a regra específica de institutos próximos: Legitimidade do PGR.",
+    "sources": [
+      {
+        "title": "CF, art. 103, VI — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00046",
+    "title": "Partido político",
+    "disc": "Direito Constitucional",
+    "topic": "Controle de constitucionalidade",
+    "subtopic": "Partido político",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Qualquer partido registrado possui legitimidade para ADI, mesmo sem representação no Congresso.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "A representação no Congresso é requisito constitucional.",
+    "optionComments": [
+      "Incorreto: A representação no Congresso é requisito constitucional.",
+      "A representação no Congresso é requisito constitucional."
+    ],
+    "legalBasis": "CF, art. 103, VIII",
+    "reference": "CF, art. 103, VIII",
+    "trap": "Distinguir a regra específica de institutos próximos: Partido político.",
+    "sources": [
+      {
+        "title": "CF, art. 103, VIII — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00047",
+    "title": "Mesa legislativa",
+    "disc": "Direito Constitucional",
+    "topic": "Controle de constitucionalidade",
+    "subtopic": "Mesa legislativa",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A Mesa do Senado Federal é legitimada para propor ADI.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "O rol contempla a Mesa, não cada parlamentar individualmente.",
+    "optionComments": [
+      "O rol contempla a Mesa, não cada parlamentar individualmente.",
+      "Incorreto: O rol contempla a Mesa, não cada parlamentar individualmente."
+    ],
+    "legalBasis": "CF, art. 103, II a IV",
+    "reference": "CF, art. 103, II a IV",
+    "trap": "Distinguir a regra específica de institutos próximos: Mesa legislativa.",
+    "sources": [
+      {
+        "title": "CF, art. 103, II a IV — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00048",
+    "title": "Efeitos vinculantes",
+    "disc": "Direito Constitucional",
+    "topic": "Controle de constitucionalidade",
+    "subtopic": "Efeitos vinculantes",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Decisões definitivas de mérito em ADI e ADC vinculam apenas a administração federal.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "A eficácia vinculante alcança também as esferas estadual e municipal.",
+    "optionComments": [
+      "Incorreto: A eficácia vinculante alcança também as esferas estadual e municipal.",
+      "A eficácia vinculante alcança também as esferas estadual e municipal."
+    ],
+    "legalBasis": "CF, art. 102, § 2º",
+    "reference": "CF, art. 102, § 2º",
+    "trap": "Distinguir a regra específica de institutos próximos: Efeitos vinculantes.",
+    "sources": [
+      {
+        "title": "CF, art. 102, § 2º — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00049",
+    "title": "ADO",
+    "disc": "Direito Constitucional",
+    "topic": "Controle de constitucionalidade",
+    "subtopic": "ADO",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Após reconhecer omissão legislativa inconstitucional em ADO, qual providência está expressamente prevista no art. 103, § 2º, da CF?",
+    "opts": [
+      "Dissolver o Congresso.",
+      "Fixar automaticamente prazo constitucional de 30 dias para o Legislativo.",
+      "Revogar todas as leis relacionadas.",
+      "Dar ciência ao Poder competente para que adote as providências necessárias.",
+      "Extinguir o processo sem comunicar o órgão omisso."
+    ],
+    "right": 3,
+    "comment": "A comunicação ao Poder competente é prevista expressamente.",
+    "optionComments": [
+      "Não há dissolução do Congresso.",
+      "O prazo constitucional de 30 dias refere-se a órgão administrativo.",
+      "O reconhecimento de omissão não implica revogação geral.",
+      "A comunicação ao Poder competente é prevista expressamente.",
+      "A comunicação é justamente a providência constitucional."
+    ],
+    "legalBasis": "CF, art. 103, § 2º",
+    "reference": "CF, art. 103, § 2º",
+    "trap": "Distinguir objeto, competência, prazo ou quórum do instituto indicado.",
+    "sources": [
+      {
+        "title": "CF, art. 103, § 2º — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00050",
+    "title": "Omissão administrativa",
+    "disc": "Direito Constitucional",
+    "topic": "Controle de constitucionalidade",
+    "subtopic": "Omissão administrativa",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Segundo a literalidade do art. 103, § 2º, da CF, qual prazo é previsto para providências de órgão administrativo omisso?",
+    "opts": [
+      "120 dias.",
+      "5 dias.",
+      "15 dias.",
+      "60 dias.",
+      "30 dias."
+    ],
+    "right": 4,
+    "comment": "A CF prevê 30 dias; a Lei 9.868/1999, art. 12-H, § 1º, admite excepcionalmente prazo razoável fixado pelo Tribunal.",
+    "optionComments": [
+      "120 dias não é o prazo constitucional.",
+      "5 dias não é o prazo constitucional.",
+      "15 dias não é o prazo constitucional.",
+      "60 dias não é o prazo constitucional.",
+      "A CF prevê 30 dias; a Lei 9.868/1999, art. 12-H, § 1º, admite excepcionalmente prazo razoável fixado pelo Tribunal."
+    ],
+    "legalBasis": "CF, art. 103, § 2º",
+    "reference": "CF, art. 103, § 2º",
+    "trap": "Distinguir objeto, competência, prazo ou quórum do instituto indicado.",
+    "sources": [
+      {
+        "title": "CF, art. 103, § 2º — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      },
+      {
+        "title": "Lei 9.868/1999, art. 12-H — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9868.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00051",
+    "title": "ADPF",
+    "disc": "Direito Constitucional",
+    "topic": "Controle de constitucionalidade",
+    "subtopic": "ADPF",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Qual é a finalidade da ADPF prevista no caput do art. 1º da Lei 9.882/1999?",
+    "opts": [
+      "Prevenir ou reparar lesão a preceito fundamental causada por ato do Poder Público.",
+      "Cobrar tributos federais.",
+      "Substituir qualquer recurso judicial, sem restrições.",
+      "Resolver exclusivamente disputas contratuais privadas.",
+      "Declarar a constitucionalidade apenas de leis federais."
+    ],
+    "right": 0,
+    "comment": "É a finalidade legal da ADPF.",
+    "optionComments": [
+      "É a finalidade legal da ADPF.",
+      "Não é ação de cobrança.",
+      "A subsidiariedade limita seu cabimento.",
+      "O objeto pressupõe ato do Poder Público.",
+      "Essa descrição corresponde à ADC, não à ADPF."
+    ],
+    "legalBasis": "Lei 9.882/1999, art. 1º",
+    "reference": "Lei 9.882/1999, art. 1º",
+    "trap": "Distinguir objeto, competência, prazo ou quórum do instituto indicado.",
+    "sources": [
+      {
+        "title": "Lei 9.882/1999, art. 1º — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9882.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00052",
+    "title": "Subsidiariedade",
+    "disc": "Direito Constitucional",
+    "topic": "Controle de constitucionalidade",
+    "subtopic": "Subsidiariedade",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Existe outro meio eficaz de sanar a lesão a preceito fundamental. Segundo a Lei 9.882/1999, qual a consequência para a ADPF?",
+    "opts": [
+      "Admissão obrigatória.",
+      "Inadmissibilidade da ADPF.",
+      "Conversão automática em ADC.",
+      "Remessa obrigatória ao STJ.",
+      "Dispensa dos requisitos legais."
+    ],
+    "right": 1,
+    "comment": "Aplica-se a subsidiariedade.",
+    "optionComments": [
+      "A existência de meio eficaz impede a admissão.",
+      "Aplica-se a subsidiariedade.",
+      "Não há conversão automática prevista.",
+      "A competência da ADPF é do STF.",
+      "Os requisitos continuam exigíveis."
+    ],
+    "legalBasis": "Lei 9.882/1999, art. 4º, § 1º",
+    "reference": "Lei 9.882/1999, art. 4º, § 1º",
+    "trap": "Distinguir objeto, competência, prazo ou quórum do instituto indicado.",
+    "sources": [
+      {
+        "title": "Lei 9.882/1999, art. 4º, § 1º — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9882.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00053",
+    "title": "Modulação na ADI",
+    "disc": "Direito Constitucional",
+    "topic": "Controle de constitucionalidade",
+    "subtopic": "Modulação na ADI",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Em ADI, diante de razões de segurança jurídica, qual quórum permite ao STF modular os efeitos da declaração de inconstitucionalidade nos termos do art. 27?",
+    "opts": [
+      "Maioria simples dos presentes.",
+      "Unanimidade.",
+      "Dois terços dos membros.",
+      "Um terço dos membros.",
+      "Voto isolado do relator."
+    ],
+    "right": 2,
+    "comment": "São necessários oito votos em uma composição de onze ministros.",
+    "optionComments": [
+      "Maioria simples não basta.",
+      "Não se exige unanimidade.",
+      "São necessários oito votos em uma composição de onze ministros.",
+      "Um terço é insuficiente.",
+      "A decisão exige quórum colegiado qualificado."
+    ],
+    "legalBasis": "Lei 9.868/1999, art. 27",
+    "reference": "Lei 9.868/1999, art. 27",
+    "trap": "Distinguir objeto, competência, prazo ou quórum do instituto indicado.",
+    "sources": [
+      {
+        "title": "Lei 9.868/1999, art. 27 — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9868.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00054",
+    "title": "Desistência da ADI",
+    "disc": "Direito Constitucional",
+    "topic": "Controle de constitucionalidade",
+    "subtopic": "Desistência da ADI",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Após ajuizar ADI, o legitimado pretende desistir antes do julgamento. Qual solução decorre do art. 5º da Lei 9.868/1999?",
+    "opts": [
+      "Desistência livre.",
+      "Desistência mediante anuência do PGR.",
+      "Desistência mediante pagamento de custas.",
+      "Desistência inadmissível.",
+      "Desistência obrigatória se houver mudança de governo."
+    ],
+    "right": 3,
+    "comment": "A indisponibilidade da ação impede a desistência.",
+    "optionComments": [
+      "A lei veda a desistência.",
+      "A anuência não afasta a vedação.",
+      "Custas não afastam a vedação.",
+      "A indisponibilidade da ação impede a desistência.",
+      "Mudança de governo não institui essa obrigação."
+    ],
+    "legalBasis": "Lei 9.868/1999, art. 5º",
+    "reference": "Lei 9.868/1999, art. 5º",
+    "trap": "Distinguir objeto, competência, prazo ou quórum do instituto indicado.",
+    "sources": [
+      {
+        "title": "Lei 9.868/1999, art. 5º — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9868.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00055",
+    "title": "Desistência da ADC",
+    "disc": "Direito Constitucional",
+    "topic": "Controle de constitucionalidade",
+    "subtopic": "Desistência da ADC",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Em ADC já proposta, o autor pede desistência. Segundo o art. 16 da Lei 9.868/1999, qual providência é correta?",
+    "opts": [
+      "Homologar se o relator concordar.",
+      "Homologar se houver unanimidade.",
+      "Homologar antes da cautelar.",
+      "Homologar mediante autorização do Senado.",
+      "Não admitir a desistência."
+    ],
+    "right": 4,
+    "comment": "O art. 16 veda desistência.",
+    "optionComments": [
+      "A concordância do relator não basta.",
+      "A lei não prevê essa exceção.",
+      "A vedação surge com a propositura.",
+      "Não há autorização senatorial para afastá-la.",
+      "O art. 16 veda desistência."
+    ],
+    "legalBasis": "Lei 9.868/1999, art. 16",
+    "reference": "Lei 9.868/1999, art. 16",
+    "trap": "Distinguir objeto, competência, prazo ou quórum do instituto indicado.",
+    "sources": [
+      {
+        "title": "Lei 9.868/1999, art. 16 — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9868.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00056",
+    "title": "Quórum de julgamento",
+    "disc": "Direito Constitucional",
+    "topic": "Controle de constitucionalidade",
+    "subtopic": "Quórum de julgamento",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Qual o número mínimo de ministros presentes para decisão de mérito sobre constitucionalidade ou inconstitucionalidade em ADI ou ADC, segundo o art. 22?",
+    "opts": [
+      "Oito.",
+      "Cinco.",
+      "Seis.",
+      "Sete.",
+      "Onze."
+    ],
+    "right": 0,
+    "comment": "Oito é o quórum de presença.",
+    "optionComments": [
+      "Oito é o quórum de presença.",
+      "Cinco é insuficiente.",
+      "Seis corresponde ao número de votos exigido pelo art. 23, não à presença mínima.",
+      "Sete é insuficiente.",
+      "Não se exige presença de todos."
+    ],
+    "legalBasis": "Lei 9.868/1999, art. 22",
+    "reference": "Lei 9.868/1999, art. 22",
+    "trap": "Distinguir objeto, competência, prazo ou quórum do instituto indicado.",
+    "sources": [
+      {
+        "title": "Lei 9.868/1999, art. 22 — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9868.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00057",
+    "title": "Recurso em ADI",
+    "disc": "Direito Constitucional",
+    "topic": "Controle de constitucionalidade",
+    "subtopic": "Recurso em ADI",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Qual medida é admitida contra decisão final de mérito em ADI, segundo o art. 26 da Lei 9.868/1999?",
+    "opts": [
+      "Ação rescisória.",
+      "Embargos de declaração.",
+      "Apelação.",
+      "Recurso especial.",
+      "Recurso ordinário ao STJ."
+    ],
+    "right": 1,
+    "comment": "Os embargos são a ressalva expressa à irrecorribilidade.",
+    "optionComments": [
+      "A lei exclui a rescisória.",
+      "Os embargos são a ressalva expressa à irrecorribilidade.",
+      "Apelação não é cabível.",
+      "Não cabe recurso especial.",
+      "O STJ não revisa o mérito da ADI do STF."
+    ],
+    "legalBasis": "Lei 9.868/1999, art. 26",
+    "reference": "Lei 9.868/1999, art. 26",
+    "trap": "Distinguir objeto, competência, prazo ou quórum do instituto indicado.",
+    "sources": [
+      {
+        "title": "Lei 9.868/1999, art. 26 — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9868.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00058",
+    "title": "Reclamação e súmula vinculante",
+    "disc": "Direito Constitucional",
+    "topic": "Controle de constitucionalidade",
+    "subtopic": "Reclamação e súmula vinculante",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Uma decisão judicial contraria súmula vinculante aplicável. Qual instrumento o art. 103-A, § 3º, da CF prevê perante o STF?",
+    "opts": [
+      "Revisão criminal obrigatória.",
+      "Recurso especial ao STF.",
+      "Reclamação constitucional.",
+      "Ação popular obrigatória.",
+      "ADO contra o juiz."
+    ],
+    "right": 2,
+    "comment": "A reclamação protege a autoridade da súmula vinculante.",
+    "optionComments": [
+      "Não é hipótese específica de revisão criminal.",
+      "Recurso especial é dirigido ao STJ.",
+      "A reclamação protege a autoridade da súmula vinculante.",
+      "A ação popular tem finalidade distinta.",
+      "ADO trata de omissão inconstitucional."
+    ],
+    "legalBasis": "CF, art. 103-A, § 3º",
+    "reference": "CF, art. 103-A, § 3º",
+    "trap": "Distinguir objeto, competência, prazo ou quórum do instituto indicado.",
+    "sources": [
+      {
+        "title": "CF, art. 103-A, § 3º — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00059",
+    "title": "Edição de súmula vinculante",
+    "disc": "Direito Constitucional",
+    "topic": "Controle de constitucionalidade",
+    "subtopic": "Edição de súmula vinculante",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Qual requisito para aprovação de súmula vinculante pelo STF consta do art. 103-A da CF?",
+    "opts": [
+      "Maioria simples e uma decisão isolada.",
+      "Aprovação pelo STJ.",
+      "Ratificação pelo Congresso.",
+      "Dois terços dos membros, após reiteradas decisões sobre matéria constitucional.",
+      "Unanimidade dos tribunais estaduais."
+    ],
+    "right": 3,
+    "comment": "Corresponde aos requisitos constitucionais indicados.",
+    "optionComments": [
+      "A CF exige quórum qualificado e reiteração.",
+      "A competência é do STF.",
+      "Não há ratificação congressual.",
+      "Corresponde aos requisitos constitucionais indicados.",
+      "Não há essa exigência."
+    ],
+    "legalBasis": "CF, art. 103-A",
+    "reference": "CF, art. 103-A",
+    "trap": "Distinguir objeto, competência, prazo ou quórum do instituto indicado.",
+    "sources": [
+      {
+        "title": "CF, art. 103-A — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00060",
+    "title": "Controle estadual",
+    "disc": "Direito Constitucional",
+    "topic": "Controle de constitucionalidade",
+    "subtopic": "Controle estadual",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Segundo o art. 125, § 2º, da CF, qual modelo de controle abstrato estadual pode ser instituído?",
+    "opts": [
+      "Legitimidade exclusiva de um único órgão.",
+      "Controle de lei federal em face de constituição estadual.",
+      "Controle exclusivo pelo STJ.",
+      "Controle de emenda federal pelo governador, com decisão definitiva.",
+      "Representação contra leis ou atos normativos estaduais ou municipais em face da constituição estadual."
+    ],
+    "right": 4,
+    "comment": "É o modelo constitucional de controle estadual.",
+    "optionComments": [
+      "A CF proíbe atribuir legitimidade a um único órgão.",
+      "A norma federal não integra o objeto previsto nesse dispositivo.",
+      "O controle estadual não é exclusivo do STJ.",
+      "Não é a competência prevista no art. 125.",
+      "É o modelo constitucional de controle estadual."
+    ],
+    "legalBasis": "CF, art. 125, § 2º",
+    "reference": "CF, art. 125, § 2º",
+    "trap": "Distinguir objeto, competência, prazo ou quórum do instituto indicado.",
+    "sources": [
+      {
+        "title": "CF, art. 125, § 2º — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00061",
+    "title": "Autonomia federativa",
+    "disc": "Direito Constitucional",
+    "topic": "Organização do Estado e dos Poderes",
+    "subtopic": "Autonomia federativa",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Os Municípios integram a organização político-administrativa brasileira e possuem autonomia.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "Autonomia não se confunde com soberania, atributo da República Federativa do Brasil.",
+    "optionComments": [
+      "Correto. Autonomia não se confunde com soberania, atributo da República Federativa do Brasil.",
+      "Incorreto. Autonomia não se confunde com soberania, atributo da República Federativa do Brasil."
+    ],
+    "legalBasis": "CF, art. 18",
+    "reference": "CF, art. 18",
+    "trap": "Autonomia não se confunde com soberania, atributo da República Federativa do Brasil.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00062",
+    "title": "Competência privativa",
+    "disc": "Direito Constitucional",
+    "topic": "Organização do Estado e dos Poderes",
+    "subtopic": "Competência privativa",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Lei ordinária federal pode autorizar os Estados a legislar sobre questões específicas de direito penal.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "A autorização exige lei complementar federal.",
+    "optionComments": [
+      "Incorreto. A autorização exige lei complementar federal.",
+      "Correto. A autorização exige lei complementar federal."
+    ],
+    "legalBasis": "CF, art. 22, I e parágrafo único",
+    "reference": "CF, art. 22, I e parágrafo único",
+    "trap": "A autorização exige lei complementar federal.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00063",
+    "title": "Competência comum",
+    "disc": "Direito Constitucional",
+    "topic": "Organização do Estado e dos Poderes",
+    "subtopic": "Competência comum",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A proteção do meio ambiente é competência administrativa comum dos entes federativos.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "O art. 23 trata de atribuições materiais comuns, não de competência legislativa privativa.",
+    "optionComments": [
+      "Correto. O art. 23 trata de atribuições materiais comuns, não de competência legislativa privativa.",
+      "Incorreto. O art. 23 trata de atribuições materiais comuns, não de competência legislativa privativa."
+    ],
+    "legalBasis": "CF, art. 23, VI",
+    "reference": "CF, art. 23, VI",
+    "trap": "O art. 23 trata de atribuições materiais comuns, não de competência legislativa privativa.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00064",
+    "title": "Competência concorrente",
+    "disc": "Direito Constitucional",
+    "topic": "Organização do Estado e dos Poderes",
+    "subtopic": "Competência concorrente",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A superveniência de norma geral federal revoga integralmente a lei estadual anterior sobre matéria concorrente.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "A superveniência de lei federal sobre normas gerais suspende a eficácia da lei estadual somente na parte incompatível, sem revogá-la (art. 24, § 4º).",
+    "optionComments": [
+      "Incorreto. Há suspensão parcial de eficácia, não revogação integral.",
+      "Correto. A assertiva confunde suspensão de eficácia com revogação."
+    ],
+    "legalBasis": "CF, art. 24, §§ 1º a 4º",
+    "reference": "CF, art. 24, §§ 1º a 4º",
+    "trap": "A norma federal suspende a eficácia estadual apenas naquilo que for contrário.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00065",
+    "title": "Competência residual",
+    "disc": "Direito Constitucional",
+    "topic": "Organização do Estado e dos Poderes",
+    "subtopic": "Competência residual",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "São reservadas aos Estados as competências que a Constituição não lhes veda.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "Trata-se da competência residual estadual.",
+    "optionComments": [
+      "Correto. Trata-se da competência residual estadual.",
+      "Incorreto. Trata-se da competência residual estadual."
+    ],
+    "legalBasis": "CF, art. 25, § 1º",
+    "reference": "CF, art. 25, § 1º",
+    "trap": "Trata-se da competência residual estadual.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00066",
+    "title": "Interesse local",
+    "disc": "Direito Constitucional",
+    "topic": "Organização do Estado e dos Poderes",
+    "subtopic": "Interesse local",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O Município não pode suplementar legislação federal ou estadual, mesmo quando houver interesse local.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "O Município pode suplementar a legislação federal e estadual no que couber.",
+    "optionComments": [
+      "Incorreto. O Município pode suplementar a legislação federal e estadual no que couber.",
+      "Correto. O Município pode suplementar a legislação federal e estadual no que couber."
+    ],
+    "legalBasis": "CF, art. 30, I e II",
+    "reference": "CF, art. 30, I e II",
+    "trap": "O Município pode suplementar a legislação federal e estadual no que couber.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00067",
+    "title": "Distrito Federal",
+    "disc": "Direito Constitucional",
+    "topic": "Organização do Estado e dos Poderes",
+    "subtopic": "Distrito Federal",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O Distrito Federal acumula competências legislativas reservadas aos Estados e Municípios e não pode ser dividido em Municípios.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "O art. 32 estabelece ambas as regras.",
+    "optionComments": [
+      "Correto. O art. 32 estabelece ambas as regras.",
+      "Incorreto. O art. 32 estabelece ambas as regras."
+    ],
+    "legalBasis": "CF, art. 32, caput e § 1º",
+    "reference": "CF, art. 32, caput e § 1º",
+    "trap": "O art. 32 estabelece ambas as regras.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00068",
+    "title": "CPI",
+    "disc": "Direito Constitucional",
+    "topic": "Organização do Estado e dos Poderes",
+    "subtopic": "CPI",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A criação de CPI federal exige necessariamente aprovação da maioria absoluta da respectiva Casa.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "Exige requerimento de um terço dos membros, fato determinado e prazo certo.",
+    "optionComments": [
+      "Incorreto. Exige requerimento de um terço dos membros, fato determinado e prazo certo.",
+      "Correto. Exige requerimento de um terço dos membros, fato determinado e prazo certo."
+    ],
+    "legalBasis": "CF, art. 58, § 3º",
+    "reference": "CF, art. 58, § 3º",
+    "trap": "Exige requerimento de um terço dos membros, fato determinado e prazo certo.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00069",
+    "title": "Normas gerais",
+    "disc": "Direito Constitucional",
+    "topic": "Organização do Estado e dos Poderes",
+    "subtopic": "Normas gerais",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Um Estado editou lei sobre proteção ambiental na ausência de norma geral federal. Posteriormente, a União editou norma geral incompatível em parte. Qual a consequência?",
+    "opts": [
+      "A lei estadual é integralmente revogada.",
+      "A eficácia estadual fica suspensa na parte incompatível.",
+      "A lei federal é inválida por invadir competência estadual.",
+      "A lei estadual prevalece por anterioridade.",
+      "O Município deve resolver o conflito por decreto."
+    ],
+    "right": 1,
+    "comment": "Na ausência de lei federal sobre normas gerais, os Estados exercem competência legislativa plena para atender às suas peculiaridades. A norma geral federal superveniente suspende a eficácia estadual apenas na parte incompatível (art. 24, §§ 3º e 4º).",
+    "optionComments": [
+      "Não há revogação integral.",
+      "É a regra do § 4º.",
+      "A União possui competência para normas gerais.",
+      "A anterioridade não impede a suspensão.",
+      "Não cabe ao Município solucionar assim o conflito."
+    ],
+    "legalBasis": "CF, art. 24, §§ 1º a 4º",
+    "reference": "CF, art. 24, §§ 1º a 4º",
+    "trap": "A eficácia da lei estadual fica suspensa na parte incompatível.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00070",
+    "title": "Imunidade parlamentar",
+    "disc": "Direito Constitucional",
+    "topic": "Organização do Estado e dos Poderes",
+    "subtopic": "Imunidade parlamentar",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Deputado federal diplomado é surpreendido em flagrante de crime inafiançável. Qual regra constitucional incide?",
+    "opts": [
+      "A prisão é absolutamente proibida.",
+      "O Senado decide sempre, independentemente da Casa.",
+      "Os autos vão à Câmara em 24 horas, para decisão da maioria de seus membros.",
+      "A prisão depende de autorização prévia do Presidente da República.",
+      "A Câmara decide por maioria de dois terços."
+    ],
+    "right": 2,
+    "comment": "Desde a diplomação, parlamentares federais só podem ser presos em flagrante de crime inafiançável, nos termos do art. 53, § 2º. Os autos devem ser remetidos em 24 horas à Casa respectiva, que decide sobre a prisão pelo voto da maioria de seus membros.",
+    "optionComments": [
+      "Há exceção para flagrante de crime inafiançável.",
+      "Decide a Casa respectiva.",
+      "Correto, conforme § 2º.",
+      "Não há essa exigência.",
+      "O quórum é maioria dos membros."
+    ],
+    "legalBasis": "CF, art. 53, § 2º",
+    "reference": "CF, art. 53, § 2º",
+    "trap": "Os autos são remetidos em 24 horas à Casa respectiva, que decide sobre a prisão pela maioria de seus membros.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00071",
+    "title": "Medida provisória",
+    "disc": "Direito Constitucional",
+    "topic": "Organização do Estado e dos Poderes",
+    "subtopic": "Medida provisória",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O Presidente pretende editar medida provisória criando novo tipo penal. Qual a solução?",
+    "opts": [
+      "É possível se houver urgência.",
+      "É possível com autorização do Senado.",
+      "É possível se a pena for apenas multa.",
+      "É constitucionalmente vedada.",
+      "É possível se aprovada em 30 dias."
+    ],
+    "right": 3,
+    "comment": "É vedada medida provisória sobre direito penal.",
+    "optionComments": [
+      "A urgência não supera a vedação.",
+      "Não existe essa exceção.",
+      "A vedação alcança direito penal.",
+      "Correto, art. 62, § 1º, I, b.",
+      "A aprovação não elimina a vedação material."
+    ],
+    "legalBasis": "CF, art. 62, § 1º, I, b",
+    "reference": "CF, art. 62, § 1º, I, b",
+    "trap": "É vedada medida provisória sobre direito penal.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00072",
+    "title": "Veto presidencial",
+    "disc": "Direito Constitucional",
+    "topic": "Organização do Estado e dos Poderes",
+    "subtopic": "Veto presidencial",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O Presidente considera projeto de lei contrário ao interesse público. Qual providência é constitucionalmente prevista?",
+    "opts": [
+      "Vetar em 15 dias úteis.",
+      "Vetar exclusivamente por inconstitucionalidade.",
+      "Vetar em 30 dias corridos.",
+      "Anular definitivamente o projeto por decreto.",
+      "Remeter obrigatoriamente o projeto ao STF."
+    ],
+    "right": 0,
+    "comment": "Pode vetá-lo em 15 dias úteis; o Congresso pode rejeitar o veto pela maioria absoluta de deputados e senadores. O Presidente deve comunicar os motivos do veto ao Presidente do Senado em 48 horas.",
+    "optionComments": [
+      "Correto, inclusive por interesse público.",
+      "Incorreto. O veto pode decorrer tanto de inconstitucionalidade quanto de contrariedade ao interesse público.",
+      "O prazo é 15 dias úteis.",
+      "O veto pode ser rejeitado.",
+      "Não há remessa obrigatória."
+    ],
+    "legalBasis": "CF, art. 66, §§ 1º e 4º",
+    "reference": "CF, art. 66, §§ 1º e 4º",
+    "trap": "Pode vetá-lo em 15 dias úteis; o Congresso pode rejeitar o veto pela maioria absoluta de deputados e senadores.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00073",
+    "title": "Competência do Senado",
+    "disc": "Direito Constitucional",
+    "topic": "Organização do Estado e dos Poderes",
+    "subtopic": "Competência do Senado",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Quem processa e julga o Presidente da República nos crimes de responsabilidade?",
+    "opts": [
+      "STJ.",
+      "Câmara dos Deputados.",
+      "TCU.",
+      "STF.",
+      "Senado Federal."
+    ],
+    "right": 4,
+    "comment": "Compete privativamente ao Senado Federal, observada a autorização constitucional da Câmara.",
+    "optionComments": [
+      "Não é sua competência.",
+      "A Câmara autoriza a instauração.",
+      "O TCU exerce controle externo auxiliar.",
+      "Julga o Presidente nas infrações penais comuns.",
+      "Correto, art. 52, I."
+    ],
+    "legalBasis": "CF, art. 52, I",
+    "reference": "CF, art. 52, I",
+    "trap": "Compete privativamente ao Senado Federal, observada a autorização constitucional da Câmara.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00074",
+    "title": "Sucessão presidencial",
+    "disc": "Direito Constitucional",
+    "topic": "Organização do Estado e dos Poderes",
+    "subtopic": "Sucessão presidencial",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Impedidos o Presidente e o Vice-Presidente, quem é chamado primeiro ao exercício da Presidência?",
+    "opts": [
+      "Presidente do STF.",
+      "Presidente da Câmara dos Deputados.",
+      "Presidente do Senado.",
+      "Procurador-Geral da República.",
+      "Presidente do STJ."
+    ],
+    "right": 1,
+    "comment": "O Presidente da Câmara dos Deputados precede os presidentes do Senado e do STF.",
+    "optionComments": [
+      "É o terceiro na ordem do art. 80.",
+      "Correto.",
+      "É o segundo na ordem.",
+      "Não integra a ordem.",
+      "Não integra a ordem."
+    ],
+    "legalBasis": "CF, art. 80",
+    "reference": "CF, art. 80",
+    "trap": "O Presidente da Câmara dos Deputados precede os presidentes do Senado e do STF.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00075",
+    "title": "Controle externo",
+    "disc": "Direito Constitucional",
+    "topic": "Organização do Estado e dos Poderes",
+    "subtopic": "Controle externo",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Qual atribuição compete ao TCU em relação às contas anuais do Presidente da República?",
+    "opts": [
+      "Julgar definitivamente as contas presidenciais.",
+      "Dispensar a prestação de contas.",
+      "Emitir parecer prévio em 60 dias do recebimento.",
+      "Aprovar o orçamento por resolução própria.",
+      "Substituir o Congresso no julgamento político."
+    ],
+    "right": 2,
+    "comment": "O TCU aprecia as contas presidenciais mediante parecer prévio, não as julga definitivamente.",
+    "optionComments": [
+      "O julgamento compete ao Congresso.",
+      "Não há essa competência.",
+      "Correto, art. 71, I.",
+      "Não é atribuição do TCU.",
+      "O TCU não substitui o Congresso."
+    ],
+    "legalBasis": "CF, art. 71, I e II",
+    "reference": "CF, art. 71, I e II",
+    "trap": "O TCU aprecia as contas presidenciais mediante parecer prévio, não as julga definitivamente.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00076",
+    "title": "Garantias da magistratura",
+    "disc": "Direito Constitucional",
+    "topic": "Organização do Estado e dos Poderes",
+    "subtopic": "Garantias da magistratura",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Em primeiro grau, quando se adquire a vitaliciedade?",
+    "opts": [
+      "Na posse.",
+      "Após três anos.",
+      "Após cinco anos.",
+      "Após dois anos de exercício.",
+      "Após aprovação em novo concurso."
+    ],
+    "right": 3,
+    "comment": "Após dois anos de exercício; nesse período a perda do cargo depende de deliberação do tribunal a que o juiz está vinculado. Após adquirida a vitaliciedade, a perda do cargo depende de sentença judicial transitada em julgado, conforme a regra do art. 95, I.",
+    "optionComments": [
+      "Não em primeiro grau.",
+      "O prazo é de dois anos.",
+      "Não é o prazo constitucional.",
+      "Correto.",
+      "Não se exige novo concurso."
+    ],
+    "legalBasis": "CF, art. 95, I",
+    "reference": "CF, art. 95, I",
+    "trap": "Após dois anos de exercício; nesse período a perda do cargo depende de deliberação do tribunal a que o juiz está vinculado.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00077",
+    "title": "CNJ",
+    "disc": "Direito Constitucional",
+    "topic": "Organização do Estado e dos Poderes",
+    "subtopic": "CNJ",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Qual função corresponde ao Conselho Nacional de Justiça?",
+    "opts": [
+      "Controle administrativo e financeiro do Judiciário.",
+      "Revisão de mérito de qualquer sentença.",
+      "Julgamento de ADI.",
+      "Julgamento de recursos especiais.",
+      "Elaboração de leis penais."
+    ],
+    "right": 0,
+    "comment": "Controle administrativo e financeiro do Judiciário e fiscalização dos deveres funcionais dos juízes.",
+    "optionComments": [
+      "Correto.",
+      "O CNJ não é instância recursal jurisdicional.",
+      "Compete ao STF.",
+      "Compete ao STJ.",
+      "Não é função do CNJ."
+    ],
+    "legalBasis": "CF, art. 103-B, § 4º",
+    "reference": "CF, art. 103-B, § 4º",
+    "trap": "Controle administrativo e financeiro do Judiciário e fiscalização dos deveres funcionais dos juízes.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00078",
+    "title": "Justiça Federal",
+    "disc": "Direito Constitucional",
+    "topic": "Organização do Estado e dos Poderes",
+    "subtopic": "Justiça Federal",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Segundo o art. 109, IV, da Constituição, qual infração penal está expressamente excluída da competência da Justiça Federal prevista nesse inciso?",
+    "opts": [
+      "Crime contra bens da União.",
+      "Crime contra serviços de autarquia federal.",
+      "Crime contra interesse de empresa pública federal.",
+      "Crime contra serviço da União.",
+      "Contravenção penal."
+    ],
+    "right": 4,
+    "comment": "O dispositivo exclui contravenções, ressalvando ainda as competências militar e eleitoral.",
+    "optionComments": [
+      "Em regra, está abrangido.",
+      "Em regra, está abrangido.",
+      "Em regra, está abrangido.",
+      "Em regra, está abrangido.",
+      "Correto, expressamente excluída."
+    ],
+    "legalBasis": "CF, art. 109, IV",
+    "reference": "CF, art. 109, IV",
+    "trap": "O dispositivo exclui contravenções, ressalvando ainda as competências militar e eleitoral.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00079",
+    "title": "Competência do STJ",
+    "disc": "Direito Constitucional",
+    "topic": "Organização do Estado e dos Poderes",
+    "subtopic": "Competência do STJ",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A quem compete julgar originariamente governador de Estado por crime comum, observadas as regras de foro aplicáveis?",
+    "opts": [
+      "STF.",
+      "STJ.",
+      "Senado Federal.",
+      "TCU.",
+      "Justiça Eleitoral em qualquer hipótese."
+    ],
+    "right": 1,
+    "comment": "A competência constitucional é do STJ.",
+    "optionComments": [
+      "Não é a regra do art. 105.",
+      "Correto.",
+      "Não julga esse crime comum.",
+      "Não exerce jurisdição penal.",
+      "Não é a regra para crime comum."
+    ],
+    "legalBasis": "CF, art. 105, I, a",
+    "reference": "CF, art. 105, I, a",
+    "trap": "A competência constitucional é do STJ.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00080",
+    "title": "Competência do STF",
+    "disc": "Direito Constitucional",
+    "topic": "Organização do Estado e dos Poderes",
+    "subtopic": "Competência do STF",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Qual tribunal julga originariamente mandado de segurança contra ato do próprio STF?",
+    "opts": [
+      "STJ.",
+      "TRF.",
+      "STF.",
+      "CNJ.",
+      "Senado Federal."
+    ],
+    "right": 2,
+    "comment": "O STF possui competência originária para esse mandado de segurança.",
+    "optionComments": [
+      "Não é competente nessa hipótese.",
+      "Não é competente nessa hipótese.",
+      "Correto.",
+      "Não exerce essa jurisdição.",
+      "Não exerce essa jurisdição."
+    ],
+    "legalBasis": "CF, art. 102, I, d",
+    "reference": "CF, art. 102, I, d",
+    "trap": "O STF possui competência originária para esse mandado de segurança.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
+  },
+  {
+    "id": "DC-00081",
+    "title": "Ministério Público",
+    "disc": "Direito Constitucional",
+    "topic": "Funções essenciais à Justiça e segurança pública",
+    "subtopic": "Ministério Público",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A independência funcional integra os princípios institucionais do Ministério Público.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "Unidade, indivisibilidade e independência funcional são os três princípios expressos.",
+    "optionComments": [
+      "Correto. Unidade, indivisibilidade e independência funcional são os três princípios expressos.",
+      "Incorreto. Unidade, indivisibilidade e independência funcional são os três princípios expressos."
+    ],
+    "legalBasis": "CF, art. 127, § 1º",
+    "reference": "CF, art. 127, § 1º",
+    "trap": "Unidade, indivisibilidade e independência funcional são os três princípios expressos.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": null
+  },
+  {
+    "id": "DC-00082",
+    "title": "Investigação policial",
+    "disc": "Direito Constitucional",
+    "topic": "Funções essenciais à Justiça e segurança pública",
+    "subtopic": "Investigação policial",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O controle externo da atividade policial é função constitucional da Defensoria Pública.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "O controle externo da atividade policial cabe ao Ministério Público.",
+    "optionComments": [
+      "Incorreto. O controle externo da atividade policial cabe ao Ministério Público.",
+      "Correto. O controle externo da atividade policial cabe ao Ministério Público."
+    ],
+    "legalBasis": "CF, art. 129, VII",
+    "reference": "CF, art. 129, VII",
+    "trap": "O controle externo da atividade policial cabe ao Ministério Público.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": null
+  },
+  {
+    "id": "DC-00083",
+    "title": "Ação penal pública",
+    "disc": "Direito Constitucional",
+    "topic": "Funções essenciais à Justiça e segurança pública",
+    "subtopic": "Ação penal pública",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Compete privativamente ao Ministério Público promover a ação penal pública, na forma da lei.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "A titularidade da ação penal pública pertence ao Ministério Público, sem prejuízo da ação privada subsidiária constitucionalmente prevista.",
+    "optionComments": [
+      "Correto. A titularidade da ação penal pública pertence ao Ministério Público, sem prejuízo da ação privada subsidiária constitucionalmente prevista.",
+      "Incorreto. A titularidade da ação penal pública pertence ao Ministério Público, sem prejuízo da ação privada subsidiária constitucionalmente prevista."
+    ],
+    "legalBasis": "CF, art. 129, I",
+    "reference": "CF, art. 129, I",
+    "trap": "A titularidade da ação penal pública pertence ao Ministério Público, sem prejuízo da ação privada subsidiária constitucionalmente prevista.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": null
+  },
+  {
+    "id": "DC-00084",
+    "title": "Requisição ministerial",
+    "disc": "Direito Constitucional",
+    "topic": "Funções essenciais à Justiça e segurança pública",
+    "subtopic": "Requisição ministerial",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O Ministério Público depende de autorização judicial para toda requisição de instauração de inquérito policial.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "A Constituição atribui ao MP a requisição de diligências investigatórias e de instauração de inquérito, com indicação dos fundamentos jurídicos.",
+    "optionComments": [
+      "Incorreto. A Constituição atribui ao MP a requisição de diligências investigatórias e de instauração de inquérito, com indicação dos fundamentos jurídicos.",
+      "Correto. A Constituição atribui ao MP a requisição de diligências investigatórias e de instauração de inquérito, com indicação dos fundamentos jurídicos."
+    ],
+    "legalBasis": "CF, art. 129, VIII",
+    "reference": "CF, art. 129, VIII",
+    "trap": "A Constituição atribui ao MP a requisição de diligências investigatórias e de instauração de inquérito, com indicação dos fundamentos jurídicos.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": null
+  },
+  {
+    "id": "DC-00085",
+    "title": "Advocacia-Geral da União",
+    "disc": "Direito Constitucional",
+    "topic": "Funções essenciais à Justiça e segurança pública",
+    "subtopic": "Advocacia-Geral da União",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A AGU representa a União judicial e extrajudicialmente.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "A AGU também exerce consultoria e assessoramento jurídico do Poder Executivo, nos termos da lei complementar.",
+    "optionComments": [
+      "Correto. A AGU também exerce consultoria e assessoramento jurídico do Poder Executivo, nos termos da lei complementar.",
+      "Incorreto. A AGU também exerce consultoria e assessoramento jurídico do Poder Executivo, nos termos da lei complementar."
+    ],
+    "legalBasis": "CF, art. 131",
+    "reference": "CF, art. 131",
+    "trap": "A AGU também exerce consultoria e assessoramento jurídico do Poder Executivo, nos termos da lei complementar.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": null
+  },
+  {
+    "id": "DC-00086",
+    "title": "Defensoria Pública",
+    "disc": "Direito Constitucional",
+    "topic": "Funções essenciais à Justiça e segurança pública",
+    "subtopic": "Defensoria Pública",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A Defensoria Pública é instituição temporária, subordinada funcionalmente ao Ministério Público.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "É instituição permanente, essencial à função jurisdicional do Estado, com autonomia constitucionalmente assegurada.",
+    "optionComments": [
+      "Incorreto. É instituição permanente, essencial à função jurisdicional do Estado, com autonomia constitucionalmente assegurada.",
+      "Correto. É instituição permanente, essencial à função jurisdicional do Estado, com autonomia constitucionalmente assegurada."
+    ],
+    "legalBasis": "CF, art. 134",
+    "reference": "CF, art. 134",
+    "trap": "É instituição permanente, essencial à função jurisdicional do Estado, com autonomia constitucionalmente assegurada.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": null
+  },
+  {
+    "id": "DC-00087",
+    "title": "Polícia Federal",
+    "disc": "Direito Constitucional",
+    "topic": "Funções essenciais à Justiça e segurança pública",
+    "subtopic": "Polícia Federal",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A Polícia Federal exerce, com exclusividade, as funções de polícia judiciária da União.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "A exclusividade refere-se à polícia judiciária da União, não a toda atividade investigativa.",
+    "optionComments": [
+      "Correto. A exclusividade refere-se à polícia judiciária da União, não a toda atividade investigativa.",
+      "Incorreto. A exclusividade refere-se à polícia judiciária da União, não a toda atividade investigativa."
+    ],
+    "legalBasis": "CF, art. 144, § 1º, IV",
+    "reference": "CF, art. 144, § 1º, IV",
+    "trap": "A exclusividade refere-se à polícia judiciária da União, não a toda atividade investigativa.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": null
+  },
+  {
+    "id": "DC-00088",
+    "title": "Polícia Civil",
+    "disc": "Direito Constitucional",
+    "topic": "Funções essenciais à Justiça e segurança pública",
+    "subtopic": "Polícia Civil",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A apuração de infrações penais militares integra a atribuição constitucional ordinária das polícias civis.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "A Constituição exclui as infrações militares da atribuição de apuração das polícias civis, ressalvada a competência da União.",
+    "optionComments": [
+      "Incorreto. A Constituição exclui as infrações militares da atribuição de apuração das polícias civis, ressalvada a competência da União.",
+      "Correto. A Constituição exclui as infrações militares da atribuição de apuração das polícias civis, ressalvada a competência da União."
+    ],
+    "legalBasis": "CF, art. 144, § 4º",
+    "reference": "CF, art. 144, § 4º",
+    "trap": "A Constituição exclui as infrações militares da atribuição de apuração das polícias civis, ressalvada a competência da União.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": null
+  },
+  {
+    "id": "DC-00089",
+    "title": "Polícia Civil",
+    "disc": "Direito Constitucional",
+    "topic": "Segurança pública e defesa do Estado",
+    "subtopic": "Polícia Civil",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Um Estado pretende atribuir a direção de sua Polícia Civil a servidor que não integra a carreira de delegado. Qual regra constitucional incide?",
+    "opts": [
+      "A Polícia Civil é dirigida por delegados de polícia de carreira.",
+      "A direção é reservada a oficiais das Forças Armadas.",
+      "A direção é privativa de membros do MP.",
+      "A direção cabe necessariamente ao governador.",
+      "A direção é reservada a juízes estaduais."
+    ],
+    "right": 0,
+    "comment": "A alternativa correta é: A Polícia Civil é dirigida por delegados de polícia de carreira. Fundamento: CF, art. 144, § 4º.",
+    "optionComments": [
+      "A alternativa correta é: A Polícia Civil é dirigida por delegados de polícia de carreira. Fundamento: CF, art. 144, § 4º.",
+      "A Constituição não atribui essa direção a militares.",
+      "O MP exerce controle externo, não a direção.",
+      "Subordinação ao governador não equivale à direção institucional.",
+      "Não é função jurisdicional."
+    ],
+    "legalBasis": "CF, art. 144, § 4º",
+    "reference": "CF, art. 144, § 4º",
+    "trap": "Não confunda as atribuições e os prazos constitucionais: A Polícia Civil é dirigida por delegados de polícia de carreira.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": null
+  },
+  {
+    "id": "DC-00090",
+    "title": "Polícia Militar",
+    "disc": "Direito Constitucional",
+    "topic": "Segurança pública e defesa do Estado",
+    "subtopic": "Polícia Militar",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Qual atribuição é expressamente conferida às polícias militares?",
+    "opts": [
+      "Defesa judicial dos necessitados.",
+      "Polícia ostensiva e preservação da ordem pública.",
+      "Polícia judiciária exclusiva da União.",
+      "Patrulhamento ostensivo das rodovias federais.",
+      "Controle externo da atividade policial."
+    ],
+    "right": 1,
+    "comment": "A alternativa correta é: Polícia ostensiva e preservação da ordem pública. Fundamento: CF, art. 144, § 5º.",
+    "optionComments": [
+      "É função da Defensoria.",
+      "A alternativa correta é: Polícia ostensiva e preservação da ordem pública. Fundamento: CF, art. 144, § 5º.",
+      "É atribuição da PF.",
+      "É atribuição constitucional da PRF.",
+      "É função do MP."
+    ],
+    "legalBasis": "CF, art. 144, § 5º",
+    "reference": "CF, art. 144, § 5º",
+    "trap": "Não confunda as atribuições e os prazos constitucionais: Polícia ostensiva e preservação da ordem pública.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": null
+  },
+  {
+    "id": "DC-00091",
+    "title": "Corpos de Bombeiros Militares",
+    "disc": "Direito Constitucional",
+    "topic": "Segurança pública e defesa do Estado",
+    "subtopic": "Corpos de Bombeiros Militares",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Além das atribuições definidas em lei, qual atividade a Constituição atribui aos corpos de bombeiros militares?",
+    "opts": [
+      "Polícia judiciária exclusiva da União.",
+      "Representação judicial dos Estados.",
+      "Execução de atividades de defesa civil.",
+      "Julgamento de crimes militares.",
+      "Controle externo das polícias."
+    ],
+    "right": 2,
+    "comment": "A alternativa correta é: Execução de atividades de defesa civil. Fundamento: CF, art. 144, § 5º.",
+    "optionComments": [
+      "Cabe à PF.",
+      "Cabe à advocacia pública estadual.",
+      "A alternativa correta é: Execução de atividades de defesa civil. Fundamento: CF, art. 144, § 5º.",
+      "É função jurisdicional.",
+      "É função ministerial."
+    ],
+    "legalBasis": "CF, art. 144, § 5º",
+    "reference": "CF, art. 144, § 5º",
+    "trap": "Não confunda as atribuições e os prazos constitucionais: Execução de atividades de defesa civil.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": null
+  },
+  {
+    "id": "DC-00092",
+    "title": "Polícia Rodoviária Federal",
+    "disc": "Direito Constitucional",
+    "topic": "Segurança pública e defesa do Estado",
+    "subtopic": "Polícia Rodoviária Federal",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Qual é a destinação constitucional expressa da PRF?",
+    "opts": [
+      "Direção das polícias civis.",
+      "Exercício exclusivo da polícia judiciária da União.",
+      "Controle externo da atividade policial.",
+      "Patrulhamento ostensivo das rodovias federais.",
+      "Patrulhamento ostensivo das ferrovias federais."
+    ],
+    "right": 3,
+    "comment": "A alternativa correta é: Patrulhamento ostensivo das rodovias federais. Fundamento: CF, art. 144, § 2º.",
+    "optionComments": [
+      "Cabe a delegados de carreira.",
+      "Cabe à PF.",
+      "Cabe ao MP.",
+      "A alternativa correta é: Patrulhamento ostensivo das rodovias federais. Fundamento: CF, art. 144, § 2º.",
+      "É a destinação constitucional da polícia ferroviária federal."
+    ],
+    "legalBasis": "CF, art. 144, § 2º",
+    "reference": "CF, art. 144, § 2º",
+    "trap": "Não confunda as atribuições e os prazos constitucionais: Patrulhamento ostensivo das rodovias federais.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": null
+  },
+  {
+    "id": "DC-00093",
+    "title": "Polícias penais",
+    "disc": "Direito Constitucional",
+    "topic": "Segurança pública e defesa do Estado",
+    "subtopic": "Polícias penais",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A segurança dos estabelecimentos penais é atribuição constitucional expressa de qual órgão?",
+    "opts": [
+      "Tribunais de contas.",
+      "Defensoria Pública.",
+      "Ministério Público.",
+      "Polícia Ferroviária Federal.",
+      "Polícias penais."
+    ],
+    "right": 4,
+    "comment": "A alternativa correta é: Polícias penais. Fundamento: CF, art. 144, § 5º-A.",
+    "optionComments": [
+      "Exercem controle externo financeiro.",
+      "Presta assistência jurídica.",
+      "Fiscaliza a execução penal, mas não recebe essa atribuição de segurança.",
+      "Sua destinação é o patrulhamento ferroviário federal.",
+      "A alternativa correta é: Polícias penais. Fundamento: CF, art. 144, § 5º-A."
+    ],
+    "legalBasis": "CF, art. 144, § 5º-A",
+    "reference": "CF, art. 144, § 5º-A",
+    "trap": "Não confunda as atribuições e os prazos constitucionais: Polícias penais.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": null
+  },
+  {
+    "id": "DC-00094",
+    "title": "Procuradorias estaduais",
+    "disc": "Direito Constitucional",
+    "topic": "Funções essenciais à Justiça",
+    "subtopic": "Procuradorias estaduais",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Quem exerce a representação judicial e a consultoria jurídica das respectivas unidades federadas, segundo o art. 132?",
+    "opts": [
+      "Procuradores dos Estados e do Distrito Federal, organizados em carreira.",
+      "Defensores públicos exclusivamente.",
+      "Delegados de polícia.",
+      "Ministros do STF.",
+      "Promotores de Justiça exclusivamente."
+    ],
+    "right": 0,
+    "comment": "A alternativa correta é: Procuradores dos Estados e do Distrito Federal, organizados em carreira. Fundamento: CF, art. 132.",
+    "optionComments": [
+      "A alternativa correta é: Procuradores dos Estados e do Distrito Federal, organizados em carreira. Fundamento: CF, art. 132.",
+      "A Defensoria tem missão constitucional distinta.",
+      "Exercem funções policiais.",
+      "Exercem jurisdição.",
+      "O MP não é órgão de representação judicial do Estado."
+    ],
+    "legalBasis": "CF, art. 132",
+    "reference": "CF, art. 132",
+    "trap": "Não confunda as atribuições e os prazos constitucionais: Procuradores dos Estados e do Distrito Federal, organizados em carreira.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": null
+  },
+  {
+    "id": "DC-00095",
+    "title": "Estado de defesa",
+    "disc": "Direito Constitucional",
+    "topic": "Segurança pública e defesa do Estado",
+    "subtopic": "Estado de defesa",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Qual o prazo máximo inicial do estado de defesa e a possibilidade de prorrogação?",
+    "opts": [
+      "Prazo indeterminado em qualquer hipótese.",
+      "Trinta dias, prorrogável uma vez por igual período se persistirem as razões.",
+      "Quinze dias, sem prorrogação.",
+      "Sessenta dias, prorrogáveis indefinidamente.",
+      "Noventa dias, sem prorrogação."
+    ],
+    "right": 1,
+    "comment": "A alternativa correta é: Trinta dias, prorrogável uma vez por igual período se persistirem as razões. Fundamento: CF, art. 136, § 2º.",
+    "optionComments": [
+      "Há limite temporal expresso.",
+      "A alternativa correta é: Trinta dias, prorrogável uma vez por igual período se persistirem as razões. Fundamento: CF, art. 136, § 2º.",
+      "Não corresponde ao prazo constitucional.",
+      "O prazo inicial e a quantidade de prorrogações estão incorretos.",
+      "Não é o prazo do art. 136."
+    ],
+    "legalBasis": "CF, art. 136, § 2º",
+    "reference": "CF, art. 136, § 2º",
+    "trap": "Não confunda as atribuições e os prazos constitucionais: Trinta dias, prorrogável uma vez por igual período se persistirem as razões.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": null
+  },
+  {
+    "id": "DC-00096",
+    "title": "Estado de defesa",
+    "disc": "Direito Constitucional",
+    "topic": "Segurança pública e defesa do Estado",
+    "subtopic": "Estado de defesa",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Após decretar estado de defesa, em que prazo o Presidente submete o ato e a justificação ao Congresso Nacional?",
+    "opts": [
+      "Dez dias.",
+      "Trinta dias.",
+      "Vinte e quatro horas.",
+      "Quarenta e oito horas.",
+      "Cinco dias."
+    ],
+    "right": 2,
+    "comment": "A alternativa correta é: Vinte e quatro horas. Fundamento: CF, art. 136, § 4º.",
+    "optionComments": [
+      "Não é o prazo de submissão.",
+      "Confunde prazo de duração com prazo de submissão.",
+      "A alternativa correta é: Vinte e quatro horas. Fundamento: CF, art. 136, § 4º.",
+      "Excede o prazo constitucional.",
+      "Não é o prazo de submissão."
+    ],
+    "legalBasis": "CF, art. 136, § 4º",
+    "reference": "CF, art. 136, § 4º",
+    "trap": "Não confunda as atribuições e os prazos constitucionais: Vinte e quatro horas.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": null
+  },
+  {
+    "id": "DC-00097",
+    "title": "Estado de sítio",
+    "disc": "Direito Constitucional",
+    "topic": "Segurança pública e defesa do Estado",
+    "subtopic": "Estado de sítio",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Antes de decretar estado de sítio, o Presidente deve solicitar autorização a qual órgão?",
+    "opts": [
+      "STJ.",
+      "TCU.",
+      "CNJ.",
+      "Congresso Nacional.",
+      "STF."
+    ],
+    "right": 3,
+    "comment": "A alternativa correta é: Congresso Nacional. Fundamento: CF, art. 137.",
+    "optionComments": [
+      "Não tem essa competência.",
+      "Não exerce essa atribuição.",
+      "Não exerce essa atribuição.",
+      "A alternativa correta é: Congresso Nacional. Fundamento: CF, art. 137.",
+      "Não concede essa autorização política."
+    ],
+    "legalBasis": "CF, art. 137",
+    "reference": "CF, art. 137",
+    "trap": "Não confunda as atribuições e os prazos constitucionais: Congresso Nacional.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": null
+  },
+  {
+    "id": "DC-00098",
+    "title": "Estado de sítio",
+    "disc": "Direito Constitucional",
+    "topic": "Segurança pública e defesa do Estado",
+    "subtopic": "Estado de sítio",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "No caso de comoção grave de repercussão nacional, qual o limite de duração de cada período de estado de sítio?",
+    "opts": [
+      "Dez dias.",
+      "Quinze dias.",
+      "Sessenta dias.",
+      "Indeterminado.",
+      "Trinta dias."
+    ],
+    "right": 4,
+    "comment": "A alternativa correta é: Trinta dias. Fundamento: CF, art. 138, § 1º.",
+    "optionComments": [
+      "Não é o limite constitucional.",
+      "Não é o limite constitucional.",
+      "Supera o limite por período.",
+      "A hipótese do art. 137, I, tem limite por período.",
+      "A alternativa correta é: Trinta dias. Fundamento: CF, art. 138, § 1º."
+    ],
+    "legalBasis": "CF, art. 138, § 1º",
+    "reference": "CF, art. 138, § 1º",
+    "trap": "Não confunda as atribuições e os prazos constitucionais: Trinta dias.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": null
+  },
+  {
+    "id": "DC-00099",
+    "title": "Fiscalização das medidas excepcionais",
+    "disc": "Direito Constitucional",
+    "topic": "Segurança pública e defesa do Estado",
+    "subtopic": "Fiscalização das medidas excepcionais",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Quem designa comissão de cinco membros para acompanhar e fiscalizar a execução das medidas referentes ao estado de defesa e ao estado de sítio?",
+    "opts": [
+      "Mesa do Congresso Nacional, ouvidos os líderes partidários.",
+      "Presidente do STF.",
+      "Procurador-Geral da República.",
+      "Ministro da Defesa.",
+      "Presidente do TCU."
+    ],
+    "right": 0,
+    "comment": "A alternativa correta é: Mesa do Congresso Nacional, ouvidos os líderes partidários. Fundamento: CF, art. 140.",
+    "optionComments": [
+      "A alternativa correta é: Mesa do Congresso Nacional, ouvidos os líderes partidários. Fundamento: CF, art. 140.",
+      "Não é a autoridade indicada.",
+      "Não é a autoridade indicada.",
+      "Não é a autoridade indicada.",
+      "Não é a autoridade indicada."
+    ],
+    "legalBasis": "CF, art. 140",
+    "reference": "CF, art. 140",
+    "trap": "Não confunda as atribuições e os prazos constitucionais: Mesa do Congresso Nacional, ouvidos os líderes partidários.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": null
+  },
+  {
+    "id": "DC-00100",
+    "title": "Forças Armadas",
+    "disc": "Direito Constitucional",
+    "topic": "Segurança pública e defesa do Estado",
+    "subtopic": "Forças Armadas",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Quais instituições constituem as Forças Armadas?",
+    "opts": [
+      "Exército, Polícia Penal e Polícia Federal.",
+      "Marinha, Exército e Aeronáutica.",
+      "Polícia Federal, Exército e Marinha.",
+      "Polícias militares e corpos de bombeiros militares exclusivamente.",
+      "Marinha, Polícia Civil e Aeronáutica."
+    ],
+    "right": 1,
+    "comment": "A alternativa correta é: Marinha, Exército e Aeronáutica. Fundamento: CF, art. 142.",
+    "optionComments": [
+      "As duas polícias não integram as Forças Armadas.",
+      "A alternativa correta é: Marinha, Exército e Aeronáutica. Fundamento: CF, art. 142.",
+      "A PF não integra as Forças Armadas.",
+      "São forças auxiliares e reserva do Exército, não as três instituições do art. 142.",
+      "A Polícia Civil não integra as Forças Armadas."
+    ],
+    "legalBasis": "CF, art. 142",
+    "reference": "CF, art. 142",
+    "trap": "Não confunda as atribuições e os prazos constitucionais: Marinha, Exército e Aeronáutica.",
+    "sources": [
+      {
+        "title": "Constituição Federal — Planalto",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": null
+  }
+]
