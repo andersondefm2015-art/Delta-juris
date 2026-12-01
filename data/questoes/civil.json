@@ -3566,5 +3566,897 @@
     ],
     "status": "pendente_verificacao",
     "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00081",
+    "title": "Posse",
+    "disc": "Direito Civil",
+    "topic": "Direitos reais",
+    "subtopic": "Posse",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O exercício de fato de apenas um dos poderes inerentes à propriedade pode caracterizar posse.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "A posse não exige o exercício de todos os poderes dominiais.",
+    "optionComments": [
+      "Correto. A posse não exige o exercício de todos os poderes dominiais.",
+      "Incorreto. A posse não exige o exercício de todos os poderes dominiais."
+    ],
+    "legalBasis": "CC, art. 1196",
+    "reference": "CC, art. 1196",
+    "trap": "A posse não exige o exercício de todos os poderes dominiais.",
+    "sources": [
+      {
+        "title": "CC, art. 1196",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00082",
+    "title": "Detenção",
+    "disc": "Direito Civil",
+    "topic": "Direitos reais",
+    "subtopic": "Detenção",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O empregado que conserva a coisa em nome do empregador, cumprindo suas ordens, é necessariamente possuidor autônomo.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "A relação de dependência e o cumprimento de ordens caracterizam detenção.",
+    "optionComments": [
+      "Incorreto. A relação de dependência e o cumprimento de ordens caracterizam detenção.",
+      "Correto. A relação de dependência e o cumprimento de ordens caracterizam detenção."
+    ],
+    "legalBasis": "CC, art. 1198",
+    "reference": "CC, art. 1198",
+    "trap": "A relação de dependência e o cumprimento de ordens caracterizam detenção.",
+    "sources": [
+      {
+        "title": "CC, art. 1198",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00083",
+    "title": "Posse direta e indireta",
+    "disc": "Direito Civil",
+    "topic": "Direitos reais",
+    "subtopic": "Posse direta e indireta",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A posse direta do locatário não elimina a posse indireta do locador.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "As duas posses coexistem e o possuidor direto pode defender sua posse inclusive contra o indireto.",
+    "optionComments": [
+      "Correto. As duas posses coexistem e o possuidor direto pode defender sua posse inclusive contra o indireto.",
+      "Incorreto. As duas posses coexistem e o possuidor direto pode defender sua posse inclusive contra o indireto."
+    ],
+    "legalBasis": "CC, art. 1197",
+    "reference": "CC, art. 1197",
+    "trap": "As duas posses coexistem e o possuidor direto pode defender sua posse inclusive contra o indireto.",
+    "sources": [
+      {
+        "title": "CC, art. 1197",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00084",
+    "title": "Posse justa",
+    "disc": "Direito Civil",
+    "topic": "Direitos reais",
+    "subtopic": "Posse justa",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A posse clandestina é classificada como justa pelo Código Civil.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "A posse justa não é violenta, clandestina nem precária.",
+    "optionComments": [
+      "Incorreto. A posse justa não é violenta, clandestina nem precária.",
+      "Correto. A posse justa não é violenta, clandestina nem precária."
+    ],
+    "legalBasis": "CC, art. 1200",
+    "reference": "CC, art. 1200",
+    "trap": "A posse justa não é violenta, clandestina nem precária.",
+    "sources": [
+      {
+        "title": "CC, art. 1200",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00085",
+    "title": "Usucapião extraordinária",
+    "disc": "Direito Civil",
+    "topic": "Direitos reais",
+    "subtopic": "Usucapião extraordinária",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A usucapião extraordinária exige justo título e boa-fé em todos os casos.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "O prazo geral é de quinze anos, independentemente de título e boa-fé, com redução legal em hipóteses específicas.",
+    "optionComments": [
+      "Incorreto. O prazo geral é de quinze anos, independentemente de título e boa-fé, com redução legal em hipóteses específicas.",
+      "Correto. O prazo geral é de quinze anos, independentemente de título e boa-fé, com redução legal em hipóteses específicas."
+    ],
+    "legalBasis": "CC, art. 1238",
+    "reference": "CC, art. 1238",
+    "trap": "O prazo geral é de quinze anos, independentemente de título e boa-fé, com redução legal em hipóteses específicas.",
+    "sources": [
+      {
+        "title": "CC, art. 1238",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00086",
+    "title": "Usucapião urbana",
+    "disc": "Direito Civil",
+    "topic": "Direitos reais",
+    "subtopic": "Usucapião urbana",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A usucapião especial urbana exige, entre outros requisitos, área de até 250 metros quadrados e posse por cinco anos sem oposição.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "Exige também moradia própria ou familiar e ausência de propriedade de outro imóvel urbano ou rural.",
+    "optionComments": [
+      "Correto. Exige também moradia própria ou familiar e ausência de propriedade de outro imóvel urbano ou rural.",
+      "Incorreto. Exige também moradia própria ou familiar e ausência de propriedade de outro imóvel urbano ou rural."
+    ],
+    "legalBasis": "CC, art. 1240",
+    "reference": "CC, art. 1240",
+    "trap": "Exige também moradia própria ou familiar e ausência de propriedade de outro imóvel urbano ou rural.",
+    "sources": [
+      {
+        "title": "CC, art. 1240",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00087",
+    "title": "Transmissão imobiliária",
+    "disc": "Direito Civil",
+    "topic": "Direitos reais",
+    "subtopic": "Transmissão imobiliária",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A propriedade imobiliária entre vivos transfere-se, em regra, pelo registro do título translativo.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "Enquanto não registrado o título, o alienante continua sendo considerado dono do imóvel.",
+    "optionComments": [
+      "Correto. Enquanto não registrado o título, o alienante continua sendo considerado dono do imóvel.",
+      "Incorreto. Enquanto não registrado o título, o alienante continua sendo considerado dono do imóvel."
+    ],
+    "legalBasis": "CC, art. 1245",
+    "reference": "CC, art. 1245",
+    "trap": "Enquanto não registrado o título, o alienante continua sendo considerado dono do imóvel.",
+    "sources": [
+      {
+        "title": "CC, art. 1245",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00088",
+    "title": "Direito de superfície",
+    "disc": "Direito Civil",
+    "topic": "Direitos reais",
+    "subtopic": "Direito de superfície",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O proprietário pode conceder direito de superfície por contrato exclusivamente verbal.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "A concessão exige escritura pública registrada no cartório de registro de imóveis.",
+    "optionComments": [
+      "Incorreto. A concessão exige escritura pública registrada no cartório de registro de imóveis.",
+      "Correto. A concessão exige escritura pública registrada no cartório de registro de imóveis."
+    ],
+    "legalBasis": "CC, art. 1369",
+    "reference": "CC, art. 1369",
+    "trap": "A concessão exige escritura pública registrada no cartório de registro de imóveis.",
+    "sources": [
+      {
+        "title": "CC, art. 1369",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00089",
+    "title": "Usufruto",
+    "disc": "Direito Civil",
+    "topic": "Direitos reais",
+    "subtopic": "Usufruto",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O usufrutuário pretende transferir seu direito a terceiro. Qual solução legal?",
+    "opts": [
+      "Não pode alienar o usufruto, mas pode ceder seu exercício gratuitamente ou onerosamente.",
+      "Pode vender livremente o próprio usufruto.",
+      "A cessão do exercício é sempre proibida.",
+      "A cessão só pode ser gratuita.",
+      "O usufruto converte-se automaticamente em propriedade."
+    ],
+    "right": 0,
+    "comment": "O art. 1393 distingue a alienação do direito da cessão de seu exercício.",
+    "optionComments": [
+      "Correto. O art. 1393 distingue a alienação do direito da cessão de seu exercício.",
+      "Incorreto. O art. 1393 distingue a alienação do direito da cessão de seu exercício.",
+      "Incorreto. O art. 1393 distingue a alienação do direito da cessão de seu exercício.",
+      "Incorreto. O art. 1393 distingue a alienação do direito da cessão de seu exercício.",
+      "Incorreto. O art. 1393 distingue a alienação do direito da cessão de seu exercício."
+    ],
+    "legalBasis": "CC, art. 1393",
+    "reference": "CC, art. 1393",
+    "trap": "O art. 1393 distingue a alienação do direito da cessão de seu exercício.",
+    "sources": [
+      {
+        "title": "CC, art. 1393",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00090",
+    "title": "Casamento",
+    "disc": "Direito Civil",
+    "topic": "Família",
+    "subtopic": "Casamento",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Dois irmãos pretendem casar entre si. Qual a consequência jurídica?",
+    "opts": [
+      "Há apenas causa suspensiva.",
+      "Há impedimento matrimonial.",
+      "O casamento depende somente de autorização dos pais.",
+      "O impedimento desaparece com a maioridade.",
+      "O casamento é permitido se não houver filhos."
+    ],
+    "right": 1,
+    "comment": "O parentesco entre irmãos constitui impedimento matrimonial.",
+    "optionComments": [
+      "Incorreto. O parentesco entre irmãos constitui impedimento matrimonial.",
+      "Correto. O parentesco entre irmãos constitui impedimento matrimonial.",
+      "Incorreto. O parentesco entre irmãos constitui impedimento matrimonial.",
+      "Incorreto. O parentesco entre irmãos constitui impedimento matrimonial.",
+      "Incorreto. O parentesco entre irmãos constitui impedimento matrimonial."
+    ],
+    "legalBasis": "CC, art. 1521",
+    "reference": "CC, art. 1521",
+    "trap": "O parentesco entre irmãos constitui impedimento matrimonial.",
+    "sources": [
+      {
+        "title": "CC, art. 1521",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00091",
+    "title": "Regime de bens",
+    "disc": "Direito Civil",
+    "topic": "Família",
+    "subtopic": "Regime de bens",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Sem convenção válida e inexistindo hipótese de separação obrigatória, qual regime patrimonial vigora?",
+    "opts": [
+      "Comunhão universal.",
+      "Separação convencional.",
+      "Comunhão parcial.",
+      "Participação final nos aquestos.",
+      "Separação obrigatória."
+    ],
+    "right": 2,
+    "comment": "A comunhão parcial é o regime legal supletivo.",
+    "optionComments": [
+      "Incorreto. A comunhão parcial é o regime legal supletivo.",
+      "Incorreto. A comunhão parcial é o regime legal supletivo.",
+      "Correto. A comunhão parcial é o regime legal supletivo.",
+      "Incorreto. A comunhão parcial é o regime legal supletivo.",
+      "Incorreto. A comunhão parcial é o regime legal supletivo."
+    ],
+    "legalBasis": "CC, art. 1640",
+    "reference": "CC, art. 1640",
+    "trap": "A comunhão parcial é o regime legal supletivo.",
+    "sources": [
+      {
+        "title": "CC, art. 1640",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00092",
+    "title": "Comunhão parcial",
+    "disc": "Direito Civil",
+    "topic": "Família",
+    "subtopic": "Comunhão parcial",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Na comunhão parcial, um cônjuge recebe imóvel exclusivamente por herança. Qual a regra?",
+    "opts": [
+      "O imóvel comunica-se sempre.",
+      "O imóvel pertence exclusivamente ao outro cônjuge.",
+      "A herança é automaticamente renunciada.",
+      "O imóvel é excluído da comunhão.",
+      "A comunhão depende apenas do valor do imóvel."
+    ],
+    "right": 3,
+    "comment": "Os bens recebidos por sucessão individual são excluídos da comunhão.",
+    "optionComments": [
+      "Incorreto. Os bens recebidos por sucessão individual são excluídos da comunhão.",
+      "Incorreto. Os bens recebidos por sucessão individual são excluídos da comunhão.",
+      "Incorreto. Os bens recebidos por sucessão individual são excluídos da comunhão.",
+      "Correto. Os bens recebidos por sucessão individual são excluídos da comunhão.",
+      "Incorreto. Os bens recebidos por sucessão individual são excluídos da comunhão."
+    ],
+    "legalBasis": "CC, art. 1659",
+    "reference": "CC, art. 1659",
+    "trap": "Os bens recebidos por sucessão individual são excluídos da comunhão.",
+    "sources": [
+      {
+        "title": "CC, art. 1659",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00093",
+    "title": "União estável",
+    "disc": "Direito Civil",
+    "topic": "Família",
+    "subtopic": "União estável",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Qual característica integra a configuração legal da união estável?",
+    "opts": [
+      "Prazo mínimo obrigatório de cinco anos.",
+      "Escritura pública constitutiva indispensável.",
+      "Nascimento obrigatório de filho comum.",
+      "Registro civil prévio indispensável.",
+      "Convivência pública, contínua e duradoura com objetivo de constituir família."
+    ],
+    "right": 4,
+    "comment": "O dispositivo não fixa prazo mínimo nem exige escritura constitutiva.",
+    "optionComments": [
+      "Incorreto. O dispositivo não fixa prazo mínimo nem exige escritura constitutiva.",
+      "Incorreto. O dispositivo não fixa prazo mínimo nem exige escritura constitutiva.",
+      "Incorreto. O dispositivo não fixa prazo mínimo nem exige escritura constitutiva.",
+      "Incorreto. O dispositivo não fixa prazo mínimo nem exige escritura constitutiva.",
+      "Correto. O dispositivo não fixa prazo mínimo nem exige escritura constitutiva."
+    ],
+    "legalBasis": "CC, art. 1723",
+    "reference": "CC, art. 1723",
+    "trap": "O dispositivo não fixa prazo mínimo nem exige escritura constitutiva.",
+    "sources": [
+      {
+        "title": "CC, art. 1723",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00094",
+    "title": "Regime da união estável",
+    "disc": "Direito Civil",
+    "topic": "Família",
+    "subtopic": "Regime da união estável",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Na união estável, ausente contrato escrito e ressalvadas hipóteses legais especiais, qual regime se aplica às relações patrimoniais?",
+    "opts": [
+      "Comunhão parcial, no que couber.",
+      "Comunhão universal necessariamente.",
+      "Separação convencional necessariamente.",
+      "Participação final nos aquestos necessariamente.",
+      "Inexistência de qualquer regime patrimonial."
+    ],
+    "right": 0,
+    "comment": "O art. 1725 estabelece a comunhão parcial como regra supletiva.",
+    "optionComments": [
+      "Correto. O art. 1725 estabelece a comunhão parcial como regra supletiva.",
+      "Incorreto. O art. 1725 estabelece a comunhão parcial como regra supletiva.",
+      "Incorreto. O art. 1725 estabelece a comunhão parcial como regra supletiva.",
+      "Incorreto. O art. 1725 estabelece a comunhão parcial como regra supletiva.",
+      "Incorreto. O art. 1725 estabelece a comunhão parcial como regra supletiva."
+    ],
+    "legalBasis": "CC, art. 1725",
+    "reference": "CC, art. 1725",
+    "trap": "O art. 1725 estabelece a comunhão parcial como regra supletiva.",
+    "sources": [
+      {
+        "title": "CC, art. 1725",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00095",
+    "title": "Abertura da sucessão",
+    "disc": "Direito Civil",
+    "topic": "Sucessões",
+    "subtopic": "Abertura da sucessão",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Com a morte do autor da herança, quando ocorre a transmissão hereditária?",
+    "opts": [
+      "Somente após a partilha.",
+      "Desde a abertura da sucessão.",
+      "Somente após o pagamento do imposto.",
+      "Somente após o registro do inventário.",
+      "Somente após autorização judicial."
+    ],
+    "right": 1,
+    "comment": "O princípio da saisine determina a transmissão imediata aos herdeiros legítimos e testamentários.",
+    "optionComments": [
+      "Incorreto. O princípio da saisine determina a transmissão imediata aos herdeiros legítimos e testamentários.",
+      "Correto. O princípio da saisine determina a transmissão imediata aos herdeiros legítimos e testamentários.",
+      "Incorreto. O princípio da saisine determina a transmissão imediata aos herdeiros legítimos e testamentários.",
+      "Incorreto. O princípio da saisine determina a transmissão imediata aos herdeiros legítimos e testamentários.",
+      "Incorreto. O princípio da saisine determina a transmissão imediata aos herdeiros legítimos e testamentários."
+    ],
+    "legalBasis": "CC, art. 1784",
+    "reference": "CC, art. 1784",
+    "trap": "O princípio da saisine determina a transmissão imediata aos herdeiros legítimos e testamentários.",
+    "sources": [
+      {
+        "title": "CC, art. 1784",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00096",
+    "title": "Renúncia à herança",
+    "disc": "Direito Civil",
+    "topic": "Sucessões",
+    "subtopic": "Renúncia à herança",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Qual forma é exigida para a renúncia à herança?",
+    "opts": [
+      "Declaração verbal perante familiar.",
+      "Mensagem privada ao inventariante.",
+      "Instrumento público ou termo judicial.",
+      "Silêncio por trinta dias.",
+      "Instrumento particular simples."
+    ],
+    "right": 2,
+    "comment": "A renúncia exige forma expressa e solene.",
+    "optionComments": [
+      "Incorreto. A renúncia exige forma expressa e solene.",
+      "Incorreto. A renúncia exige forma expressa e solene.",
+      "Correto. A renúncia exige forma expressa e solene.",
+      "Incorreto. A renúncia exige forma expressa e solene.",
+      "Incorreto. A renúncia exige forma expressa e solene."
+    ],
+    "legalBasis": "CC, art. 1806",
+    "reference": "CC, art. 1806",
+    "trap": "A renúncia exige forma expressa e solene.",
+    "sources": [
+      {
+        "title": "CC, art. 1806",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00097",
+    "title": "Herdeiros necessários",
+    "disc": "Direito Civil",
+    "topic": "Sucessões",
+    "subtopic": "Herdeiros necessários",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Segundo a literalidade do art. 1845, quem são os herdeiros necessários?",
+    "opts": [
+      "Irmãos, sobrinhos e primos.",
+      "Apenas descendentes.",
+      "Apenas ascendentes.",
+      "Descendentes, ascendentes e cônjuge.",
+      "Todos os parentes colaterais."
+    ],
+    "right": 3,
+    "comment": "A questão limita-se ao texto do artigo, sem abordar a discussão jurisprudencial sobre companheiros.",
+    "optionComments": [
+      "Incorreto. A questão limita-se ao texto do artigo, sem abordar a discussão jurisprudencial sobre companheiros.",
+      "Incorreto. A questão limita-se ao texto do artigo, sem abordar a discussão jurisprudencial sobre companheiros.",
+      "Incorreto. A questão limita-se ao texto do artigo, sem abordar a discussão jurisprudencial sobre companheiros.",
+      "Correto. A questão limita-se ao texto do artigo, sem abordar a discussão jurisprudencial sobre companheiros.",
+      "Incorreto. A questão limita-se ao texto do artigo, sem abordar a discussão jurisprudencial sobre companheiros."
+    ],
+    "legalBasis": "CC, art. 1845",
+    "reference": "CC, art. 1845",
+    "trap": "A questão limita-se ao texto do artigo, sem abordar a discussão jurisprudencial sobre companheiros.",
+    "sources": [
+      {
+        "title": "CC, art. 1845",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00098",
+    "title": "Legítima",
+    "disc": "Direito Civil",
+    "topic": "Sucessões",
+    "subtopic": "Legítima",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Qual parcela da herança pertence de pleno direito aos herdeiros necessários?",
+    "opts": [
+      "Um quarto.",
+      "Um terço.",
+      "Dois terços.",
+      "A totalidade em qualquer caso.",
+      "Metade dos bens da herança."
+    ],
+    "right": 4,
+    "comment": "A metade reservada constitui a legítima.",
+    "optionComments": [
+      "Incorreto. A metade reservada constitui a legítima.",
+      "Incorreto. A metade reservada constitui a legítima.",
+      "Incorreto. A metade reservada constitui a legítima.",
+      "Incorreto. A metade reservada constitui a legítima.",
+      "Correto. A metade reservada constitui a legítima."
+    ],
+    "legalBasis": "CC, art. 1846",
+    "reference": "CC, art. 1846",
+    "trap": "A metade reservada constitui a legítima.",
+    "sources": [
+      {
+        "title": "CC, art. 1846",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00099",
+    "title": "Indignidade",
+    "disc": "Direito Civil",
+    "topic": "Sucessões",
+    "subtopic": "Indignidade",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Qual hipótese pode fundamentar exclusão por indignidade?",
+    "opts": [
+      "Autoria de homicídio doloso tentado contra o autor da sucessão.",
+      "Mera discordância familiar.",
+      "Residência em outro município.",
+      "Recusa de doação em vida.",
+      "Ausência de contato telefônico."
+    ],
+    "right": 0,
+    "comment": "O inciso I abrange homicídio doloso consumado ou tentado contra as pessoas indicadas na lei.",
+    "optionComments": [
+      "Correto. O inciso I abrange homicídio doloso consumado ou tentado contra as pessoas indicadas na lei.",
+      "Incorreto. O inciso I abrange homicídio doloso consumado ou tentado contra as pessoas indicadas na lei.",
+      "Incorreto. O inciso I abrange homicídio doloso consumado ou tentado contra as pessoas indicadas na lei.",
+      "Incorreto. O inciso I abrange homicídio doloso consumado ou tentado contra as pessoas indicadas na lei.",
+      "Incorreto. O inciso I abrange homicídio doloso consumado ou tentado contra as pessoas indicadas na lei."
+    ],
+    "legalBasis": "CC, art. 1814",
+    "reference": "CC, art. 1814",
+    "trap": "O inciso I abrange homicídio doloso consumado ou tentado contra as pessoas indicadas na lei.",
+    "sources": [
+      {
+        "title": "CC, art. 1814",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00100",
+    "title": "Deserdação",
+    "disc": "Direito Civil",
+    "topic": "Sucessões",
+    "subtopic": "Deserdação",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Qual requisito formal é exigido para a deserdação?",
+    "opts": [
+      "Declaração verbal do testador.",
+      "Declaração expressa da causa em testamento.",
+      "Simples silêncio no testamento.",
+      "Pedido informal de outro herdeiro.",
+      "Acordo privado posterior à morte."
+    ],
+    "right": 1,
+    "comment": "A deserdação exige causa legal expressamente declarada em testamento.",
+    "optionComments": [
+      "Incorreto. A deserdação exige causa legal expressamente declarada em testamento.",
+      "Correto. A deserdação exige causa legal expressamente declarada em testamento.",
+      "Incorreto. A deserdação exige causa legal expressamente declarada em testamento.",
+      "Incorreto. A deserdação exige causa legal expressamente declarada em testamento.",
+      "Incorreto. A deserdação exige causa legal expressamente declarada em testamento."
+    ],
+    "legalBasis": "CC, art. 1964",
+    "reference": "CC, art. 1964",
+    "trap": "A deserdação exige causa legal expressamente declarada em testamento.",
+    "sources": [
+      {
+        "title": "CC, art. 1964",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
   }
 ]
