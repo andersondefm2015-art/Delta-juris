@@ -1,0 +1,894 @@
+[
+  {
+    "id": "DA-00001",
+    "title": "Publicidade institucional",
+    "disc": "Direito Administrativo",
+    "topic": "Princípios e organização administrativa",
+    "subtopic": "Publicidade institucional",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Uma campanha oficial de prevenção a incêndios pode conter símbolos que caracterizem promoção pessoal do governador, desde que tenha finalidade educativa.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "A finalidade educativa não afasta a proibição de promoção pessoal.",
+    "optionComments": [
+      "Incorreto. A finalidade educativa não afasta a proibição de promoção pessoal.",
+      "Correto. A finalidade educativa não afasta a proibição de promoção pessoal."
+    ],
+    "legalBasis": "CF, art. 37, § 1º",
+    "reference": "CF, art. 37, § 1º",
+    "trap": "A finalidade educativa não afasta a proibição de promoção pessoal.",
+    "sources": [
+      {
+        "title": "CF, art. 37, § 1º",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00002",
+    "title": "Criação de autarquia",
+    "disc": "Direito Administrativo",
+    "topic": "Princípios e organização administrativa",
+    "subtopic": "Criação de autarquia",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A criação de autarquia exige lei específica, ao passo que a instituição de empresa pública é autorizada por lei específica.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "A Constituição distingue criação de autarquia e autorização de instituição de empresa pública.",
+    "optionComments": [
+      "Correto. A Constituição distingue criação de autarquia e autorização de instituição de empresa pública.",
+      "Incorreto. A Constituição distingue criação de autarquia e autorização de instituição de empresa pública."
+    ],
+    "legalBasis": "CF, art. 37, XIX",
+    "reference": "CF, art. 37, XIX",
+    "trap": "A Constituição distingue criação de autarquia e autorização de instituição de empresa pública.",
+    "sources": [
+      {
+        "title": "CF, art. 37, XIX",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00003",
+    "title": "Desconcentração",
+    "disc": "Direito Administrativo",
+    "topic": "Princípios e organização administrativa",
+    "subtopic": "Desconcentração",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A distribuição interna de atribuições entre departamentos de uma mesma pessoa jurídica cria necessariamente outra pessoa jurídica.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "Desconcentração distribui competências internamente; não cria personalidade jurídica.",
+    "optionComments": [
+      "Incorreto. Desconcentração distribui competências internamente; não cria personalidade jurídica.",
+      "Correto. Desconcentração distribui competências internamente; não cria personalidade jurídica."
+    ],
+    "legalBasis": "DL 200/1967, arts. 4º e 10",
+    "reference": "DL 200/1967, arts. 4º e 10",
+    "trap": "Desconcentração distribui competências internamente; não cria personalidade jurídica.",
+    "sources": [
+      {
+        "title": "DL 200/1967, arts. 4º e 10",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00004",
+    "title": "Motivação",
+    "disc": "Direito Administrativo",
+    "topic": "Princípios e organização administrativa",
+    "subtopic": "Motivação",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "No processo administrativo federal, a decisão que limita direito de interessado deve indicar fatos e fundamentos jurídicos.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "O art. 50 exige motivação de atos que neguem, limitem ou afetem direitos.",
+    "optionComments": [
+      "Correto. O art. 50 exige motivação de atos que neguem, limitem ou afetem direitos.",
+      "Incorreto. O art. 50 exige motivação de atos que neguem, limitem ou afetem direitos."
+    ],
+    "legalBasis": "Lei 9.784/1999, art. 50, I",
+    "reference": "Lei 9.784/1999, art. 50, I",
+    "trap": "O art. 50 exige motivação de atos que neguem, limitem ou afetem direitos.",
+    "sources": [
+      {
+        "title": "Lei 9.784/1999, art. 50, I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00005",
+    "title": "Delegação",
+    "disc": "Direito Administrativo",
+    "topic": "Princípios e organização administrativa",
+    "subtopic": "Delegação",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "No âmbito federal, a delegação de parte da competência pode alcançar órgão sem subordinação hierárquica, se atendidos os requisitos legais.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "A delegação não exige subordinação, desde que não exista impedimento legal e haja conveniência.",
+    "optionComments": [
+      "Correto. A delegação não exige subordinação, desde que não exista impedimento legal e haja conveniência.",
+      "Incorreto. A delegação não exige subordinação, desde que não exista impedimento legal e haja conveniência."
+    ],
+    "legalBasis": "Lei 9.784/1999, art. 12",
+    "reference": "Lei 9.784/1999, art. 12",
+    "trap": "A delegação não exige subordinação, desde que não exista impedimento legal e haja conveniência.",
+    "sources": [
+      {
+        "title": "Lei 9.784/1999, art. 12",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00006",
+    "title": "Competência exclusiva",
+    "disc": "Direito Administrativo",
+    "topic": "Princípios e organização administrativa",
+    "subtopic": "Competência exclusiva",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A competência exclusiva pode ser delegada mediante publicação do ato de delegação.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "A competência exclusiva é indelegável; a publicidade não supera a vedação.",
+    "optionComments": [
+      "Incorreto. A competência exclusiva é indelegável; a publicidade não supera a vedação.",
+      "Correto. A competência exclusiva é indelegável; a publicidade não supera a vedação."
+    ],
+    "legalBasis": "Lei 9.784/1999, art. 13",
+    "reference": "Lei 9.784/1999, art. 13",
+    "trap": "A competência exclusiva é indelegável; a publicidade não supera a vedação.",
+    "sources": [
+      {
+        "title": "Lei 9.784/1999, art. 13",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00007",
+    "title": "Avocação",
+    "disc": "Direito Administrativo",
+    "topic": "Princípios e organização administrativa",
+    "subtopic": "Avocação",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A avocação temporária de competência de órgão hierarquicamente inferior é admitida excepcionalmente por motivos relevantes devidamente justificados.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "A avocação exige excepcionalidade, temporariedade e justificação.",
+    "optionComments": [
+      "Correto. A avocação exige excepcionalidade, temporariedade e justificação.",
+      "Incorreto. A avocação exige excepcionalidade, temporariedade e justificação."
+    ],
+    "legalBasis": "Lei 9.784/1999, art. 15",
+    "reference": "Lei 9.784/1999, art. 15",
+    "trap": "A avocação exige excepcionalidade, temporariedade e justificação.",
+    "sources": [
+      {
+        "title": "Lei 9.784/1999, art. 15",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00008",
+    "title": "Consórcio público",
+    "disc": "Direito Administrativo",
+    "topic": "Princípios e organização administrativa",
+    "subtopic": "Consórcio público",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O consórcio público com personalidade de direito público integra a administração indireta de todos os entes consorciados.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "A associação pública integra a administração indireta de todos os consorciados.",
+    "optionComments": [
+      "Correto. A associação pública integra a administração indireta de todos os consorciados.",
+      "Incorreto. A associação pública integra a administração indireta de todos os consorciados."
+    ],
+    "legalBasis": "Lei 11.107/2005, art. 6º, § 1º",
+    "reference": "Lei 11.107/2005, art. 6º, § 1º",
+    "trap": "A associação pública integra a administração indireta de todos os consorciados.",
+    "sources": [
+      {
+        "title": "Lei 11.107/2005, art. 6º, § 1º",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00009",
+    "title": "Autotutela",
+    "disc": "Direito Administrativo",
+    "topic": "Princípios e organização administrativa",
+    "subtopic": "Autotutela",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Uma autoridade federal constata ilegalidade em ato próprio e, em outro ato válido, inconveniência superveniente. Qual solução distingue corretamente os casos?",
+    "opts": [
+      "Anular o ilegal e avaliar a revogação do válido, respeitados os direitos adquiridos.",
+      "Revogar ambos por ilegalidade.",
+      "Anular ambos por inconveniência.",
+      "Aguardar necessariamente decisão judicial.",
+      "Convalidar obrigatoriamente ambos."
+    ],
+    "right": 0,
+    "comment": "A anulação decorre da ilegalidade; a revogação, de conveniência ou oportunidade.",
+    "optionComments": [
+      "A anulação decorre da ilegalidade; a revogação, de conveniência ou oportunidade.",
+      "Ilegalidade exige anulação, não revogação.",
+      "Inconveniência não é vício de legalidade.",
+      "A Administração exerce autotutela.",
+      "Convalidação depende de vício sanável e requisitos próprios."
+    ],
+    "legalBasis": "Lei 9.784/1999, art. 53",
+    "reference": "Lei 9.784/1999, art. 53",
+    "trap": "A anulação decorre da ilegalidade; a revogação, de conveniência ou oportunidade.",
+    "sources": [
+      {
+        "title": "Lei 9.784/1999, art. 53",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00010",
+    "title": "Decadência administrativa",
+    "disc": "Direito Administrativo",
+    "topic": "Princípios e organização administrativa",
+    "subtopic": "Decadência administrativa",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Uma autarquia federal pretende anular ato favorável praticado há seis anos, sem má-fé comprovada e sem medida anterior de impugnação à validade. Segundo a regra legal geral, qual conclusão?",
+    "opts": [
+      "A anulação é imprescritível em qualquer hipótese.",
+      "O direito de anular decaiu.",
+      "O prazo é de dez anos.",
+      "A boa-fé é irrelevante.",
+      "A decadência só existe para atos desfavoráveis."
+    ],
+    "right": 1,
+    "comment": "O prazo geral é de cinco anos, ressalvada má-fé comprovada.",
+    "optionComments": [
+      "A regra legal estabelece decadência.",
+      "O prazo geral é de cinco anos, ressalvada má-fé comprovada.",
+      "O art. 54 prevê cinco anos.",
+      "A má-fé comprovada excepciona a decadência.",
+      "A norma trata de efeitos favoráveis."
+    ],
+    "legalBasis": "Lei 9.784/1999, art. 54",
+    "reference": "Lei 9.784/1999, art. 54",
+    "trap": "O prazo geral é de cinco anos, ressalvada má-fé comprovada.",
+    "sources": [
+      {
+        "title": "Lei 9.784/1999, art. 54",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00011",
+    "title": "Convalidação",
+    "disc": "Direito Administrativo",
+    "topic": "Princípios e organização administrativa",
+    "subtopic": "Convalidação",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Em processo federal, verifica-se defeito sanável em ato, sem lesão ao interesse público ou prejuízo a terceiros. Qual medida é admitida?",
+    "opts": [
+      "Convalidação de qualquer vício insanável.",
+      "Convalidação mesmo com prejuízo a terceiros.",
+      "Convalidação pela própria Administração.",
+      "Convalidação somente pelo Judiciário.",
+      "Revogação obrigatória por ilegalidade."
+    ],
+    "right": 2,
+    "comment": "O art. 55 autoriza convalidar nessas condições.",
+    "optionComments": [
+      "A norma exige defeito sanável.",
+      "A ausência desse prejuízo é requisito.",
+      "O art. 55 autoriza convalidar nessas condições.",
+      "A própria Administração pode convalidar.",
+      "Revogação não é remédio para vício de legalidade."
+    ],
+    "legalBasis": "Lei 9.784/1999, art. 55",
+    "reference": "Lei 9.784/1999, art. 55",
+    "trap": "O art. 55 autoriza convalidar nessas condições.",
+    "sources": [
+      {
+        "title": "Lei 9.784/1999, art. 55",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00012",
+    "title": "Delegação e recursos",
+    "disc": "Direito Administrativo",
+    "topic": "Princípios e organização administrativa",
+    "subtopic": "Delegação e recursos",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Um ministro pretende delegar a decisão de recursos administrativos a outro órgão. À luz da Lei 9.784/1999, qual resposta?",
+    "opts": [
+      "Pode delegar se houver hierarquia.",
+      "Pode delegar se o recurso for escrito.",
+      "Pode delegar por prazo inferior a 30 dias.",
+      "A decisão de recursos administrativos não pode ser delegada.",
+      "Pode delegar se houver publicação."
+    ],
+    "right": 3,
+    "comment": "Vedação expressa do art. 13, II.",
+    "optionComments": [
+      "Hierarquia não elimina a vedação.",
+      "A forma do recurso não excepciona a regra.",
+      "Não há essa exceção temporal.",
+      "Vedação expressa do art. 13, II.",
+      "Publicação não elimina a vedação."
+    ],
+    "legalBasis": "Lei 9.784/1999, art. 13, II",
+    "reference": "Lei 9.784/1999, art. 13, II",
+    "trap": "Vedação expressa do art. 13, II.",
+    "sources": [
+      {
+        "title": "Lei 9.784/1999, art. 13, II",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00013",
+    "title": "Empresa pública",
+    "disc": "Direito Administrativo",
+    "topic": "Princípios e organização administrativa",
+    "subtopic": "Empresa pública",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "O Executivo pretende instituir empresa pública. Qual requisito constitucional deve observar?",
+    "opts": [
+      "Criação direta por decreto sem lei.",
+      "Criação por decisão judicial.",
+      "Autorização exclusiva por portaria.",
+      "Criação por contrato sem autorização legislativa.",
+      "Autorização por lei específica."
+    ],
+    "right": 4,
+    "comment": "A lei autoriza a instituição da empresa pública.",
+    "optionComments": [
+      "A autorização legislativa é necessária.",
+      "Não é atribuição judicial instituir a entidade.",
+      "Portaria não substitui lei específica.",
+      "O contrato não dispensa autorização legal.",
+      "A lei autoriza a instituição da empresa pública."
+    ],
+    "legalBasis": "CF, art. 37, XIX",
+    "reference": "CF, art. 37, XIX",
+    "trap": "A lei autoriza a instituição da empresa pública.",
+    "sources": [
+      {
+        "title": "CF, art. 37, XIX",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00014",
+    "title": "Consórcio e ratificação",
+    "disc": "Direito Administrativo",
+    "topic": "Princípios e organização administrativa",
+    "subtopic": "Consórcio e ratificação",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Municípios subscrevem protocolo de intenções para consórcio público. Qual é a regra geral de celebração do contrato?",
+    "opts": [
+      "Ratificação do protocolo mediante lei.",
+      "Ratificação exclusivamente judicial.",
+      "Ratificação por empresa privada.",
+      "Dispensa universal de ratificação legislativa.",
+      "Ratificação obrigatória por emenda constitucional."
+    ],
+    "right": 0,
+    "comment": "O art. 5º estabelece a ratificação legislativa, ressalvadas hipóteses legais.",
+    "optionComments": [
+      "O art. 5º estabelece a ratificação legislativa, ressalvadas hipóteses legais.",
+      "Não se exige ratificação judicial.",
+      "A ratificação cabe aos entes federativos.",
+      "A dispensa não é universal.",
+      "A norma exige lei, não emenda constitucional."
+    ],
+    "legalBasis": "Lei 11.107/2005, art. 5º",
+    "reference": "Lei 11.107/2005, art. 5º",
+    "trap": "O art. 5º estabelece a ratificação legislativa, ressalvadas hipóteses legais.",
+    "sources": [
+      {
+        "title": "Lei 11.107/2005, art. 5º",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11107.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00015",
+    "title": "Impessoalidade",
+    "disc": "Direito Administrativo",
+    "topic": "Princípios e organização administrativa",
+    "subtopic": "Impessoalidade",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Prefeitura divulga campanha oficial com slogan que caracteriza promoção pessoal do prefeito. Qual conclusão?",
+    "opts": [
+      "A vedação só existe durante eleições.",
+      "A publicidade viola a vedação constitucional de promoção pessoal.",
+      "A campanha é válida por ser paga com recursos públicos.",
+      "A campanha é válida se o prefeito autorizar.",
+      "A vedação só alcança a União."
+    ],
+    "right": 1,
+    "comment": "A publicidade institucional não pode caracterizar promoção pessoal.",
+    "optionComments": [
+      "A regra constitucional não se limita ao período eleitoral.",
+      "A publicidade institucional não pode caracterizar promoção pessoal.",
+      "A origem pública dos recursos não legitima promoção.",
+      "Autorização não afasta a Constituição.",
+      "O art. 37 alcança todos os entes."
+    ],
+    "legalBasis": "CF, art. 37, caput e § 1º",
+    "reference": "CF, art. 37, caput e § 1º",
+    "trap": "A publicidade institucional não pode caracterizar promoção pessoal.",
+    "sources": [
+      {
+        "title": "CF, art. 37, caput e § 1º",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00016",
+    "title": "Participação do usuário",
+    "disc": "Direito Administrativo",
+    "topic": "Princípios e organização administrativa",
+    "subtopic": "Participação do usuário",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Qual matéria a Constituição determina que a lei discipline quanto à participação do usuário na administração pública?",
+    "opts": [
+      "Nomeação de magistrados pelo usuário.",
+      "Extinção de órgãos por decisão individual.",
+      "Reclamações relativas à prestação dos serviços públicos em geral.",
+      "Escolha direta de todos os ministros.",
+      "Veto individual a qualquer ato administrativo."
+    ],
+    "right": 2,
+    "comment": "Previsão expressa do § 3º, I.",
+    "optionComments": [
+      "Não é matéria do § 3º.",
+      "O usuário não detém tal competência.",
+      "Previsão expressa do § 3º, I.",
+      "Não é mecanismo previsto nesse dispositivo.",
+      "Não há poder geral de veto do usuário."
+    ],
+    "legalBasis": "CF, art. 37, § 3º",
+    "reference": "CF, art. 37, § 3º",
+    "trap": "Previsão expressa do § 3º, I.",
+    "sources": [
+      {
+        "title": "CF, art. 37, § 3º",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00017",
+    "title": "Entidades e subsidiárias",
+    "disc": "Direito Administrativo",
+    "topic": "Princípios e organização administrativa",
+    "subtopic": "Entidades e subsidiárias",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Qual requisito constitucional incide sobre a criação de subsidiárias das entidades mencionadas no inciso XIX?",
+    "opts": [
+      "Dispensa absoluta de autorização legislativa.",
+      "Autorização por particular sem lei.",
+      "Referendo popular obrigatório.",
+      "Autorização legislativa, nos termos do inciso XX.",
+      "Autorização exclusivamente judicial."
+    ],
+    "right": 3,
+    "comment": "O inciso XX prevê autorização legislativa; a interpretação jurisprudencial admite autorização genérica em lei em determinadas hipóteses.",
+    "optionComments": [
+      "Contraria o inciso XX.",
+      "A vontade privada não substitui autorização legislativa.",
+      "O inciso XX não exige referendo.",
+      "O inciso XX prevê autorização legislativa; a interpretação jurisprudencial admite autorização genérica em lei em determinadas hipóteses.",
+      "A Constituição prevê autorização legislativa."
+    ],
+    "legalBasis": "CF, art. 37, XX",
+    "reference": "CF, art. 37, XX",
+    "trap": "O inciso XX prevê autorização legislativa; a interpretação jurisprudencial admite autorização genérica em lei em determinadas hipóteses.",
+    "sources": [
+      {
+        "title": "CF, art. 37, XX",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00018",
+    "title": "Competência administrativa",
+    "disc": "Direito Administrativo",
+    "topic": "Princípios e organização administrativa",
+    "subtopic": "Competência administrativa",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Qual regra rege a competência administrativa no processo federal?",
+    "opts": [
+      "É livremente renunciável.",
+      "É sempre transferível integralmente.",
+      "É definida exclusivamente pelo interessado.",
+      "É insuscetível de avocação em qualquer caso.",
+      "É irrenunciável, ressalvadas delegação e avocação legalmente admitidas."
+    ],
+    "right": 4,
+    "comment": "É a regra expressa do art. 11.",
+    "optionComments": [
+      "A competência é irrenunciável.",
+      "Delegação possui limites legais.",
+      "A competência decorre das normas aplicáveis.",
+      "O art. 15 admite avocação excepcional.",
+      "É a regra expressa do art. 11."
+    ],
+    "legalBasis": "Lei 9.784/1999, art. 11",
+    "reference": "Lei 9.784/1999, art. 11",
+    "trap": "É a regra expressa do art. 11.",
+    "sources": [
+      {
+        "title": "Lei 9.784/1999, art. 11",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00019",
+    "title": "Proporcionalidade",
+    "disc": "Direito Administrativo",
+    "topic": "Princípios e organização administrativa",
+    "subtopic": "Proporcionalidade",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Uma autoridade federal impõe restrição superior à estritamente necessária ao interesse público. Qual critério legal é diretamente violado?",
+    "opts": [
+      "Adequação entre meios e fins.",
+      "Obrigatoriedade de restrição máxima.",
+      "Liberdade irrestrita de sancionar.",
+      "Sigilo obrigatório de toda decisão.",
+      "Renúncia obrigatória à competência."
+    ],
+    "right": 0,
+    "comment": "O inciso VI veda obrigações, restrições e sanções superiores ao necessário.",
+    "optionComments": [
+      "O inciso VI veda obrigações, restrições e sanções superiores ao necessário.",
+      "Não existe tal critério; a lei veda excesso.",
+      "O poder sancionador possui limites.",
+      "Não é critério aplicável ao excesso.",
+      "A competência é irrenunciável."
+    ],
+    "legalBasis": "Lei 9.784/1999, art. 2º, parágrafo único, VI",
+    "reference": "Lei 9.784/1999, art. 2º, parágrafo único, VI",
+    "trap": "O inciso VI veda obrigações, restrições e sanções superiores ao necessário.",
+    "sources": [
+      {
+        "title": "Lei 9.784/1999, art. 2º, parágrafo único, VI",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00020",
+    "title": "Aplicação da lei no tempo",
+    "disc": "Direito Administrativo",
+    "topic": "Princípios e organização administrativa",
+    "subtopic": "Aplicação da lei no tempo",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Difícil",
+    "prompt": "Órgão federal adota nova interpretação administrativa e pretende aplicá-la retroativamente. Qual regra expressa deve observar?",
+    "opts": [
+      "A interpretação anterior nunca pode ser revista.",
+      "É vedada a aplicação retroativa de nova interpretação.",
+      "A retroatividade é sempre obrigatória.",
+      "A nova interpretação dispensa fundamentação.",
+      "A retroatividade depende apenas da vontade do agente."
+    ],
+    "right": 1,
+    "comment": "O inciso XIII estabelece essa vedação.",
+    "optionComments": [
+      "A vedação é à retroatividade, não à mudança prospectiva.",
+      "O inciso XIII estabelece essa vedação.",
+      "Contraria o inciso XIII.",
+      "A lei exige interpretação orientada ao fim público e motivação quando cabível.",
+      "A vontade do agente não supera a vedação."
+    ],
+    "legalBasis": "Lei 9.784/1999, art. 2º, parágrafo único, XIII",
+    "reference": "Lei 9.784/1999, art. 2º, parágrafo único, XIII",
+    "trap": "O inciso XIII estabelece essa vedação.",
+    "sources": [
+      {
+        "title": "Lei 9.784/1999, art. 2º, parágrafo único, XIII",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  }
+]
