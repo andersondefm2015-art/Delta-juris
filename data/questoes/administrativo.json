@@ -2440,25 +2440,25 @@
       "Apenas dano patrimonial intencional"
     ],
     "right": 1,
-    "comment": "O STF admite a delimitação legislativa da culpa relevante, respeitada a proporcionalidade.",
+    "comment": "O STF reconheceu a constitucionalidade, em tese, da limitação da responsabilidade pessoal a dolo ou erro grosseiro, que abrange imprudência, negligência e imperícia efetivamente graves. A delimitação legislativa deve respeitar a proporcionalidade.",
     "optionComments": [
-      "Incorreto. O STF admite a delimitação legislativa da culpa relevante, respeitada a proporcionalidade.",
-      "Correto. O STF admite a delimitação legislativa da culpa relevante, respeitada a proporcionalidade.",
-      "Incorreto. O STF admite a delimitação legislativa da culpa relevante, respeitada a proporcionalidade.",
-      "Incorreto. O STF admite a delimitação legislativa da culpa relevante, respeitada a proporcionalidade.",
-      "Incorreto. O STF admite a delimitação legislativa da culpa relevante, respeitada a proporcionalidade."
+      "Incorreto. Erro grosseiro não se confunde com dolo direto.",
+      "Correto. A tese inclui as três modalidades de culpa efetivamente graves.",
+      "Incorreto. Erro meramente formal não implica necessariamente culpa grave.",
+      "Incorreto. A imperícia deve ser efetivamente grave.",
+      "Incorreto. A tese não exige dano patrimonial intencional."
     ],
     "legalBasis": "STF, ADI 6.428",
     "reference": "STF, ADI 6.428",
     "trap": "O STF admite a delimitação legislativa da culpa relevante, respeitada a proporcionalidade.",
     "sources": [
       {
-        "title": "STF, ADI 6.428",
-        "url": "https://legis.senado.leg.br/norma/38256653"
+        "title": "Acórdão ADI 6.428 — Senado Federal",
+        "url": "https://legis.senado.gov.br/norma/38256653"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00056",
@@ -2733,8 +2733,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00062",
@@ -2774,8 +2774,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00063",
@@ -2815,8 +2815,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00064",
@@ -2856,8 +2856,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00065",
@@ -2897,8 +2897,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00066",
@@ -2938,8 +2938,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00067",
@@ -2979,8 +2979,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00068",
@@ -3020,8 +3020,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00069",
@@ -3067,8 +3067,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00070",
@@ -3114,8 +3114,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00071",
@@ -3161,8 +3161,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00072",
@@ -3208,8 +3208,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00073",
@@ -3255,8 +3255,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00074",
@@ -3276,7 +3276,7 @@
       "Defensor Público"
     ],
     "difficulty": "Intermediário",
-    "prompt": "Em reforma de edifício, qual limite percentual de acréscimo unilateral deve ser aceito pelo contratado, calculado sobre o valor inicial atualizado?",
+    "prompt": "Em contrato de reforma de edifício, nas mesmas condições contratuais, qual o limite legal de acréscimo unilateral obrigatório, calculado sobre o valor inicial atualizado do contrato?",
     "opts": [
       "25%",
       "50%",
@@ -3302,8 +3302,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00075",
@@ -3349,8 +3349,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00076",
@@ -3396,8 +3396,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00077",
@@ -3443,8 +3443,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00078",
@@ -3473,7 +3473,7 @@
       "Nulidade e ausência de efeitos"
     ],
     "right": 4,
-    "comment": "A lei prevê nulidade e ausência de efeitos.",
+    "comment": "O art. 95, § 2º, estabelece que o contrato verbal é nulo e de nenhum efeito, ressalvada a hipótese legal de pequenas compras ou serviços de pronto pagamento.",
     "optionComments": [
       "A regra é a nulidade.",
       "Não há conversão automática.",
@@ -3490,8 +3490,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00079",
@@ -3537,8 +3537,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00080",
@@ -3584,8 +3584,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00081",
