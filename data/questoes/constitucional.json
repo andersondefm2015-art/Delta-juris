@@ -3713,8 +3713,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": null
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DC-00082",
@@ -3754,8 +3754,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": null
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DC-00083",
@@ -3795,8 +3795,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": null
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DC-00084",
@@ -3822,10 +3822,10 @@
       "Errado"
     ],
     "right": 1,
-    "comment": "A Constituição atribui ao MP a requisição de diligências investigatórias e de instauração de inquérito, com indicação dos fundamentos jurídicos.",
+    "comment": "O MP pode requisitar diligências investigatórias e a instauração de inquérito policial, indicando os fundamentos jurídicos de suas manifestações processuais; não há exigência geral de autorização judicial para a requisição. Medidas sujeitas à reserva de jurisdição continuam dependendo de decisão judicial.",
     "optionComments": [
-      "Incorreto. A Constituição atribui ao MP a requisição de diligências investigatórias e de instauração de inquérito, com indicação dos fundamentos jurídicos.",
-      "Correto. A Constituição atribui ao MP a requisição de diligências investigatórias e de instauração de inquérito, com indicação dos fundamentos jurídicos."
+      "Incorreto. A requisição prevista no art. 129, VIII, não exige autorização judicial prévia como regra.",
+      "Correto. A requisição ministerial não se confunde com autorização de medidas sujeitas à reserva de jurisdição."
     ],
     "legalBasis": "CF, art. 129, VIII",
     "reference": "CF, art. 129, VIII",
@@ -3836,8 +3836,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": null
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DC-00085",
@@ -3877,8 +3877,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": null
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DC-00086",
@@ -3918,8 +3918,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": null
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DC-00087",
@@ -3959,8 +3959,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": null
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DC-00088",
@@ -4000,8 +4000,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": null
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DC-00089",
@@ -4047,8 +4047,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": null
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DC-00090",
@@ -4094,8 +4094,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": null
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DC-00091",
@@ -4141,8 +4141,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": null
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DC-00092",
@@ -4188,8 +4188,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": null
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DC-00093",
@@ -4235,8 +4235,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": null
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DC-00094",
@@ -4282,8 +4282,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": null
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DC-00095",
@@ -4329,8 +4329,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": null
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DC-00096",
@@ -4376,8 +4376,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": null
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DC-00097",
@@ -4423,8 +4423,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": null
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DC-00098",
@@ -4453,13 +4453,13 @@
       "Trinta dias."
     ],
     "right": 4,
-    "comment": "A alternativa correta é: Trinta dias. Fundamento: CF, art. 138, § 1º.",
+    "comment": "Na hipótese do art. 137, I, cada período não pode superar 30 dias, admitidas prorrogações sucessivas de até 30 dias. Na hipótese de guerra ou agressão armada estrangeira, aplica-se regra distinta.",
     "optionComments": [
-      "Não é o limite constitucional.",
-      "Não é o limite constitucional.",
-      "Supera o limite por período.",
-      "A hipótese do art. 137, I, tem limite por período.",
-      "A alternativa correta é: Trinta dias. Fundamento: CF, art. 138, § 1º."
+      "Incorreto. Dez dias não é o limite de duração previsto no art. 138, § 1º.",
+      "Incorreto. Quinze dias não é o limite constitucional.",
+      "Incorreto. Cada período não pode superar trinta dias.",
+      "Incorreto. A hipótese do art. 137, I, tem limite temporal por período.",
+      "Correto. Cada período pode durar até trinta dias, inclusive nas prorrogações."
     ],
     "legalBasis": "CF, art. 138, § 1º",
     "reference": "CF, art. 138, § 1º",
@@ -4470,8 +4470,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": null
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DC-00099",
@@ -4517,8 +4517,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": null
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DC-00100",
@@ -4564,7 +4564,7 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": null
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   }
 ]
