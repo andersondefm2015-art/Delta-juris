@@ -890,5 +890,897 @@
     ],
     "status": "pendente_verificacao",
     "reviewedAt": ""
+  },
+  {
+    "id": "DA-00021",
+    "title": "Presunção de legitimidade",
+    "disc": "Direito Administrativo",
+    "topic": "Atos e poderes administrativos",
+    "subtopic": "Presunção de legitimidade",
+    "contentType": "doutrina",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A presunção de legitimidade impede que o administrado demonstre a ilegalidade do ato.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "A presunção é relativa e admite prova em contrário.",
+    "optionComments": [
+      "Incorreto. A presunção é relativa e admite prova em contrário.",
+      "Correto. A presunção é relativa e admite prova em contrário."
+    ],
+    "legalBasis": "Doutrina: atributos dos atos administrativos",
+    "reference": "Doutrina: atributos dos atos administrativos",
+    "trap": "A presunção é relativa e admite prova em contrário.",
+    "sources": [
+      {
+        "title": "Constituição Federal — referência normativa geral, não fonte doutrinária direta",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00022",
+    "title": "Autoexecutoriedade",
+    "disc": "Direito Administrativo",
+    "topic": "Atos e poderes administrativos",
+    "subtopic": "Autoexecutoriedade",
+    "contentType": "doutrina",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Todo ato administrativo pode ser executado materialmente pela Administração sem ordem judicial.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "A autoexecutoriedade não é universal; depende de previsão legal ou situação urgente que a justifique.",
+    "optionComments": [
+      "Incorreto. A autoexecutoriedade não é universal; depende de previsão legal ou situação urgente que a justifique.",
+      "Correto. A autoexecutoriedade não é universal; depende de previsão legal ou situação urgente que a justifique."
+    ],
+    "legalBasis": "Doutrina: autoexecutoriedade",
+    "reference": "Doutrina: autoexecutoriedade",
+    "trap": "A autoexecutoriedade não é universal; depende de previsão legal ou situação urgente que a justifique.",
+    "sources": [
+      {
+        "title": "Constituição Federal — referência normativa geral, não fonte doutrinária direta",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00023",
+    "title": "Imperatividade",
+    "disc": "Direito Administrativo",
+    "topic": "Atos e poderes administrativos",
+    "subtopic": "Imperatividade",
+    "contentType": "doutrina",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A imperatividade permite impor obrigações independentemente da concordância do destinatário, quando o ato possui esse atributo.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "A imposição unilateral caracteriza a imperatividade, que não está presente em todos os atos.",
+    "optionComments": [
+      "Correto. A imposição unilateral caracteriza a imperatividade, que não está presente em todos os atos.",
+      "Incorreto. A imposição unilateral caracteriza a imperatividade, que não está presente em todos os atos."
+    ],
+    "legalBasis": "Doutrina: imperatividade",
+    "reference": "Doutrina: imperatividade",
+    "trap": "A imposição unilateral caracteriza a imperatividade, que não está presente em todos os atos.",
+    "sources": [
+      {
+        "title": "Constituição Federal — referência normativa geral, não fonte doutrinária direta",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00024",
+    "title": "Motivação",
+    "disc": "Direito Administrativo",
+    "topic": "Atos e poderes administrativos",
+    "subtopic": "Motivação",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "No processo administrativo federal, a decisão que aplica sanção deve indicar seus fundamentos fáticos e jurídicos.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "A aplicação de sanção exige motivação explícita, clara e congruente.",
+    "optionComments": [
+      "Correto. A aplicação de sanção exige motivação explícita, clara e congruente.",
+      "Incorreto. A aplicação de sanção exige motivação explícita, clara e congruente."
+    ],
+    "legalBasis": "Lei 9.784/1999, art. 50, II e § 1º",
+    "reference": "Lei 9.784/1999, art. 50, II e § 1º",
+    "trap": "A aplicação de sanção exige motivação explícita, clara e congruente.",
+    "sources": [
+      {
+        "title": "Lei 9.784/1999, art. 50, II e § 1º",
+        "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00025",
+    "title": "Revogação",
+    "disc": "Direito Administrativo",
+    "topic": "Atos e poderes administrativos",
+    "subtopic": "Revogação",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A Administração federal deve revogar ato ilegal, por razões de conveniência e oportunidade.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "Ilegalidade exige anulação; revogação incide sobre ato válido por mérito administrativo.",
+    "optionComments": [
+      "Incorreto. Ilegalidade exige anulação; revogação incide sobre ato válido por mérito administrativo.",
+      "Correto. Ilegalidade exige anulação; revogação incide sobre ato válido por mérito administrativo."
+    ],
+    "legalBasis": "Lei 9.784/1999, art. 53",
+    "reference": "Lei 9.784/1999, art. 53",
+    "trap": "Ilegalidade exige anulação; revogação incide sobre ato válido por mérito administrativo.",
+    "sources": [
+      {
+        "title": "Lei 9.784/1999, art. 53",
+        "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00026",
+    "title": "Poder de polícia",
+    "disc": "Direito Administrativo",
+    "topic": "Atos e poderes administrativos",
+    "subtopic": "Poder de polícia",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A atividade de polícia administrativa pode limitar direitos individuais em razão de interesse público, nos limites legais.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "O poder de polícia condiciona direitos, interesses ou liberdades em benefício do interesse público.",
+    "optionComments": [
+      "Correto. O poder de polícia condiciona direitos, interesses ou liberdades em benefício do interesse público.",
+      "Incorreto. O poder de polícia condiciona direitos, interesses ou liberdades em benefício do interesse público."
+    ],
+    "legalBasis": "CTN, art. 78",
+    "reference": "CTN, art. 78",
+    "trap": "O poder de polícia condiciona direitos, interesses ou liberdades em benefício do interesse público.",
+    "sources": [
+      {
+        "title": "CTN, art. 78",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00027",
+    "title": "Excesso de poder",
+    "disc": "Direito Administrativo",
+    "topic": "Atos e poderes administrativos",
+    "subtopic": "Excesso de poder",
+    "contentType": "doutrina",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O excesso de poder ocorre quando o agente ultrapassa os limites de sua competência.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "O excesso de poder é modalidade de abuso ligada à competência.",
+    "optionComments": [
+      "Correto. O excesso de poder é modalidade de abuso ligada à competência.",
+      "Incorreto. O excesso de poder é modalidade de abuso ligada à competência."
+    ],
+    "legalBasis": "Doutrina: abuso de poder",
+    "reference": "Doutrina: abuso de poder",
+    "trap": "O excesso de poder é modalidade de abuso ligada à competência.",
+    "sources": [
+      {
+        "title": "Constituição Federal — referência normativa geral, não fonte doutrinária direta",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00028",
+    "title": "Desvio de finalidade",
+    "disc": "Direito Administrativo",
+    "topic": "Atos e poderes administrativos",
+    "subtopic": "Desvio de finalidade",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A competência formal do agente torna válido o ato praticado para perseguir finalidade pessoal.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "O uso da competência para fim diverso do previsto em lei configura desvio de finalidade.",
+    "optionComments": [
+      "Incorreto. O uso da competência para fim diverso do previsto em lei configura desvio de finalidade.",
+      "Correto. O uso da competência para fim diverso do previsto em lei configura desvio de finalidade."
+    ],
+    "legalBasis": "Lei 4.717/1965, art. 2º, parágrafo único, e",
+    "reference": "Lei 4.717/1965, art. 2º, parágrafo único, e",
+    "trap": "O uso da competência para fim diverso do previsto em lei configura desvio de finalidade.",
+    "sources": [
+      {
+        "title": "Lei 4.717/1965, art. 2º, parágrafo único, e",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00029",
+    "title": "Interdição de estabelecimento",
+    "disc": "Direito Administrativo",
+    "topic": "Atos e poderes administrativos",
+    "subtopic": "Interdição de estabelecimento",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Uma autoridade interdita estabelecimento exclusivamente para retaliar seu proprietário, embora seja competente para fiscalizar. Qual vício está caracterizado?",
+    "opts": [
+      "Desvio de finalidade",
+      "Incompetência necessariamente absoluta",
+      "Inexistência de objeto",
+      "Mera irregularidade de publicação",
+      "Revogação por conveniência"
+    ],
+    "right": 0,
+    "comment": "O fim pessoal desvirtua a finalidade legal da competência.",
+    "optionComments": [
+      "Correto. O fim pessoal desvirtua a finalidade legal da competência.",
+      "Incorreto: Incompetência necessariamente absoluta. A regra aplicável é: O fim pessoal desvirtua a finalidade legal da competência.",
+      "Incorreto: Inexistência de objeto. A regra aplicável é: O fim pessoal desvirtua a finalidade legal da competência.",
+      "Incorreto: Mera irregularidade de publicação. A regra aplicável é: O fim pessoal desvirtua a finalidade legal da competência.",
+      "Incorreto: Revogação por conveniência. A regra aplicável é: O fim pessoal desvirtua a finalidade legal da competência."
+    ],
+    "legalBasis": "Lei 4.717/1965, art. 2º, parágrafo único, e",
+    "reference": "Lei 4.717/1965, art. 2º, parágrafo único, e",
+    "trap": "O fim pessoal desvirtua a finalidade legal da competência.",
+    "sources": [
+      {
+        "title": "Lei 4.717/1965, art. 2º, parágrafo único, e",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00030",
+    "title": "Convalidação",
+    "disc": "Direito Administrativo",
+    "topic": "Atos e poderes administrativos",
+    "subtopic": "Convalidação",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Um ato federal apresenta defeito sanável, sem lesão ao interesse público nem prejuízo a terceiros. Qual medida é admitida?",
+    "opts": [
+      "Revogação obrigatória",
+      "Convalidação pela própria Administração",
+      "Convalidação exclusivamente judicial",
+      "Manutenção obrigatória do vício",
+      "Anulação obrigatória sem possibilidade de saneamento"
+    ],
+    "right": 1,
+    "comment": "O art. 55 permite sanar defeitos nessas condições.",
+    "optionComments": [
+      "Incorreto: Revogação obrigatória. A regra aplicável é: O art. 55 permite sanar defeitos nessas condições.",
+      "Correto. O art. 55 permite sanar defeitos nessas condições.",
+      "Incorreto: Convalidação exclusivamente judicial. A regra aplicável é: O art. 55 permite sanar defeitos nessas condições.",
+      "Incorreto: Manutenção obrigatória do vício. A regra aplicável é: O art. 55 permite sanar defeitos nessas condições.",
+      "Incorreto: Anulação obrigatória sem possibilidade de saneamento. A regra aplicável é: O art. 55 permite sanar defeitos nessas condições."
+    ],
+    "legalBasis": "Lei 9.784/1999, art. 55",
+    "reference": "Lei 9.784/1999, art. 55",
+    "trap": "O art. 55 permite sanar defeitos nessas condições.",
+    "sources": [
+      {
+        "title": "Lei 9.784/1999, art. 55",
+        "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00031",
+    "title": "Poder disciplinar",
+    "disc": "Direito Administrativo",
+    "topic": "Atos e poderes administrativos",
+    "subtopic": "Poder disciplinar",
+    "contentType": "doutrina",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Uma autoridade apura infração funcional de servidor subordinado. Qual poder fundamenta a aplicação de sanção funcional após devido processo?",
+    "opts": [
+      "Poder constituinte",
+      "Poder de polícia sobre particulares em geral",
+      "Poder disciplinar",
+      "Poder regulamentar autônomo",
+      "Poder jurisdicional penal"
+    ],
+    "right": 2,
+    "comment": "A sanção por infração funcional decorre do poder disciplinar.",
+    "optionComments": [
+      "Incorreto: Poder constituinte. A regra aplicável é: A sanção por infração funcional decorre do poder disciplinar.",
+      "Incorreto: Poder de polícia sobre particulares em geral. A regra aplicável é: A sanção por infração funcional decorre do poder disciplinar.",
+      "Correto. A sanção por infração funcional decorre do poder disciplinar.",
+      "Incorreto: Poder regulamentar autônomo. A regra aplicável é: A sanção por infração funcional decorre do poder disciplinar.",
+      "Incorreto: Poder jurisdicional penal. A regra aplicável é: A sanção por infração funcional decorre do poder disciplinar."
+    ],
+    "legalBasis": "Doutrina: poder disciplinar",
+    "reference": "Doutrina: poder disciplinar",
+    "trap": "A sanção por infração funcional decorre do poder disciplinar.",
+    "sources": [
+      {
+        "title": "Constituição Federal — referência normativa geral, não fonte doutrinária direta",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00032",
+    "title": "Avocação",
+    "disc": "Direito Administrativo",
+    "topic": "Atos e poderes administrativos",
+    "subtopic": "Avocação",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "No âmbito federal, em que condições se admite avocar competência de órgão hierarquicamente inferior?",
+    "opts": [
+      "Permanentemente, sem motivação",
+      "Entre quaisquer órgãos sem vínculo hierárquico",
+      "Apenas mediante sentença judicial",
+      "Excepcionalmente, temporariamente e por motivos relevantes justificados",
+      "Automaticamente por conveniência pessoal"
+    ],
+    "right": 3,
+    "comment": "A avocação exige excepcionalidade, temporariedade e justificativa relevante.",
+    "optionComments": [
+      "Incorreto: Permanentemente, sem motivação. A regra aplicável é: A avocação exige excepcionalidade, temporariedade e justificativa relevante.",
+      "Incorreto: Entre quaisquer órgãos sem vínculo hierárquico. A regra aplicável é: A avocação exige excepcionalidade, temporariedade e justificativa relevante.",
+      "Incorreto: Apenas mediante sentença judicial. A regra aplicável é: A avocação exige excepcionalidade, temporariedade e justificativa relevante.",
+      "Correto. A avocação exige excepcionalidade, temporariedade e justificativa relevante.",
+      "Incorreto: Automaticamente por conveniência pessoal. A regra aplicável é: A avocação exige excepcionalidade, temporariedade e justificativa relevante."
+    ],
+    "legalBasis": "Lei 9.784/1999, art. 15",
+    "reference": "Lei 9.784/1999, art. 15",
+    "trap": "A avocação exige excepcionalidade, temporariedade e justificativa relevante.",
+    "sources": [
+      {
+        "title": "Lei 9.784/1999, art. 15",
+        "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00033",
+    "title": "Delegação",
+    "disc": "Direito Administrativo",
+    "topic": "Atos e poderes administrativos",
+    "subtopic": "Delegação",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Qual matéria não pode ser delegada no processo administrativo federal?",
+    "opts": [
+      "Atividade instrutória não exclusiva, em qualquer hipótese",
+      "Atividade material de apoio, necessariamente",
+      "Competência não exclusiva, sempre",
+      "Atividade administrativa delegável por lei, necessariamente",
+      "Decisão de recursos administrativos"
+    ],
+    "right": 4,
+    "comment": "O art. 13 proíbe delegar decisões de recursos, atos normativos e competências exclusivas.",
+    "optionComments": [
+      "Incorreto: Atividade instrutória não exclusiva, em qualquer hipótese. A regra aplicável é: O art. 13 proíbe delegar decisões de recursos, atos normativos e competências exclusivas.",
+      "Incorreto: Atividade material de apoio, necessariamente. A regra aplicável é: O art. 13 proíbe delegar decisões de recursos, atos normativos e competências exclusivas.",
+      "Incorreto: Competência não exclusiva, sempre. A regra aplicável é: O art. 13 proíbe delegar decisões de recursos, atos normativos e competências exclusivas.",
+      "Incorreto: Atividade administrativa delegável por lei, necessariamente. A regra aplicável é: O art. 13 proíbe delegar decisões de recursos, atos normativos e competências exclusivas.",
+      "Correto. O art. 13 proíbe delegar decisões de recursos, atos normativos e competências exclusivas."
+    ],
+    "legalBasis": "Lei 9.784/1999, art. 13",
+    "reference": "Lei 9.784/1999, art. 13",
+    "trap": "O art. 13 proíbe delegar decisões de recursos, atos normativos e competências exclusivas.",
+    "sources": [
+      {
+        "title": "Lei 9.784/1999, art. 13",
+        "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00034",
+    "title": "Motivos determinantes",
+    "disc": "Direito Administrativo",
+    "topic": "Atos e poderes administrativos",
+    "subtopic": "Motivos determinantes",
+    "contentType": "doutrina",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A autoridade declara motivo factual inexistente como fundamento de ato discricionário. Qual consequência jurídica é possível?",
+    "opts": [
+      "Invalidação por vício no motivo declarado",
+      "Validade automática pela discricionariedade",
+      "Impossibilidade absoluta de controle judicial",
+      "Conversão automática em ato vinculado",
+      "Revogação judicial obrigatória por mérito"
+    ],
+    "right": 0,
+    "comment": "A discricionariedade não legitima fundamento factual falso.",
+    "optionComments": [
+      "Correto. A discricionariedade não legitima fundamento factual falso.",
+      "Incorreto: Validade automática pela discricionariedade. A regra aplicável é: A discricionariedade não legitima fundamento factual falso.",
+      "Incorreto: Impossibilidade absoluta de controle judicial. A regra aplicável é: A discricionariedade não legitima fundamento factual falso.",
+      "Incorreto: Conversão automática em ato vinculado. A regra aplicável é: A discricionariedade não legitima fundamento factual falso.",
+      "Incorreto: Revogação judicial obrigatória por mérito. A regra aplicável é: A discricionariedade não legitima fundamento factual falso."
+    ],
+    "legalBasis": "Doutrina: teoria dos motivos determinantes",
+    "reference": "Doutrina: teoria dos motivos determinantes",
+    "trap": "A discricionariedade não legitima fundamento factual falso.",
+    "sources": [
+      {
+        "title": "Constituição Federal — referência normativa geral, não fonte doutrinária direta",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00035",
+    "title": "Anulação e revogação",
+    "disc": "Direito Administrativo",
+    "topic": "Atos e poderes administrativos",
+    "subtopic": "Anulação e revogação",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Qual providência cabe à Administração federal diante de ato válido que se tornou inconveniente, respeitados os direitos adquiridos?",
+    "opts": [
+      "Anulação por ilegalidade presumida",
+      "Revogação, quando juridicamente cabível",
+      "Convalidação de vício inexistente",
+      "Cassação por infração necessariamente",
+      "Declaração de nulidade penal"
+    ],
+    "right": 1,
+    "comment": "A revogação incide sobre mérito de ato válido, observados seus limites.",
+    "optionComments": [
+      "Incorreto: Anulação por ilegalidade presumida. A regra aplicável é: A revogação incide sobre mérito de ato válido, observados seus limites.",
+      "Correto. A revogação incide sobre mérito de ato válido, observados seus limites.",
+      "Incorreto: Convalidação de vício inexistente. A regra aplicável é: A revogação incide sobre mérito de ato válido, observados seus limites.",
+      "Incorreto: Cassação por infração necessariamente. A regra aplicável é: A revogação incide sobre mérito de ato válido, observados seus limites.",
+      "Incorreto: Declaração de nulidade penal. A regra aplicável é: A revogação incide sobre mérito de ato válido, observados seus limites."
+    ],
+    "legalBasis": "Lei 9.784/1999, art. 53",
+    "reference": "Lei 9.784/1999, art. 53",
+    "trap": "A revogação incide sobre mérito de ato válido, observados seus limites.",
+    "sources": [
+      {
+        "title": "Lei 9.784/1999, art. 53",
+        "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00036",
+    "title": "Decadência",
+    "disc": "Direito Administrativo",
+    "topic": "Atos e poderes administrativos",
+    "subtopic": "Decadência",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Salvo má-fé comprovada, qual prazo geral tem a Administração federal para anular ato favorável ao destinatário?",
+    "opts": [
+      "Dois anos",
+      "Três anos",
+      "Cinco anos",
+      "Dez anos",
+      "Prazo ilimitado"
+    ],
+    "right": 2,
+    "comment": "O art. 54 fixa cinco anos, ressalvada má-fé comprovada.",
+    "optionComments": [
+      "Incorreto: Dois anos. A regra aplicável é: O art. 54 fixa cinco anos, ressalvada má-fé comprovada.",
+      "Incorreto: Três anos. A regra aplicável é: O art. 54 fixa cinco anos, ressalvada má-fé comprovada.",
+      "Correto. O art. 54 fixa cinco anos, ressalvada má-fé comprovada.",
+      "Incorreto: Dez anos. A regra aplicável é: O art. 54 fixa cinco anos, ressalvada má-fé comprovada.",
+      "Incorreto: Prazo ilimitado. A regra aplicável é: O art. 54 fixa cinco anos, ressalvada má-fé comprovada."
+    ],
+    "legalBasis": "Lei 9.784/1999, art. 54",
+    "reference": "Lei 9.784/1999, art. 54",
+    "trap": "O art. 54 fixa cinco anos, ressalvada má-fé comprovada.",
+    "sources": [
+      {
+        "title": "Lei 9.784/1999, art. 54",
+        "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00037",
+    "title": "Poder regulamentar",
+    "disc": "Direito Administrativo",
+    "topic": "Atos e poderes administrativos",
+    "subtopic": "Poder regulamentar",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Qual é a finalidade típica do decreto regulamentar previsto no art. 84, IV, da Constituição?",
+    "opts": [
+      "Revogar lei ordinária por conveniência",
+      "Criar crimes sem lei",
+      "Alterar a Constituição",
+      "Viabilizar a fiel execução da lei",
+      "Exercer jurisdição penal"
+    ],
+    "right": 3,
+    "comment": "O decreto regulamentar executa a lei, sem substituí-la.",
+    "optionComments": [
+      "Incorreto: Revogar lei ordinária por conveniência. A regra aplicável é: O decreto regulamentar executa a lei, sem substituí-la.",
+      "Incorreto: Criar crimes sem lei. A regra aplicável é: O decreto regulamentar executa a lei, sem substituí-la.",
+      "Incorreto: Alterar a Constituição. A regra aplicável é: O decreto regulamentar executa a lei, sem substituí-la.",
+      "Correto. O decreto regulamentar executa a lei, sem substituí-la.",
+      "Incorreto: Exercer jurisdição penal. A regra aplicável é: O decreto regulamentar executa a lei, sem substituí-la."
+    ],
+    "legalBasis": "CF, art. 84, IV",
+    "reference": "CF, art. 84, IV",
+    "trap": "O decreto regulamentar executa a lei, sem substituí-la.",
+    "sources": [
+      {
+        "title": "CF, art. 84, IV",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00038",
+    "title": "Controle judicial",
+    "disc": "Direito Administrativo",
+    "topic": "Atos e poderes administrativos",
+    "subtopic": "Controle judicial",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Ao examinar ato discricionário, qual atuação é compatível com o controle judicial?",
+    "opts": [
+      "Substituir livremente a conveniência administrativa",
+      "Impedir qualquer exame de finalidade",
+      "Revogar o ato por preferência pessoal do juiz",
+      "Dispensar a observância da lei",
+      "Controlar a legalidade, inclusive finalidade e proporcionalidade, sem substituir o mérito legítimo"
+    ],
+    "right": 4,
+    "comment": "A discricionariedade não exclui controle de juridicidade.",
+    "optionComments": [
+      "Incorreto: Substituir livremente a conveniência administrativa. A regra aplicável é: A discricionariedade não exclui controle de juridicidade.",
+      "Incorreto: Impedir qualquer exame de finalidade. A regra aplicável é: A discricionariedade não exclui controle de juridicidade.",
+      "Incorreto: Revogar o ato por preferência pessoal do juiz. A regra aplicável é: A discricionariedade não exclui controle de juridicidade.",
+      "Incorreto: Dispensar a observância da lei. A regra aplicável é: A discricionariedade não exclui controle de juridicidade.",
+      "Correto. A discricionariedade não exclui controle de juridicidade."
+    ],
+    "legalBasis": "CF, art. 5º, XXXV; doutrina",
+    "reference": "CF, art. 5º, XXXV; doutrina",
+    "trap": "A discricionariedade não exclui controle de juridicidade.",
+    "sources": [
+      {
+        "title": "CF, art. 5º, XXXV; doutrina",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00039",
+    "title": "Multa administrativa",
+    "disc": "Direito Administrativo",
+    "topic": "Atos e poderes administrativos",
+    "subtopic": "Multa administrativa",
+    "contentType": "doutrina",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Uma multa administrativa regularmente aplicada não foi paga. Qual afirmação é correta?",
+    "opts": [
+      "A cobrança coercitiva patrimonial deve observar os meios legais de execução",
+      "A Administração pode confiscar qualquer bem sem procedimento",
+      "A multa não pode ser aplicada sem sentença penal",
+      "Toda multa é automaticamente crime",
+      "O inadimplemento extingue a multa"
+    ],
+    "right": 0,
+    "comment": "A imposição da multa não autoriza apropriação direta de bens para pagamento.",
+    "optionComments": [
+      "Correto. A imposição da multa não autoriza apropriação direta de bens para pagamento.",
+      "Incorreto: A Administração pode confiscar qualquer bem sem procedimento. A regra aplicável é: A imposição da multa não autoriza apropriação direta de bens para pagamento.",
+      "Incorreto: A multa não pode ser aplicada sem sentença penal. A regra aplicável é: A imposição da multa não autoriza apropriação direta de bens para pagamento.",
+      "Incorreto: Toda multa é automaticamente crime. A regra aplicável é: A imposição da multa não autoriza apropriação direta de bens para pagamento.",
+      "Incorreto: O inadimplemento extingue a multa. A regra aplicável é: A imposição da multa não autoriza apropriação direta de bens para pagamento."
+    ],
+    "legalBasis": "Doutrina: exigibilidade e autoexecutoriedade",
+    "reference": "Doutrina: exigibilidade e autoexecutoriedade",
+    "trap": "A imposição da multa não autoriza apropriação direta de bens para pagamento.",
+    "sources": [
+      {
+        "title": "Constituição Federal — referência normativa geral, não fonte doutrinária direta",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00040",
+    "title": "Proporcionalidade",
+    "disc": "Direito Administrativo",
+    "topic": "Atos e poderes administrativos",
+    "subtopic": "Proporcionalidade",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "No processo administrativo federal, qual limite se aplica à imposição de restrições e sanções?",
+    "opts": [
+      "Devem sempre atingir a intensidade máxima",
+      "Devem ser adequadas aos fins e não exceder o necessário ao interesse público",
+      "Podem exceder o necessário se houver interesse pessoal",
+      "Dispensam relação com a finalidade",
+      "São imunes ao controle de legalidade"
+    ],
+    "right": 1,
+    "comment": "A proporcionalidade limita a intensidade das medidas administrativas.",
+    "optionComments": [
+      "Incorreto: Devem sempre atingir a intensidade máxima. A regra aplicável é: A proporcionalidade limita a intensidade das medidas administrativas.",
+      "Correto. A proporcionalidade limita a intensidade das medidas administrativas.",
+      "Incorreto: Podem exceder o necessário se houver interesse pessoal. A regra aplicável é: A proporcionalidade limita a intensidade das medidas administrativas.",
+      "Incorreto: Dispensam relação com a finalidade. A regra aplicável é: A proporcionalidade limita a intensidade das medidas administrativas.",
+      "Incorreto: São imunes ao controle de legalidade. A regra aplicável é: A proporcionalidade limita a intensidade das medidas administrativas."
+    ],
+    "legalBasis": "Lei 9.784/1999, art. 2º, parágrafo único, VI",
+    "reference": "Lei 9.784/1999, art. 2º, parágrafo único, VI",
+    "trap": "A proporcionalidade limita a intensidade das medidas administrativas.",
+    "sources": [
+      {
+        "title": "Lei 9.784/1999, art. 2º, parágrafo único, VI",
+        "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
   }
 ]
