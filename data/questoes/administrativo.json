@@ -2674,5 +2674,897 @@
     ],
     "status": "pendente_verificacao",
     "reviewedAt": ""
+  },
+  {
+    "id": "DA-00061",
+    "title": "Fases",
+    "disc": "Direito Administrativo",
+    "topic": "Licitações e contratos administrativos",
+    "subtopic": "Fases",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A habilitação pode anteceder a apresentação de propostas e o julgamento, mediante ato motivado com explicitação dos benefícios e previsão expressa no edital.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "A inversão exige motivação e previsão editalícia.",
+    "optionComments": [
+      "Correto. A inversão exige motivação e previsão editalícia.",
+      "Incorreto. A inversão exige motivação e previsão editalícia."
+    ],
+    "legalBasis": "Lei 14.133/2021, art. 17",
+    "reference": "Lei 14.133/2021, art. 17",
+    "trap": "A inversão exige motivação e previsão editalícia.",
+    "sources": [
+      {
+        "title": "Lei 14.133/2021, art. 17",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00062",
+    "title": "Pregão",
+    "disc": "Direito Administrativo",
+    "topic": "Licitações e contratos administrativos",
+    "subtopic": "Pregão",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O pregão é obrigatório para contratação de serviços técnicos especializados de natureza predominantemente intelectual.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "O pregão não se aplica a esses serviços.",
+    "optionComments": [
+      "Incorreto. O pregão não se aplica a esses serviços.",
+      "Correto. O pregão não se aplica a esses serviços."
+    ],
+    "legalBasis": "Lei 14.133/2021, art. 29",
+    "reference": "Lei 14.133/2021, art. 29",
+    "trap": "O pregão não se aplica a esses serviços.",
+    "sources": [
+      {
+        "title": "Lei 14.133/2021, art. 29",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00063",
+    "title": "Modalidades",
+    "disc": "Direito Administrativo",
+    "topic": "Licitações e contratos administrativos",
+    "subtopic": "Modalidades",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A Administração pode combinar modalidades licitatórias previstas na lei.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "É vedada a combinação de modalidades e a criação de outras.",
+    "optionComments": [
+      "Incorreto. É vedada a combinação de modalidades e a criação de outras.",
+      "Correto. É vedada a combinação de modalidades e a criação de outras."
+    ],
+    "legalBasis": "Lei 14.133/2021, art. 28",
+    "reference": "Lei 14.133/2021, art. 28",
+    "trap": "É vedada a combinação de modalidades e a criação de outras.",
+    "sources": [
+      {
+        "title": "Lei 14.133/2021, art. 28",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00064",
+    "title": "Inexigibilidade",
+    "disc": "Direito Administrativo",
+    "topic": "Licitações e contratos administrativos",
+    "subtopic": "Inexigibilidade",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A inviabilidade de competição constitui pressuposto da inexigibilidade.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "A inexigibilidade pressupõe competição inviável.",
+    "optionComments": [
+      "Correto. A inexigibilidade pressupõe competição inviável.",
+      "Incorreto. A inexigibilidade pressupõe competição inviável."
+    ],
+    "legalBasis": "Lei 14.133/2021, art. 74",
+    "reference": "Lei 14.133/2021, art. 74",
+    "trap": "A inexigibilidade pressupõe competição inviável.",
+    "sources": [
+      {
+        "title": "Lei 14.133/2021, art. 74",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00065",
+    "title": "Dispensa emergencial",
+    "disc": "Direito Administrativo",
+    "topic": "Licitações e contratos administrativos",
+    "subtopic": "Dispensa emergencial",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A contratação emergencial permite contratar qualquer objeto sem relação com a emergência.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "A contratação limita-se ao necessário ao atendimento da emergência ou calamidade, observadas as condições legais.",
+    "optionComments": [
+      "Incorreto. A contratação limita-se ao necessário ao atendimento da emergência ou calamidade, observadas as condições legais.",
+      "Correto. A contratação limita-se ao necessário ao atendimento da emergência ou calamidade, observadas as condições legais."
+    ],
+    "legalBasis": "Lei 14.133/2021, art. 75, VIII",
+    "reference": "Lei 14.133/2021, art. 75, VIII",
+    "trap": "A contratação limita-se ao necessário ao atendimento da emergência ou calamidade, observadas as condições legais.",
+    "sources": [
+      {
+        "title": "Lei 14.133/2021, art. 75, VIII",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00066",
+    "title": "Contratação direta",
+    "disc": "Direito Administrativo",
+    "topic": "Licitações e contratos administrativos",
+    "subtopic": "Contratação direta",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A contratação direta dispensa a instrução processual e a justificativa de preço.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "O processo exige instrução, inclusive justificativa de preço.",
+    "optionComments": [
+      "Incorreto. O processo exige instrução, inclusive justificativa de preço.",
+      "Correto. O processo exige instrução, inclusive justificativa de preço."
+    ],
+    "legalBasis": "Lei 14.133/2021, art. 72",
+    "reference": "Lei 14.133/2021, art. 72",
+    "trap": "O processo exige instrução, inclusive justificativa de preço.",
+    "sources": [
+      {
+        "title": "Lei 14.133/2021, art. 72",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00067",
+    "title": "Julgamento",
+    "disc": "Direito Administrativo",
+    "topic": "Licitações e contratos administrativos",
+    "subtopic": "Julgamento",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O maior retorno econômico é critério legal de julgamento.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "O critério está previsto no inciso VI.",
+    "optionComments": [
+      "Correto. O critério está previsto no inciso VI.",
+      "Incorreto. O critério está previsto no inciso VI."
+    ],
+    "legalBasis": "Lei 14.133/2021, art. 33",
+    "reference": "Lei 14.133/2021, art. 33",
+    "trap": "O critério está previsto no inciso VI.",
+    "sources": [
+      {
+        "title": "Lei 14.133/2021, art. 33",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00068",
+    "title": "Diálogo competitivo",
+    "disc": "Direito Administrativo",
+    "topic": "Licitações e contratos administrativos",
+    "subtopic": "Diálogo competitivo",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "No diálogo competitivo, os licitantes selecionados apresentam proposta final após o encerramento dos diálogos.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "A modalidade contempla diálogo e posterior fase competitiva.",
+    "optionComments": [
+      "Correto. A modalidade contempla diálogo e posterior fase competitiva.",
+      "Incorreto. A modalidade contempla diálogo e posterior fase competitiva."
+    ],
+    "legalBasis": "Lei 14.133/2021, art. 32",
+    "reference": "Lei 14.133/2021, art. 32",
+    "trap": "A modalidade contempla diálogo e posterior fase competitiva.",
+    "sources": [
+      {
+        "title": "Lei 14.133/2021, art. 32",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00069",
+    "title": "Pregão",
+    "disc": "Direito Administrativo",
+    "topic": "Licitações e contratos administrativos",
+    "subtopic": "Pregão",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Um órgão pretende adquirir computadores com padrões de desempenho e qualidade objetivamente definidos por especificações usuais de mercado. Qual modalidade deve adotar?",
+    "opts": [
+      "Concurso",
+      "Pregão",
+      "Leilão",
+      "Diálogo competitivo",
+      "Convite"
+    ],
+    "right": 1,
+    "comment": "Pregão é obrigatório para bens e serviços comuns.",
+    "optionComments": [
+      "Concurso seleciona trabalho técnico, científico ou artístico.",
+      "Pregão é obrigatório para bens e serviços comuns.",
+      "Leilão destina-se à alienação.",
+      "Diálogo competitivo tem pressupostos específicos.",
+      "Convite não é modalidade da Lei 14.133."
+    ],
+    "legalBasis": "Lei 14.133/2021, art. 29",
+    "reference": "Lei 14.133/2021, art. 29",
+    "trap": "Pregão é obrigatório para bens e serviços comuns.",
+    "sources": [
+      {
+        "title": "Lei 14.133/2021, art. 29",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00070",
+    "title": "Critérios de julgamento",
+    "disc": "Direito Administrativo",
+    "topic": "Licitações e contratos administrativos",
+    "subtopic": "Critérios de julgamento",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Qual critério é expressamente previsto na Lei 14.133/2021?",
+    "opts": [
+      "Menor prazo de entrega, isoladamente",
+      "Maior número de empregados",
+      "Maior desconto",
+      "Maior capital social",
+      "Ordem de inscrição"
+    ],
+    "right": 2,
+    "comment": "Maior desconto consta do inciso II.",
+    "optionComments": [
+      "Não é critério autônomo do art. 33.",
+      "Não é critério legal de julgamento.",
+      "Maior desconto consta do inciso II.",
+      "Capital social não é critério de julgamento.",
+      "Ordem de inscrição não é critério legal."
+    ],
+    "legalBasis": "Lei 14.133/2021, art. 33",
+    "reference": "Lei 14.133/2021, art. 33",
+    "trap": "Maior desconto consta do inciso II.",
+    "sources": [
+      {
+        "title": "Lei 14.133/2021, art. 33",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00071",
+    "title": "Inexigibilidade",
+    "disc": "Direito Administrativo",
+    "topic": "Licitações e contratos administrativos",
+    "subtopic": "Inexigibilidade",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Comprovada a exclusividade do fornecedor de equipamento indispensável, sem preferência indevida por marca, qual instituto pode fundamentar a contratação direta?",
+    "opts": [
+      "Inexigibilidade",
+      "Concurso",
+      "Leilão",
+      "Revogação",
+      "Pregão obrigatório"
+    ],
+    "right": 0,
+    "comment": "A inviabilidade de competição pode justificar inexigibilidade.",
+    "optionComments": [
+      "A inviabilidade de competição pode justificar inexigibilidade.",
+      "Concurso não é contratação direta.",
+      "Leilão é modalidade de alienação.",
+      "Revogação não fundamenta contratação.",
+      "Não há competição viável na hipótese."
+    ],
+    "legalBasis": "Lei 14.133/2021, art. 74, I",
+    "reference": "Lei 14.133/2021, art. 74, I",
+    "trap": "A inviabilidade de competição pode justificar inexigibilidade.",
+    "sources": [
+      {
+        "title": "Lei 14.133/2021, art. 74, I",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00072",
+    "title": "Contratação direta",
+    "disc": "Direito Administrativo",
+    "topic": "Licitações e contratos administrativos",
+    "subtopic": "Contratação direta",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Na instrução de contratação direta, qual documento é expressamente exigido pelo art. 72?",
+    "opts": [
+      "Sentença judicial autorizadora",
+      "Ata de leilão",
+      "Parecer de todos os licitantes",
+      "Justificativa de preço",
+      "Autorização do Senado"
+    ],
+    "right": 3,
+    "comment": "A justificativa de preço é exigida pelo inciso VII.",
+    "optionComments": [
+      "Não há exigência geral de sentença.",
+      "Não se exige leilão.",
+      "Não se exige manifestação de licitantes.",
+      "A justificativa de preço é exigida pelo inciso VII.",
+      "Não há exigência geral de autorização do Senado."
+    ],
+    "legalBasis": "Lei 14.133/2021, art. 72",
+    "reference": "Lei 14.133/2021, art. 72",
+    "trap": "A justificativa de preço é exigida pelo inciso VII.",
+    "sources": [
+      {
+        "title": "Lei 14.133/2021, art. 72",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00073",
+    "title": "Prerrogativas",
+    "disc": "Direito Administrativo",
+    "topic": "Licitações e contratos administrativos",
+    "subtopic": "Prerrogativas",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Durante a execução contratual, qual prerrogativa é atribuída à Administração?",
+    "opts": [
+      "Alterar livremente cláusulas monetárias",
+      "Afastar todo direito do contratado",
+      "Aplicar sanção sem motivação",
+      "Dispensar fiscalização",
+      "Fiscalizar a execução"
+    ],
+    "right": 4,
+    "comment": "A fiscalização está prevista no inciso III.",
+    "optionComments": [
+      "Cláusulas monetárias exigem concordância prévia.",
+      "Os direitos do contratado devem ser respeitados.",
+      "Sanções devem ser motivadas.",
+      "A fiscalização é prerrogativa legal.",
+      "A fiscalização está prevista no inciso III."
+    ],
+    "legalBasis": "Lei 14.133/2021, art. 104",
+    "reference": "Lei 14.133/2021, art. 104",
+    "trap": "A fiscalização está prevista no inciso III.",
+    "sources": [
+      {
+        "title": "Lei 14.133/2021, art. 104",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00074",
+    "title": "Alteração unilateral",
+    "disc": "Direito Administrativo",
+    "topic": "Licitações e contratos administrativos",
+    "subtopic": "Alteração unilateral",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Em reforma de edifício, qual limite percentual de acréscimo unilateral deve ser aceito pelo contratado, calculado sobre o valor inicial atualizado?",
+    "opts": [
+      "25%",
+      "50%",
+      "75%",
+      "100%",
+      "10%"
+    ],
+    "right": 1,
+    "comment": "Para acréscimos em reforma, o limite é 50%.",
+    "optionComments": [
+      "25% é o limite geral.",
+      "Para acréscimos em reforma, o limite é 50%.",
+      "Não é o limite legal.",
+      "Não é o limite legal.",
+      "Não é o limite legal."
+    ],
+    "legalBasis": "Lei 14.133/2021, art. 125",
+    "reference": "Lei 14.133/2021, art. 125",
+    "trap": "Para acréscimos em reforma, o limite é 50%.",
+    "sources": [
+      {
+        "title": "Lei 14.133/2021, art. 125",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00075",
+    "title": "Sanções",
+    "disc": "Direito Administrativo",
+    "topic": "Licitações e contratos administrativos",
+    "subtopic": "Sanções",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Qual sanção tem prazo legal de três a seis anos?",
+    "opts": [
+      "Advertência",
+      "Multa",
+      "Declaração de inidoneidade para licitar ou contratar",
+      "Impedimento de licitar e contratar",
+      "Suspensão cautelar automática"
+    ],
+    "right": 2,
+    "comment": "A inidoneidade tem prazo de três a seis anos.",
+    "optionComments": [
+      "Advertência não tem esse prazo.",
+      "Multa é sanção pecuniária.",
+      "A inidoneidade tem prazo de três a seis anos.",
+      "Impedimento tem prazo máximo de três anos.",
+      "Não integra o rol do art. 156."
+    ],
+    "legalBasis": "Lei 14.133/2021, art. 156",
+    "reference": "Lei 14.133/2021, art. 156",
+    "trap": "A inidoneidade tem prazo de três a seis anos.",
+    "sources": [
+      {
+        "title": "Lei 14.133/2021, art. 156",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00076",
+    "title": "Impedimento",
+    "disc": "Direito Administrativo",
+    "topic": "Licitações e contratos administrativos",
+    "subtopic": "Impedimento",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Qual é o alcance do impedimento de licitar e contratar previsto no art. 156, § 4º?",
+    "opts": [
+      "Todos os países",
+      "Apenas a unidade que aplicou a sanção",
+      "Todos os entes federativos necessariamente",
+      "Administração direta e indireta do ente federativo sancionador",
+      "Somente empresas públicas federais"
+    ],
+    "right": 3,
+    "comment": "A sanção alcança o ente federativo que a aplicou.",
+    "optionComments": [
+      "A lei não prevê alcance internacional.",
+      "O alcance é mais amplo que a unidade sancionadora.",
+      "Esse alcance amplo corresponde à inidoneidade, não ao impedimento.",
+      "A sanção alcança o ente federativo que a aplicou.",
+      "Não se restringe a empresas federais."
+    ],
+    "legalBasis": "Lei 14.133/2021, art. 156, § 4º",
+    "reference": "Lei 14.133/2021, art. 156, § 4º",
+    "trap": "A sanção alcança o ente federativo que a aplicou.",
+    "sources": [
+      {
+        "title": "Lei 14.133/2021, art. 156, § 4º",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00077",
+    "title": "Equilíbrio contratual",
+    "disc": "Direito Administrativo",
+    "topic": "Licitações e contratos administrativos",
+    "subtopic": "Equilíbrio contratual",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Se alteração unilateral do objeto repercutir na equação econômico-financeira, qual providência é exigida?",
+    "opts": [
+      "Revisar as cláusulas econômico-financeiras para manter o equilíbrio",
+      "Transferir integralmente os custos ao contratado",
+      "Extinguir sempre o contrato",
+      "Ignorar a repercussão",
+      "Aplicar multa ao contratado"
+    ],
+    "right": 0,
+    "comment": "A revisão preserva o equilíbrio contratual.",
+    "optionComments": [
+      "A revisão preserva o equilíbrio contratual.",
+      "Não se admite transferência automática integral.",
+      "A extinção não é consequência necessária.",
+      "A repercussão deve ser considerada.",
+      "Não há infração do contratado por esse fato."
+    ],
+    "legalBasis": "Lei 14.133/2021, art. 104, § 2º",
+    "reference": "Lei 14.133/2021, art. 104, § 2º",
+    "trap": "A revisão preserva o equilíbrio contratual.",
+    "sources": [
+      {
+        "title": "Lei 14.133/2021, art. 104, § 2º",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00078",
+    "title": "Formalização",
+    "disc": "Direito Administrativo",
+    "topic": "Licitações e contratos administrativos",
+    "subtopic": "Formalização",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Ressalvada a hipótese legal de pequenas compras ou serviços de pronto pagamento, qual é a consequência do contrato verbal com a Administração?",
+    "opts": [
+      "Validade irrestrita",
+      "Conversão automática em concessão",
+      "Validade mediante testemunhas",
+      "Eficácia após publicação em jornal",
+      "Nulidade e ausência de efeitos"
+    ],
+    "right": 4,
+    "comment": "A lei prevê nulidade e ausência de efeitos.",
+    "optionComments": [
+      "A regra é a nulidade.",
+      "Não há conversão automática.",
+      "Testemunhas não afastam a regra.",
+      "Publicação não sana a contratação verbal.",
+      "A lei prevê nulidade e ausência de efeitos."
+    ],
+    "legalBasis": "Lei 14.133/2021, art. 95, § 2º",
+    "reference": "Lei 14.133/2021, art. 95, § 2º",
+    "trap": "A lei prevê nulidade e ausência de efeitos.",
+    "sources": [
+      {
+        "title": "Lei 14.133/2021, art. 95, § 2º",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00079",
+    "title": "Publicidade contratual",
+    "disc": "Direito Administrativo",
+    "topic": "Licitações e contratos administrativos",
+    "subtopic": "Publicidade contratual",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Qual meio de divulgação constitui, em regra, condição indispensável para eficácia do contrato e seus aditamentos?",
+    "opts": [
+      "Rede social do gestor",
+      "Portal Nacional de Contratações Públicas",
+      "Mural privado do fornecedor",
+      "Diário de circulação estrangeira",
+      "Cadastro de servidores"
+    ],
+    "right": 1,
+    "comment": "O art. 94 exige divulgação no PNCP, observadas as regras legais.",
+    "optionComments": [
+      "Rede social não substitui o PNCP.",
+      "O art. 94 exige divulgação no PNCP, observadas as regras legais.",
+      "Mural privado não satisfaz a exigência.",
+      "Não é o meio exigido.",
+      "Cadastro de servidores não é meio de divulgação contratual."
+    ],
+    "legalBasis": "Lei 14.133/2021, art. 94",
+    "reference": "Lei 14.133/2021, art. 94",
+    "trap": "O art. 94 exige divulgação no PNCP, observadas as regras legais.",
+    "sources": [
+      {
+        "title": "Lei 14.133/2021, art. 94",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00080",
+    "title": "Fiscalização",
+    "disc": "Direito Administrativo",
+    "topic": "Licitações e contratos administrativos",
+    "subtopic": "Fiscalização",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A execução do contrato deve ser acompanhada por quem?",
+    "opts": [
+      "Exclusivamente pelo contratado",
+      "Exclusivamente pelo Ministério Público",
+      "Um ou mais fiscais do contrato, representantes da Administração especialmente designados",
+      "Apenas pelo tribunal de contas",
+      "Somente pelo chefe do Executivo"
+    ],
+    "right": 2,
+    "comment": "A regra está no art. 117.",
+    "optionComments": [
+      "O contratado não substitui a fiscalização administrativa.",
+      "Não é atribuição exclusiva do MP.",
+      "A regra está no art. 117.",
+      "Controle externo não substitui o fiscal.",
+      "Não há essa exclusividade."
+    ],
+    "legalBasis": "Lei 14.133/2021, art. 117",
+    "reference": "Lei 14.133/2021, art. 117",
+    "trap": "A regra está no art. 117.",
+    "sources": [
+      {
+        "title": "Lei 14.133/2021, art. 117",
+        "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
   }
 ]
