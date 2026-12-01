@@ -917,8 +917,8 @@
     "right": 0,
     "comment": "A inscrição é constitutiva, observada eventual autorização exigida por lei.",
     "optionComments": [
-      "Correto. A inscrição é constitutiva, observada eventual autorização exigida por lei.",
-      "Incorreto. A inscrição é constitutiva, observada eventual autorização exigida por lei."
+      "Correto. O registro constitutivo marca o início da existência legal, observada eventual autorização exigida.",
+      "Incorreto. A assinatura isolada do ato constitutivo não substitui o registro."
     ],
     "legalBasis": "CC, art. 45",
     "reference": "CC, art. 45",
@@ -958,8 +958,8 @@
     "right": 1,
     "comment": "O § 4º exige os requisitos do caput; o grupo econômico isoladamente não basta.",
     "optionComments": [
-      "Incorreto. O § 4º exige os requisitos do caput; o grupo econômico isoladamente não basta.",
-      "Correto. O § 4º exige os requisitos do caput; o grupo econômico isoladamente não basta."
+      "Incorreto. O grupo econômico isoladamente não demonstra abuso da personalidade.",
+      "Correto. O § 4º exige os pressupostos do caput, não bastando o grupo econômico."
     ],
     "legalBasis": "CC, art. 50",
     "reference": "CC, art. 50",
@@ -1000,7 +1000,7 @@
     "comment": "A finalidade não econômica caracteriza a associação.",
     "optionComments": [
       "Correto. A finalidade não econômica caracteriza a associação.",
-      "Incorreto. A finalidade não econômica caracteriza a associação."
+      "Incorreto. A obtenção de receitas para custeio não altera necessariamente a finalidade associativa."
     ],
     "legalBasis": "CC, art. 53",
     "reference": "CC, art. 53",
@@ -1040,8 +1040,8 @@
     "right": 0,
     "comment": "O art. 79 abrange o solo e suas incorporações.",
     "optionComments": [
-      "Correto. O art. 79 abrange o solo e suas incorporações.",
-      "Incorreto. O art. 79 abrange o solo e suas incorporações."
+      "Correto. A incorporação ao solo, natural ou artificial, caracteriza imóvel.",
+      "Incorreto. A origem artificial da incorporação não impede a classificação."
     ],
     "legalBasis": "CC, art. 79",
     "reference": "CC, art. 79",
@@ -1081,8 +1081,8 @@
     "right": 1,
     "comment": "Fungíveis são os móveis substituíveis por outros da mesma espécie, qualidade e quantidade.",
     "optionComments": [
-      "Incorreto. Fungíveis são os móveis substituíveis por outros da mesma espécie, qualidade e quantidade.",
-      "Correto. Fungíveis são os móveis substituíveis por outros da mesma espécie, qualidade e quantidade."
+      "Incorreto. Há móveis individualizados que não admitem substituição equivalente.",
+      "Correto. Fungibilidade depende da possibilidade de substituição por espécie, qualidade e quantidade equivalentes."
     ],
     "legalBasis": "CC, art. 85",
     "reference": "CC, art. 85",
@@ -1122,8 +1122,8 @@
     "right": 1,
     "comment": "A condição exige evento futuro e incerto, ao contrário do termo.",
     "optionComments": [
-      "Incorreto. A condição exige evento futuro e incerto, ao contrário do termo.",
-      "Correto. A condição exige evento futuro e incerto, ao contrário do termo."
+      "Incorreto. Evento futuro certo caracteriza termo, não condição.",
+      "Correto. A condição pressupõe evento futuro e incerto."
     ],
     "legalBasis": "CC, art. 121",
     "reference": "CC, art. 121",
@@ -1163,8 +1163,8 @@
     "right": 0,
     "comment": "O termo inicial não impede a aquisição do direito.",
     "optionComments": [
-      "Correto. O termo inicial não impede a aquisição do direito.",
-      "Incorreto. O termo inicial não impede a aquisição do direito."
+      "Correto. O direito é adquirido, embora seu exercício fique postergado.",
+      "Incorreto. A suspensão da aquisição não é efeito do termo inicial."
     ],
     "legalBasis": "CC, art. 131",
     "reference": "CC, art. 131",
@@ -1204,8 +1204,8 @@
     "right": 1,
     "comment": "O encargo não suspende aquisição nem exercício, salvo imposição expressa como condição suspensiva.",
     "optionComments": [
-      "Incorreto. O encargo não suspende aquisição nem exercício, salvo imposição expressa como condição suspensiva.",
-      "Correto. O encargo não suspende aquisição nem exercício, salvo imposição expressa como condição suspensiva."
+      "Incorreto. O encargo normalmente não suspende aquisição nem exercício.",
+      "Correto. A exceção ocorre quando expressamente imposto como condição suspensiva."
     ],
     "legalBasis": "CC, art. 136",
     "reference": "CC, art. 136",
@@ -1248,11 +1248,11 @@
     "right": 1,
     "comment": "A desconsideração inversa é expressamente admitida pelo § 3º.",
     "optionComments": [
-      "Incorreto. A desconsideração inversa é expressamente admitida pelo § 3º.",
-      "Correto. A desconsideração inversa é expressamente admitida pelo § 3º.",
-      "Incorreto. A desconsideração inversa é expressamente admitida pelo § 3º.",
-      "Incorreto. A desconsideração inversa é expressamente admitida pelo § 3º.",
-      "Incorreto. A desconsideração inversa é expressamente admitida pelo § 3º."
+      "Incorreto. A medida não dissolve a sociedade.",
+      "Correto. O § 3º admite alcançar a pessoa jurídica por obrigações do sócio, presentes os requisitos legais.",
+      "Incorreto. Não há imputação penal automática por essa medida patrimonial.",
+      "Incorreto. A medida não invalida genericamente os contratos sociais.",
+      "Incorreto. A insolvência isolada não satisfaz a teoria maior do art. 50."
     ],
     "legalBasis": "CC, art. 50, § 3º",
     "reference": "CC, art. 50, § 3º",
@@ -1295,11 +1295,11 @@
     "right": 2,
     "comment": "A exclusão exige justa causa reconhecida em procedimento com defesa e recurso.",
     "optionComments": [
-      "Incorreto. A exclusão exige justa causa reconhecida em procedimento com defesa e recurso.",
-      "Incorreto. A exclusão exige justa causa reconhecida em procedimento com defesa e recurso.",
-      "Correto. A exclusão exige justa causa reconhecida em procedimento com defesa e recurso.",
-      "Incorreto. A exclusão exige justa causa reconhecida em procedimento com defesa e recurso.",
-      "Incorreto. A exclusão exige justa causa reconhecida em procedimento com defesa e recurso."
+      "Incorreto. A exclusão exige procedimento que assegure garantias estatutárias.",
+      "Incorreto. Não há exigência geral de autorização ministerial.",
+      "Correto. Justa causa, defesa e recurso devem observar o estatuto.",
+      "Incorreto. A unanimidade não é requisito legal geral.",
+      "Incorreto. A justa causa não depende necessariamente de condenação criminal."
     ],
     "legalBasis": "CC, art. 57",
     "reference": "CC, art. 57",
@@ -1342,11 +1342,11 @@
     "right": 3,
     "comment": "Bens públicos não estão sujeitos a usucapião.",
     "optionComments": [
-      "Incorreto. Bens públicos não estão sujeitos a usucapião.",
-      "Incorreto. Bens públicos não estão sujeitos a usucapião.",
-      "Incorreto. Bens públicos não estão sujeitos a usucapião.",
-      "Correto. Bens públicos não estão sujeitos a usucapião.",
-      "Incorreto. Bens públicos não estão sujeitos a usucapião."
+      "Incorreto. O prazo extraordinário não supera a imprescritibilidade aquisitiva dos bens públicos.",
+      "Incorreto. A modalidade urbana também não alcança bens públicos.",
+      "Incorreto. O tempo de ocupação não constitui automaticamente domínio útil.",
+      "Correto. O art. 102 impede a aquisição de bens públicos por usucapião.",
+      "Incorreto. A ocupação prolongada não altera por si a natureza pública do bem."
     ],
     "legalBasis": "CC, art. 102",
     "reference": "CC, art. 102",
@@ -1389,11 +1389,11 @@
     "right": 0,
     "comment": "O erro substancial nas condições legais torna o negócio anulável.",
     "optionComments": [
-      "Correto. O erro substancial nas condições legais torna o negócio anulável.",
-      "Incorreto. O erro substancial nas condições legais torna o negócio anulável.",
-      "Incorreto. O erro substancial nas condições legais torna o negócio anulável.",
-      "Incorreto. O erro substancial nas condições legais torna o negócio anulável.",
-      "Incorreto. O erro substancial nas condições legais torna o negócio anulável."
+      "Correto. O erro substancial nas condições descritas torna o negócio anulável.",
+      "Incorreto. O vício de consentimento não implica nulidade absoluta.",
+      "Incorreto. O negócio existe, embora possa ser anulado.",
+      "Incorreto. Não há regra de conversão em doação por erro.",
+      "Incorreto. A validade pode ser impugnada em razão do erro substancial."
     ],
     "legalBasis": "CC, art. 138",
     "reference": "CC, art. 138",
@@ -1436,11 +1436,11 @@
     "right": 4,
     "comment": "O dolo acidental só obriga à satisfação das perdas e danos.",
     "optionComments": [
-      "Incorreto. O dolo acidental só obriga à satisfação das perdas e danos.",
-      "Incorreto. O dolo acidental só obriga à satisfação das perdas e danos.",
-      "Incorreto. O dolo acidental só obriga à satisfação das perdas e danos.",
-      "Incorreto. O dolo acidental só obriga à satisfação das perdas e danos.",
-      "Correto. O dolo acidental só obriga à satisfação das perdas e danos."
+      "Incorreto. O dolo acidental não torna o negócio nulo.",
+      "Incorreto. A anulação por dolo pressupõe que ele seja causa determinante do negócio.",
+      "Incorreto. O vício não afeta a personalidade civil.",
+      "Incorreto. Não há consequência penal automática prevista nesse dispositivo.",
+      "Correto. Como o negócio seria celebrado mesmo sem o dolo, cabem perdas e danos."
     ],
     "legalBasis": "CC, art. 146",
     "reference": "CC, art. 146",
@@ -1483,11 +1483,11 @@
     "right": 1,
     "comment": "O estado de perigo envolve necessidade de salvamento e obrigação excessivamente onerosa.",
     "optionComments": [
-      "Incorreto. O estado de perigo envolve necessidade de salvamento e obrigação excessivamente onerosa.",
-      "Correto. O estado de perigo envolve necessidade de salvamento e obrigação excessivamente onerosa.",
-      "Incorreto. O estado de perigo envolve necessidade de salvamento e obrigação excessivamente onerosa.",
-      "Incorreto. O estado de perigo envolve necessidade de salvamento e obrigação excessivamente onerosa.",
-      "Incorreto. O estado de perigo envolve necessidade de salvamento e obrigação excessivamente onerosa."
+      "Incorreto. Não há declaração aparente destinada a ocultar a realidade negocial.",
+      "Correto. O grave dano conhecido pela contraparte e a obrigação excessiva caracterizam estado de perigo.",
+      "Incorreto. Não se trata de inexatidão aritmética.",
+      "Incorreto. O caso não descreve artifício doloso meramente incidental.",
+      "Incorreto. Não há evento futuro incerto que extinga efeitos do negócio."
     ],
     "legalBasis": "CC, art. 156",
     "reference": "CC, art. 156",
@@ -1530,11 +1530,11 @@
     "right": 2,
     "comment": "A lesão exige premente necessidade ou inexperiência e desproporção manifesta.",
     "optionComments": [
-      "Incorreto. A lesão exige premente necessidade ou inexperiência e desproporção manifesta.",
-      "Incorreto. A lesão exige premente necessidade ou inexperiência e desproporção manifesta.",
-      "Correto. A lesão exige premente necessidade ou inexperiência e desproporção manifesta.",
-      "Incorreto. A lesão exige premente necessidade ou inexperiência e desproporção manifesta.",
-      "Incorreto. A lesão exige premente necessidade ou inexperiência e desproporção manifesta."
+      "Incorreto. Comoriência diz respeito à morte simultânea presumida.",
+      "Incorreto. Encargo é modalidade acessória, não esse defeito de consentimento.",
+      "Correto. A necessidade premente associada à desproporção manifesta caracteriza lesão.",
+      "Incorreto. Termo é evento futuro certo.",
+      "Incorreto. Não há atuação em nome de terceiro."
     ],
     "legalBasis": "CC, art. 157",
     "reference": "CC, art. 157",
@@ -1577,11 +1577,11 @@
     "right": 3,
     "comment": "A simulação gera nulidade, ressalvada a subsistência do negócio dissimulado válido.",
     "optionComments": [
-      "Incorreto. A simulação gera nulidade, ressalvada a subsistência do negócio dissimulado válido.",
-      "Incorreto. A simulação gera nulidade, ressalvada a subsistência do negócio dissimulado válido.",
-      "Incorreto. A simulação gera nulidade, ressalvada a subsistência do negócio dissimulado válido.",
-      "Correto. A simulação gera nulidade, ressalvada a subsistência do negócio dissimulado válido.",
-      "Incorreto. A simulação gera nulidade, ressalvada a subsistência do negócio dissimulado válido."
+      "Incorreto. A simulação gera nulidade, não mera anulabilidade.",
+      "Incorreto. O negócio oculto pode subsistir se preencher os requisitos legais.",
+      "Incorreto. A simulação afeta a validade do negócio aparente.",
+      "Correto. O negócio aparente é nulo; o oculto pode subsistir se válido material e formalmente.",
+      "Incorreto. O efeito civil não se limita a sanção administrativa."
     ],
     "legalBasis": "CC, art. 167",
     "reference": "CC, art. 167",
@@ -1624,11 +1624,11 @@
     "right": 0,
     "comment": "O negócio anulável admite confirmação; o nulo não.",
     "optionComments": [
-      "Correto. O negócio anulável admite confirmação; o nulo não.",
-      "Incorreto. O negócio anulável admite confirmação; o nulo não.",
-      "Incorreto. O negócio anulável admite confirmação; o nulo não.",
-      "Incorreto. O negócio anulável admite confirmação; o nulo não.",
-      "Incorreto. O negócio anulável admite confirmação; o nulo não."
+      "Correto. O negócio anulável admite confirmação, ressalvados direitos de terceiros.",
+      "Incorreto. Objeto ilícito gera nulidade insuscetível de confirmação.",
+      "Incorreto. A simulação gera nulidade do negócio aparente.",
+      "Incorreto. A falta de forma essencial legalmente exigida gera nulidade.",
+      "Incorreto. Motivo determinante ilícito comum às partes é causa de nulidade."
     ],
     "legalBasis": "CC, art. 172",
     "reference": "CC, art. 172",
@@ -1671,11 +1671,11 @@
     "right": 4,
     "comment": "O exercício normal de direito e o simples temor reverencial não constituem coação.",
     "optionComments": [
-      "Incorreto. O exercício normal de direito e o simples temor reverencial não constituem coação.",
-      "Incorreto. O exercício normal de direito e o simples temor reverencial não constituem coação.",
-      "Incorreto. O exercício normal de direito e o simples temor reverencial não constituem coação.",
-      "Incorreto. O exercício normal de direito e o simples temor reverencial não constituem coação.",
-      "Correto. O exercício normal de direito e o simples temor reverencial não constituem coação."
+      "Incorreto. A ameaça descrita pode configurar coação se produzir fundado temor.",
+      "Incorreto. A ameaça contra familiar pode configurar coação.",
+      "Incorreto. A ameaça ilícita contra bens pode configurar coação.",
+      "Incorreto. O fundado temor de dano iminente e considerável é elemento relevante.",
+      "Correto. O exercício normal de direito não constitui coação, conforme art. 153."
     ],
     "legalBasis": "CC, art. 153",
     "reference": "CC, art. 153",
@@ -1718,11 +1718,11 @@
     "right": 1,
     "comment": "A nulidade não se sana por confirmação ou decurso do tempo.",
     "optionComments": [
-      "Incorreto. A nulidade não se sana por confirmação ou decurso do tempo.",
-      "Correto. A nulidade não se sana por confirmação ou decurso do tempo.",
-      "Incorreto. A nulidade não se sana por confirmação ou decurso do tempo.",
-      "Incorreto. A nulidade não se sana por confirmação ou decurso do tempo.",
-      "Incorreto. A nulidade não se sana por confirmação ou decurso do tempo."
+      "Incorreto. O prazo de quatro anos não sana nulidade absoluta.",
+      "Correto. O art. 169 afasta confirmação e convalescimento pelo tempo.",
+      "Incorreto. O reconhecimento da nulidade não depende de confirmação das partes.",
+      "Incorreto. Não há equiparação geral dos efeitos ao negócio válido.",
+      "Incorreto. A conversão depende dos requisitos do art. 170, não sendo obrigatória."
     ],
     "legalBasis": "CC, art. 169",
     "reference": "CC, art. 169",
@@ -1765,11 +1765,11 @@
     "right": 2,
     "comment": "O art. 158 permite anular transmissões gratuitas fraudulentas por credores quirografários anteriores.",
     "optionComments": [
-      "Incorreto. O art. 158 permite anular transmissões gratuitas fraudulentas por credores quirografários anteriores.",
-      "Incorreto. O art. 158 permite anular transmissões gratuitas fraudulentas por credores quirografários anteriores.",
-      "Correto. O art. 158 permite anular transmissões gratuitas fraudulentas por credores quirografários anteriores.",
-      "Incorreto. O art. 158 permite anular transmissões gratuitas fraudulentas por credores quirografários anteriores.",
-      "Incorreto. O art. 158 permite anular transmissões gratuitas fraudulentas por credores quirografários anteriores."
+      "Incorreto. A fraude não transfere propriedade ao credor por usucapião.",
+      "Incorreto. A insolvência não se relaciona à emancipação.",
+      "Correto. O credor quirografário anterior pode pleitear anulação da transmissão gratuita fraudulenta.",
+      "Incorreto. Não há aquisição automática de participação societária.",
+      "Incorreto. A fraude não extingue a obrigação originária."
     ],
     "legalBasis": "CC, art. 158",
     "reference": "CC, art. 158",
