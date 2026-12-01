@@ -2674,5 +2674,897 @@
     ],
     "status": "pendente_verificacao",
     "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00061",
+    "title": "Função social",
+    "disc": "Direito Civil",
+    "topic": "Contratos",
+    "subtopic": "Função social",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A liberdade contratual deve ser exercida nos limites da função social do contrato.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "A função social limita a liberdade contratual.",
+    "optionComments": [
+      "Correto. A função social limita a liberdade contratual.",
+      "Incorreto. A função social limita a liberdade contratual."
+    ],
+    "legalBasis": "CC, art. 421",
+    "reference": "CC, art. 421",
+    "trap": "A função social limita a liberdade contratual.",
+    "sources": [
+      {
+        "title": "CC, art. 421",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00062",
+    "title": "Boa-fé objetiva",
+    "disc": "Direito Civil",
+    "topic": "Contratos",
+    "subtopic": "Boa-fé objetiva",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A boa-fé objetiva é exigida apenas na conclusão do contrato, não durante sua execução.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "Probidade e boa-fé são exigidas na conclusão e na execução.",
+    "optionComments": [
+      "Incorreto. Probidade e boa-fé são exigidas na conclusão e na execução.",
+      "Correto. Probidade e boa-fé são exigidas na conclusão e na execução."
+    ],
+    "legalBasis": "CC, art. 422",
+    "reference": "CC, art. 422",
+    "trap": "Probidade e boa-fé são exigidas na conclusão e na execução.",
+    "sources": [
+      {
+        "title": "CC, art. 422",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00063",
+    "title": "Contrato de adesão",
+    "disc": "Direito Civil",
+    "topic": "Contratos",
+    "subtopic": "Contrato de adesão",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Cláusula ambígua de contrato de adesão deve ser interpretada em favor do aderente.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "A interpretação favorável ao aderente é prevista expressamente.",
+    "optionComments": [
+      "Correto. A interpretação favorável ao aderente é prevista expressamente.",
+      "Incorreto. A interpretação favorável ao aderente é prevista expressamente."
+    ],
+    "legalBasis": "CC, art. 423",
+    "reference": "CC, art. 423",
+    "trap": "A interpretação favorável ao aderente é prevista expressamente.",
+    "sources": [
+      {
+        "title": "CC, art. 423",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00064",
+    "title": "Contrato de adesão",
+    "disc": "Direito Civil",
+    "topic": "Contratos",
+    "subtopic": "Contrato de adesão",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "É válida a renúncia antecipada do aderente a direito resultante da natureza do negócio.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "A cláusula de renúncia antecipada nessa hipótese é nula.",
+    "optionComments": [
+      "Incorreto. A cláusula de renúncia antecipada nessa hipótese é nula.",
+      "Correto. A cláusula de renúncia antecipada nessa hipótese é nula."
+    ],
+    "legalBasis": "CC, art. 424",
+    "reference": "CC, art. 424",
+    "trap": "A cláusula de renúncia antecipada nessa hipótese é nula.",
+    "sources": [
+      {
+        "title": "CC, art. 424",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00065",
+    "title": "Vícios redibitórios",
+    "disc": "Direito Civil",
+    "topic": "Contratos",
+    "subtopic": "Vícios redibitórios",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Um vício oculto que torne a coisa imprópria ao uso pode justificar sua rejeição em contrato comutativo.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "O vício oculto relevante autoriza a redibição.",
+    "optionComments": [
+      "Correto. O vício oculto relevante autoriza a redibição.",
+      "Incorreto. O vício oculto relevante autoriza a redibição."
+    ],
+    "legalBasis": "CC, art. 441",
+    "reference": "CC, art. 441",
+    "trap": "O vício oculto relevante autoriza a redibição.",
+    "sources": [
+      {
+        "title": "CC, art. 441",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00066",
+    "title": "Abatimento do preço",
+    "disc": "Direito Civil",
+    "topic": "Contratos",
+    "subtopic": "Abatimento do preço",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O adquirente de coisa com vício redibitório é obrigado a rejeitá-la, sem opção de abatimento do preço.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "O adquirente pode optar pelo abatimento do preço.",
+    "optionComments": [
+      "Incorreto. O adquirente pode optar pelo abatimento do preço.",
+      "Correto. O adquirente pode optar pelo abatimento do preço."
+    ],
+    "legalBasis": "CC, art. 442",
+    "reference": "CC, art. 442",
+    "trap": "O adquirente pode optar pelo abatimento do preço.",
+    "sources": [
+      {
+        "title": "CC, art. 442",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00067",
+    "title": "Evicção",
+    "disc": "Direito Civil",
+    "topic": "Contratos",
+    "subtopic": "Evicção",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Nos contratos onerosos, a garantia da evicção subsiste mesmo quando a aquisição ocorre em hasta pública.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "A garantia subsiste na aquisição em hasta pública.",
+    "optionComments": [
+      "Correto. A garantia subsiste na aquisição em hasta pública.",
+      "Incorreto. A garantia subsiste na aquisição em hasta pública."
+    ],
+    "legalBasis": "CC, art. 447",
+    "reference": "CC, art. 447",
+    "trap": "A garantia subsiste na aquisição em hasta pública.",
+    "sources": [
+      {
+        "title": "CC, art. 447",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00068",
+    "title": "Distrato",
+    "disc": "Direito Civil",
+    "topic": "Contratos",
+    "subtopic": "Distrato",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O distrato deve observar a mesma forma exigida para o contrato.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "A forma legalmente exigida para o contrato também rege o distrato.",
+    "optionComments": [
+      "Correto. A forma legalmente exigida para o contrato também rege o distrato.",
+      "Incorreto. A forma legalmente exigida para o contrato também rege o distrato."
+    ],
+    "legalBasis": "CC, art. 472",
+    "reference": "CC, art. 472",
+    "trap": "A forma legalmente exigida para o contrato também rege o distrato.",
+    "sources": [
+      {
+        "title": "CC, art. 472",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00069",
+    "title": "Cláusula resolutiva",
+    "disc": "Direito Civil",
+    "topic": "Contratos",
+    "subtopic": "Cláusula resolutiva",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Um contrato contém cláusula resolutiva expressa. Segundo o Código Civil, como ela opera?",
+    "opts": [
+      "Depende sempre de interpelação judicial",
+      "Opera de pleno direito",
+      "É necessariamente nula",
+      "Só produz efeitos após registro imobiliário",
+      "Exige concordância posterior de ambas as partes"
+    ],
+    "right": 1,
+    "comment": "A cláusula expressa opera de pleno direito; a tácita depende de interpelação judicial.",
+    "optionComments": [
+      "Incorreto. A cláusula expressa opera de pleno direito; a tácita depende de interpelação judicial.",
+      "Correto. A cláusula expressa opera de pleno direito; a tácita depende de interpelação judicial.",
+      "Incorreto. A cláusula expressa opera de pleno direito; a tácita depende de interpelação judicial.",
+      "Incorreto. A cláusula expressa opera de pleno direito; a tácita depende de interpelação judicial.",
+      "Incorreto. A cláusula expressa opera de pleno direito; a tácita depende de interpelação judicial."
+    ],
+    "legalBasis": "CC, art. 474",
+    "reference": "CC, art. 474",
+    "trap": "A cláusula expressa opera de pleno direito; a tácita depende de interpelação judicial.",
+    "sources": [
+      {
+        "title": "CC, art. 474",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00070",
+    "title": "Inadimplemento contratual",
+    "disc": "Direito Civil",
+    "topic": "Contratos",
+    "subtopic": "Inadimplemento contratual",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Diante do inadimplemento, qual faculdade possui a parte lesada?",
+    "opts": [
+      "Apenas exigir perdas e danos",
+      "Apenas resolver o contrato",
+      "Pedir resolução ou exigir cumprimento, cabendo indenização em ambos os casos",
+      "Exigir prisão civil do devedor",
+      "Declarar automaticamente nulos todos os contratos do devedor"
+    ],
+    "right": 2,
+    "comment": "O credor pode escolher resolução ou cumprimento, com indenização cabível.",
+    "optionComments": [
+      "Incorreto. O credor pode escolher resolução ou cumprimento, com indenização cabível.",
+      "Incorreto. O credor pode escolher resolução ou cumprimento, com indenização cabível.",
+      "Correto. O credor pode escolher resolução ou cumprimento, com indenização cabível.",
+      "Incorreto. O credor pode escolher resolução ou cumprimento, com indenização cabível.",
+      "Incorreto. O credor pode escolher resolução ou cumprimento, com indenização cabível."
+    ],
+    "legalBasis": "CC, art. 475",
+    "reference": "CC, art. 475",
+    "trap": "O credor pode escolher resolução ou cumprimento, com indenização cabível.",
+    "sources": [
+      {
+        "title": "CC, art. 475",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00071",
+    "title": "Exceção de contrato não cumprido",
+    "disc": "Direito Civil",
+    "topic": "Contratos",
+    "subtopic": "Exceção de contrato não cumprido",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Em contrato bilateral com prestações simultâneas, uma parte exige a prestação alheia sem cumprir a própria. Qual regra se aplica?",
+    "opts": [
+      "A exigência é sempre válida",
+      "O contrato torna-se inexistente",
+      "A obrigação alheia converte-se em doação",
+      "Nenhum contratante pode exigir a prestação do outro antes de cumprir a sua",
+      "A mora é necessariamente de ambos"
+    ],
+    "right": 3,
+    "comment": "A exceção de contrato não cumprido impede essa exigência.",
+    "optionComments": [
+      "Incorreto. A exceção de contrato não cumprido impede essa exigência.",
+      "Incorreto. A exceção de contrato não cumprido impede essa exigência.",
+      "Incorreto. A exceção de contrato não cumprido impede essa exigência.",
+      "Correto. A exceção de contrato não cumprido impede essa exigência.",
+      "Incorreto. A exceção de contrato não cumprido impede essa exigência."
+    ],
+    "legalBasis": "CC, art. 476",
+    "reference": "CC, art. 476",
+    "trap": "A exceção de contrato não cumprido impede essa exigência.",
+    "sources": [
+      {
+        "title": "CC, art. 476",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00072",
+    "title": "Onerosidade excessiva",
+    "disc": "Direito Civil",
+    "topic": "Contratos",
+    "subtopic": "Onerosidade excessiva",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Em contrato de execução continuada, evento extraordinário e imprevisível torna a prestação excessivamente onerosa, com extrema vantagem à outra parte. Qual medida prevê o art. 478?",
+    "opts": [
+      "Resolução a pedido do devedor",
+      "Nulidade absoluta originária",
+      "Prisão do credor",
+      "Conversão obrigatória em contrato gratuito",
+      "Extinção automática sem pedido"
+    ],
+    "right": 0,
+    "comment": "O devedor pode pedir a resolução nas condições legais.",
+    "optionComments": [
+      "Correto. O devedor pode pedir a resolução nas condições legais.",
+      "Incorreto. O devedor pode pedir a resolução nas condições legais.",
+      "Incorreto. O devedor pode pedir a resolução nas condições legais.",
+      "Incorreto. O devedor pode pedir a resolução nas condições legais.",
+      "Incorreto. O devedor pode pedir a resolução nas condições legais."
+    ],
+    "legalBasis": "CC, art. 478",
+    "reference": "CC, art. 478",
+    "trap": "O devedor pode pedir a resolução nas condições legais.",
+    "sources": [
+      {
+        "title": "CC, art. 478",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00073",
+    "title": "Ato ilícito",
+    "disc": "Direito Civil",
+    "topic": "Responsabilidade civil",
+    "subtopic": "Ato ilícito",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Uma pessoa, por negligência, viola direito alheio e causa dano exclusivamente moral. Qual conclusão?",
+    "opts": [
+      "Não existe ato ilícito sem dano material",
+      "A negligência é irrelevante",
+      "Somente há ilícito se houver crime",
+      "O dano moral exclui a culpa",
+      "Pode configurar ato ilícito civil"
+    ],
+    "right": 4,
+    "comment": "O art. 186 abrange dano exclusivamente moral causado por conduta culposa.",
+    "optionComments": [
+      "Incorreto. O art. 186 abrange dano exclusivamente moral causado por conduta culposa.",
+      "Incorreto. O art. 186 abrange dano exclusivamente moral causado por conduta culposa.",
+      "Incorreto. O art. 186 abrange dano exclusivamente moral causado por conduta culposa.",
+      "Incorreto. O art. 186 abrange dano exclusivamente moral causado por conduta culposa.",
+      "Correto. O art. 186 abrange dano exclusivamente moral causado por conduta culposa."
+    ],
+    "legalBasis": "CC, art. 186",
+    "reference": "CC, art. 186",
+    "trap": "O art. 186 abrange dano exclusivamente moral causado por conduta culposa.",
+    "sources": [
+      {
+        "title": "CC, art. 186",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00074",
+    "title": "Abuso de direito",
+    "disc": "Direito Civil",
+    "topic": "Responsabilidade civil",
+    "subtopic": "Abuso de direito",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O titular exerce direito excedendo manifestamente os limites da boa-fé. Como se qualifica a conduta?",
+    "opts": [
+      "Exercício necessariamente regular",
+      "Ato ilícito por abuso de direito",
+      "Crime automático",
+      "Negócio inexistente",
+      "Ato lícito por ausência de contrato"
+    ],
+    "right": 1,
+    "comment": "O excesso manifesto aos limites legais caracteriza abuso de direito.",
+    "optionComments": [
+      "Incorreto. O excesso manifesto aos limites legais caracteriza abuso de direito.",
+      "Correto. O excesso manifesto aos limites legais caracteriza abuso de direito.",
+      "Incorreto. O excesso manifesto aos limites legais caracteriza abuso de direito.",
+      "Incorreto. O excesso manifesto aos limites legais caracteriza abuso de direito.",
+      "Incorreto. O excesso manifesto aos limites legais caracteriza abuso de direito."
+    ],
+    "legalBasis": "CC, art. 187",
+    "reference": "CC, art. 187",
+    "trap": "O excesso manifesto aos limites legais caracteriza abuso de direito.",
+    "sources": [
+      {
+        "title": "CC, art. 187",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00075",
+    "title": "Responsabilidade objetiva",
+    "disc": "Direito Civil",
+    "topic": "Responsabilidade civil",
+    "subtopic": "Responsabilidade objetiva",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Uma atividade normalmente desenvolvida implica, por sua natureza, risco aos direitos de terceiros. Qual regime prevê o dispositivo?",
+    "opts": [
+      "Responsabilidade apenas por dolo",
+      "Imunidade civil",
+      "Reparação independentemente de culpa, presentes os demais pressupostos",
+      "Responsabilidade exclusivamente penal",
+      "Reparação sem necessidade de dano"
+    ],
+    "right": 2,
+    "comment": "A atividade de risco pode gerar responsabilidade objetiva, sem dispensar dano e nexo causal.",
+    "optionComments": [
+      "Incorreto. A atividade de risco pode gerar responsabilidade objetiva, sem dispensar dano e nexo causal.",
+      "Incorreto. A atividade de risco pode gerar responsabilidade objetiva, sem dispensar dano e nexo causal.",
+      "Correto. A atividade de risco pode gerar responsabilidade objetiva, sem dispensar dano e nexo causal.",
+      "Incorreto. A atividade de risco pode gerar responsabilidade objetiva, sem dispensar dano e nexo causal.",
+      "Incorreto. A atividade de risco pode gerar responsabilidade objetiva, sem dispensar dano e nexo causal."
+    ],
+    "legalBasis": "CC, art. 927, parágrafo único",
+    "reference": "CC, art. 927, parágrafo único",
+    "trap": "A atividade de risco pode gerar responsabilidade objetiva, sem dispensar dano e nexo causal.",
+    "sources": [
+      {
+        "title": "CC, art. 927, parágrafo único",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00076",
+    "title": "Responsabilidade por terceiro",
+    "disc": "Direito Civil",
+    "topic": "Responsabilidade civil",
+    "subtopic": "Responsabilidade por terceiro",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Empregado causa dano a terceiro no exercício do trabalho. Qual regra se aplica ao empregador?",
+    "opts": [
+      "Responde apenas se tiver ordenado o dano",
+      "Nunca responde por ato de empregado",
+      "Responde somente se houver condenação penal",
+      "Responde independentemente de culpa própria, presentes os pressupostos legais",
+      "Responde apenas por dano material"
+    ],
+    "right": 3,
+    "comment": "O empregador responde pelos atos do empregado no exercício do trabalho ou em razão dele, independentemente de culpa própria.",
+    "optionComments": [
+      "Incorreto. O empregador responde pelos atos do empregado no exercício do trabalho ou em razão dele, independentemente de culpa própria.",
+      "Incorreto. O empregador responde pelos atos do empregado no exercício do trabalho ou em razão dele, independentemente de culpa própria.",
+      "Incorreto. O empregador responde pelos atos do empregado no exercício do trabalho ou em razão dele, independentemente de culpa própria.",
+      "Correto. O empregador responde pelos atos do empregado no exercício do trabalho ou em razão dele, independentemente de culpa própria.",
+      "Incorreto. O empregador responde pelos atos do empregado no exercício do trabalho ou em razão dele, independentemente de culpa própria."
+    ],
+    "legalBasis": "CC, art. 932, III, e 933",
+    "reference": "CC, art. 932, III, e 933",
+    "trap": "O empregador responde pelos atos do empregado no exercício do trabalho ou em razão dele, independentemente de culpa própria.",
+    "sources": [
+      {
+        "title": "CC, art. 932, III, e 933",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00077",
+    "title": "Direito de regresso",
+    "disc": "Direito Civil",
+    "topic": "Responsabilidade civil",
+    "subtopic": "Direito de regresso",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Empresa indeniza terceiro por dano causado por seu empregado adulto. Em regra, qual faculdade possui?",
+    "opts": [
+      "Reaver do causador o que pagou, observados os pressupostos legais",
+      "Exigir prisão do empregado",
+      "Cancelar a indenização unilateralmente",
+      "Cobrar novamente da vítima",
+      "Exigir indenização do Estado automaticamente"
+    ],
+    "right": 0,
+    "comment": "Quem ressarce dano causado por outrem pode exercer regresso, ressalvada a exceção legal relativa a descendente incapaz.",
+    "optionComments": [
+      "Correto. Quem ressarce dano causado por outrem pode exercer regresso, ressalvada a exceção legal relativa a descendente incapaz.",
+      "Incorreto. Quem ressarce dano causado por outrem pode exercer regresso, ressalvada a exceção legal relativa a descendente incapaz.",
+      "Incorreto. Quem ressarce dano causado por outrem pode exercer regresso, ressalvada a exceção legal relativa a descendente incapaz.",
+      "Incorreto. Quem ressarce dano causado por outrem pode exercer regresso, ressalvada a exceção legal relativa a descendente incapaz.",
+      "Incorreto. Quem ressarce dano causado por outrem pode exercer regresso, ressalvada a exceção legal relativa a descendente incapaz."
+    ],
+    "legalBasis": "CC, art. 934",
+    "reference": "CC, art. 934",
+    "trap": "Quem ressarce dano causado por outrem pode exercer regresso, ressalvada a exceção legal relativa a descendente incapaz.",
+    "sources": [
+      {
+        "title": "CC, art. 934",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00078",
+    "title": "Extensão do dano",
+    "disc": "Direito Civil",
+    "topic": "Responsabilidade civil",
+    "subtopic": "Extensão do dano",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Qual é o critério geral de medida da indenização civil?",
+    "opts": [
+      "Patrimônio do autor do dano exclusivamente",
+      "Valor fixo de dez salários mínimos",
+      "Gravidade penal da conduta exclusivamente",
+      "Valor do contrato sempre",
+      "Extensão do dano"
+    ],
+    "right": 4,
+    "comment": "A indenização mede-se pela extensão do dano, ressalvada a possibilidade legal de redução equitativa.",
+    "optionComments": [
+      "Incorreto. A indenização mede-se pela extensão do dano, ressalvada a possibilidade legal de redução equitativa.",
+      "Incorreto. A indenização mede-se pela extensão do dano, ressalvada a possibilidade legal de redução equitativa.",
+      "Incorreto. A indenização mede-se pela extensão do dano, ressalvada a possibilidade legal de redução equitativa.",
+      "Incorreto. A indenização mede-se pela extensão do dano, ressalvada a possibilidade legal de redução equitativa.",
+      "Correto. A indenização mede-se pela extensão do dano, ressalvada a possibilidade legal de redução equitativa."
+    ],
+    "legalBasis": "CC, art. 944",
+    "reference": "CC, art. 944",
+    "trap": "A indenização mede-se pela extensão do dano, ressalvada a possibilidade legal de redução equitativa.",
+    "sources": [
+      {
+        "title": "CC, art. 944",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00079",
+    "title": "Culpa concorrente",
+    "disc": "Direito Civil",
+    "topic": "Responsabilidade civil",
+    "subtopic": "Culpa concorrente",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A vítima contribuiu culposamente para o evento danoso. Como se fixa a indenização?",
+    "opts": [
+      "É sempre integral",
+      "Considerando a gravidade de sua culpa em confronto com a do autor do dano",
+      "É sempre excluída",
+      "É sempre reduzida exatamente à metade",
+      "É fixada apenas pela renda da vítima"
+    ],
+    "right": 1,
+    "comment": "A culpa concorrente é considerada comparativamente na fixação da indenização.",
+    "optionComments": [
+      "Incorreto. A culpa concorrente é considerada comparativamente na fixação da indenização.",
+      "Correto. A culpa concorrente é considerada comparativamente na fixação da indenização.",
+      "Incorreto. A culpa concorrente é considerada comparativamente na fixação da indenização.",
+      "Incorreto. A culpa concorrente é considerada comparativamente na fixação da indenização.",
+      "Incorreto. A culpa concorrente é considerada comparativamente na fixação da indenização."
+    ],
+    "legalBasis": "CC, art. 945",
+    "reference": "CC, art. 945",
+    "trap": "A culpa concorrente é considerada comparativamente na fixação da indenização.",
+    "sources": [
+      {
+        "title": "CC, art. 945",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00080",
+    "title": "Dano causado por animal",
+    "disc": "Direito Civil",
+    "topic": "Responsabilidade civil",
+    "subtopic": "Dano causado por animal",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Animal causa dano a terceiro. Qual defesa é expressamente prevista ao dono ou detentor?",
+    "opts": [
+      "Ausência de contrato com a vítima",
+      "Ausência de condenação penal",
+      "Prova de culpa da vítima ou força maior",
+      "Simples desconhecimento do comportamento do animal",
+      "Ausência de seguro"
+    ],
+    "right": 2,
+    "comment": "O dono ou detentor ressarce o dano, salvo prova de culpa da vítima ou força maior.",
+    "optionComments": [
+      "Incorreto. O dono ou detentor ressarce o dano, salvo prova de culpa da vítima ou força maior.",
+      "Incorreto. O dono ou detentor ressarce o dano, salvo prova de culpa da vítima ou força maior.",
+      "Correto. O dono ou detentor ressarce o dano, salvo prova de culpa da vítima ou força maior.",
+      "Incorreto. O dono ou detentor ressarce o dano, salvo prova de culpa da vítima ou força maior.",
+      "Incorreto. O dono ou detentor ressarce o dano, salvo prova de culpa da vítima ou força maior."
+    ],
+    "legalBasis": "CC, art. 936",
+    "reference": "CC, art. 936",
+    "trap": "O dono ou detentor ressarce o dano, salvo prova de culpa da vítima ou força maior.",
+    "sources": [
+      {
+        "title": "CC, art. 936",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
   }
 ]
