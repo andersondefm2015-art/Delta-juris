@@ -929,8 +929,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00022",
@@ -970,8 +970,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00023",
@@ -1011,8 +1011,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00024",
@@ -1050,10 +1050,14 @@
       {
         "title": "Lei 9.784/1999, art. 50, II e § 1º",
         "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html"
+      },
+      {
+        "title": "Lei 9.784/1999 — texto atualizado, Câmara dos Deputados",
+        "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00025",
@@ -1091,10 +1095,14 @@
       {
         "title": "Lei 9.784/1999, art. 53",
         "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html"
+      },
+      {
+        "title": "Lei 9.784/1999 — texto atualizado, Câmara dos Deputados",
+        "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00026",
@@ -1134,8 +1142,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00027",
@@ -1175,8 +1183,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00028",
@@ -1216,8 +1224,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00029",
@@ -1263,8 +1271,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00030",
@@ -1308,10 +1316,14 @@
       {
         "title": "Lei 9.784/1999, art. 55",
         "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html"
+      },
+      {
+        "title": "Lei 9.784/1999 — texto atualizado, Câmara dos Deputados",
+        "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00031",
@@ -1357,8 +1369,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00032",
@@ -1404,8 +1416,8 @@
         "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00033",
@@ -1451,8 +1463,8 @@
         "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00034",
@@ -1498,8 +1510,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00035",
@@ -1543,10 +1555,14 @@
       {
         "title": "Lei 9.784/1999, art. 53",
         "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html"
+      },
+      {
+        "title": "Lei 9.784/1999 — texto atualizado, Câmara dos Deputados",
+        "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00036",
@@ -1590,10 +1606,14 @@
       {
         "title": "Lei 9.784/1999, art. 54",
         "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html"
+      },
+      {
+        "title": "Lei 9.784/1999 — texto atualizado, Câmara dos Deputados",
+        "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00037",
@@ -1639,8 +1659,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00038",
@@ -1686,8 +1706,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00039",
@@ -1733,8 +1753,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00040",
@@ -1780,8 +1800,8 @@
         "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00041",
