@@ -64,13 +64,13 @@
       "Errado"
     ],
     "right": 1,
-    "comment": "Correto. Na teoria clássica, o poder originário inaugura nova ordem jurídica, sem submissão ao rito de reforma anterior. Isso não exclui condicionamentos políticos e sociais.",
+    "comment": "O poder originário inaugura nova ordem jurídica e, na teoria clássica, não se submete ao rito de emenda anterior. Isso não significa ausência de condicionamentos políticos, sociais ou éticos.",
     "optionComments": [
-      "Incorreto. Na teoria clássica, o poder originário inaugura nova ordem jurídica, sem submissão ao rito de reforma anterior. Isso não exclui condicionamentos políticos e sociais.",
-      "Correto. Na teoria clássica, o poder originário inaugura nova ordem jurídica, sem submissão ao rito de reforma anterior. Isso não exclui condicionamentos políticos e sociais."
+      "Incorreto. O poder originário inaugura nova ordem jurídica e, na teoria clássica, não se submete ao rito de emenda anterior. Isso não significa ausência de condicionamentos políticos, sociais ou éticos.",
+      "Correto. O poder originário inaugura nova ordem jurídica e, na teoria clássica, não se submete ao rito de emenda anterior. Isso não significa ausência de condicionamentos políticos, sociais ou éticos."
     ],
     "legalBasis": "Teoria do poder constituinte; CF, art. 60 (contraste)",
-    "reference": "Teoria do poder constituinte; CF, art. 60 (contraste)",
+    "reference": "Teoria do poder constituinte; CF, art. 60 (contraste); revisão editorial doutrinária (sem verificação bibliográfica independente)",
     "trap": "O rito de reforma vincula o poder derivado, não o originário.",
     "sources": [
       {
@@ -78,8 +78,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": null
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DC-00003",
@@ -228,13 +228,13 @@
       "Errado"
     ],
     "right": 0,
-    "comment": "Correto. A liberdade pode ser exercida desde logo, mas a lei pode estabelecer qualificações profissionais constitucionalmente legítimas.",
+    "comment": "Na classificação clássica de José Afonso da Silva, a liberdade profissional é imediatamente exercitável, mas admite restrições legais constitucionalmente legítimas (art. 5º, XIII).",
     "optionComments": [
-      "Correto. A liberdade pode ser exercida desde logo, mas a lei pode estabelecer qualificações profissionais constitucionalmente legítimas.",
-      "Incorreto. A liberdade pode ser exercida desde logo, mas a lei pode estabelecer qualificações profissionais constitucionalmente legítimas."
+      "Correto. Na classificação clássica de José Afonso da Silva, a liberdade profissional é imediatamente exercitável, mas admite restrições legais constitucionalmente legítimas (art. 5º, XIII).",
+      "Incorreto. Na classificação clássica de José Afonso da Silva, a liberdade profissional é imediatamente exercitável, mas admite restrições legais constitucionalmente legítimas (art. 5º, XIII)."
     ],
     "legalBasis": "CF, art. 5º, XIII; classificação doutrinária",
-    "reference": "CF, art. 5º, XIII; classificação doutrinária",
+    "reference": "CF, art. 5º, XIII; classificação doutrinária; revisão editorial doutrinária (sem verificação bibliográfica independente)",
     "trap": "Restrição posterior não equivale à necessidade de regulamentação inicial.",
     "sources": [
       {
@@ -242,8 +242,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": null
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DC-00007",
@@ -269,13 +269,13 @@
       "Errado"
     ],
     "right": 1,
-    "comment": "Correto. Embora dependam de integração para produzir integralmente seus efeitos positivos, vinculam os poderes públicos e servem de parâmetro de compatibilidade normativa.",
+    "comment": "Normas de eficácia limitada dependem de integração para a plenitude dos efeitos positivos, mas desde a promulgação vinculam o legislador e impedem normas incompatíveis.",
     "optionComments": [
-      "Incorreto. Embora dependam de integração para produzir integralmente seus efeitos positivos, vinculam os poderes públicos e servem de parâmetro de compatibilidade normativa.",
-      "Correto. Embora dependam de integração para produzir integralmente seus efeitos positivos, vinculam os poderes públicos e servem de parâmetro de compatibilidade normativa."
+      "Incorreto. Normas de eficácia limitada dependem de integração para a plenitude dos efeitos positivos, mas desde a promulgação vinculam o legislador e impedem normas incompatíveis.",
+      "Correto. Normas de eficácia limitada dependem de integração para a plenitude dos efeitos positivos, mas desde a promulgação vinculam o legislador e impedem normas incompatíveis."
     ],
     "legalBasis": "CF, art. 5º, LXXI; teoria da eficácia",
-    "reference": "CF, art. 5º, LXXI; teoria da eficácia",
+    "reference": "CF, art. 5º, LXXI; teoria da eficácia; revisão editorial doutrinária (sem verificação bibliográfica independente)",
     "trap": "Eficácia limitada não é ausência total de eficácia.",
     "sources": [
       {
@@ -283,8 +283,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": null
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DC-00008",
@@ -499,16 +499,16 @@
       "Depende sempre de ratificação expressa."
     ],
     "right": 2,
-    "comment": "A forma exigida pela nova ordem rege alterações futuras; a compatibilidade material permite a recepção.",
+    "comment": "Pressupondo validade perante a ordem anterior, a lei materialmente compatível pode ser recepcionada com força de lei complementar na matéria reservada. Exemplo clássico: normas gerais tributárias do CTN.",
     "optionComments": [
       "A recepção examina compatibilidade material.",
       "Republicação como emenda não é requisito.",
-      "A forma exigida pela nova ordem rege alterações futuras; a compatibilidade material permite a recepção.",
+      "Pressupondo validade perante a ordem anterior, a lei materialmente compatível pode ser recepcionada com força de lei complementar na matéria reservada. Exemplo clássico: normas gerais tributárias do CTN.",
       "Recepção não a transforma em norma constitucional.",
       "A recepção não exige ratificação geral."
     ],
     "legalBasis": "Teoria da recepção constitucional; CF, art. 59",
-    "reference": "Teoria da recepção constitucional; CF, art. 59",
+    "reference": "Teoria da recepção constitucional; CF, art. 59; revisão editorial doutrinária (sem verificação bibliográfica independente)",
     "trap": "Não confundir recepção material com validade formal originária.",
     "sources": [
       {
@@ -516,8 +516,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": null
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DC-00013",
@@ -546,16 +546,16 @@
       "Mutação constitucional."
     ],
     "right": 4,
-    "comment": "É mudança informal de sentido, sujeita aos limites da Constituição.",
+    "comment": "Mutação constitucional é alteração informal do sentido da norma sem mudança textual, respeitados os limites interpretativos da Constituição.",
     "optionComments": [
       "Repristinação refere-se ao retorno de norma revogada.",
       "Revisão pressupõe mudança formal.",
       "Refere-se à subsistência de antigas normas constitucionais como infraconstitucionais.",
       "Recepção examina normas anteriores à nova ordem.",
-      "É mudança informal de sentido, sujeita aos limites da Constituição."
+      "Mutação constitucional é alteração informal do sentido da norma sem mudança textual, respeitados os limites interpretativos da Constituição."
     ],
     "legalBasis": "Teoria da mutação constitucional; CF, art. 60 (contraste)",
-    "reference": "Teoria da mutação constitucional; CF, art. 60 (contraste)",
+    "reference": "Teoria da mutação constitucional; CF, art. 60 (contraste); revisão editorial doutrinária (sem verificação bibliográfica independente)",
     "trap": "Mudança interpretativa não autoriza reescrever livremente a Constituição.",
     "sources": [
       {
@@ -563,8 +563,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": null
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DC-00014",
