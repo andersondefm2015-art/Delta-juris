@@ -1,28 +1,14 @@
-"A hipótese do art. 137, I, tem limite por período.",
-      "A alternativa correta é: Trinta dias. Fundamento: CF, art. 138, § 1º."
-    ],
-    "legalBasis": "CF, art. 138, § 1º",
-    "reference": "CF, art. 138, § 1º",
-    "trap": "Não confunda as atribuições e os prazos constitucionais: Trinta dias.",
-    "sources": [
-      {
-        "title": "Constituição Federal — Planalto",
-        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
-      }
-    ],
-    "status": "pendente_verificacao",
-    "reviewedAt": null
-  },
+[
   {
-    "id": "DC-00099",
-    "title": "Fiscalização das medidas excepcionais",
+    "id": "DC-00001",
+    "title": "Constituição rígida",
     "disc": "Direito Constitucional",
-    "topic": "Segurança pública e defesa do Estado",
-    "subtopic": "Fiscalização das medidas excepcionais",
+    "topic": "Teoria da Constituição e poder constituinte",
+    "subtopic": "Constituição rígida",
     "contentType": "legislacao",
     "court": "",
     "sumula": "",
-    "bank": "FUNDATEC",
+    "bank": "CEBRASPE",
     "careers": [
       "Delegado PC",
       "Delegado PF",
@@ -30,46 +16,40 @@
       "Promotor de Justiça",
       "Defensor Público"
     ],
-    "difficulty": "Intermediário",
-    "prompt": "Quem designa comissão de cinco membros para acompanhar e fiscalizar a execução das medidas referentes ao estado de defesa e ao estado de sítio?",
+    "difficulty": "Básico",
+    "prompt": "A Constituição de 1988 é rígida porque sua alteração formal exige procedimento mais solene que o da legislação ordinária.",
     "opts": [
-      "Mesa do Congresso Nacional, ouvidos os líderes partidários.",
-      "Presidente do STF.",
-      "Procurador-Geral da República.",
-      "Ministro da Defesa.",
-      "Presidente do TCU."
+      "Certo",
+      "Errado"
     ],
     "right": 0,
-    "comment": "A alternativa correta é: Mesa do Congresso Nacional, ouvidos os líderes partidários. Fundamento: CF, art. 140.",
+    "comment": "Correto. O rito de emenda exige votação em dois turnos em cada Casa, com quórum qualificado. Rigidez não significa imutabilidade.",
     "optionComments": [
-      "A alternativa correta é: Mesa do Congresso Nacional, ouvidos os líderes partidários. Fundamento: CF, art. 140.",
-      "Não é a autoridade indicada.",
-      "Não é a autoridade indicada.",
-      "Não é a autoridade indicada.",
-      "Não é a autoridade indicada."
+      "Correto. O rito de emenda exige votação em dois turnos em cada Casa, com quórum qualificado. Rigidez não significa imutabilidade.",
+      "Incorreto. O rito de emenda exige votação em dois turnos em cada Casa, com quórum qualificado. Rigidez não significa imutabilidade."
     ],
-    "legalBasis": "CF, art. 140",
-    "reference": "CF, art. 140",
-    "trap": "Não confunda as atribuições e os prazos constitucionais: Mesa do Congresso Nacional, ouvidos os líderes partidários.",
+    "legalBasis": "CF, art. 60, § 2º",
+    "reference": "CF, art. 60, § 2º",
+    "trap": "Não confundir rigidez com imutabilidade.",
     "sources": [
       {
         "title": "Constituição Federal — Planalto",
-        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": null
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
-    "id": "DC-00100",
-    "title": "Forças Armadas",
+    "id": "DC-00002",
+    "title": "Poder originário",
     "disc": "Direito Constitucional",
-    "topic": "Segurança pública e defesa do Estado",
-    "subtopic": "Forças Armadas",
-    "contentType": "legislacao",
+    "topic": "Teoria da Constituição e poder constituinte",
+    "subtopic": "Poder originário",
+    "contentType": "doutrina",
     "court": "",
     "sumula": "",
-    "bank": "FUNDATEC",
+    "bank": "CEBRASPE",
     "careers": [
       "Delegado PC",
       "Delegado PF",
@@ -78,33 +58,39 @@
       "Defensor Público"
     ],
     "difficulty": "Intermediário",
-    "prompt": "Quais instituições constituem as Forças Armadas?",
+    "prompt": "O poder constituinte originário está juridicamente subordinado ao procedimento de emenda previsto na Constituição anterior.",
     "opts": [
-      "Exército, Polícia Penal e Polícia Federal.",
-      "Marinha, Exército e Aeronáutica.",
-      "Polícia Federal, Exército e Marinha.",
-      "Polícias militares e corpos de bombeiros militares exclusivamente.",
-      "Marinha, Polícia Civil e Aeronáutica."
+      "Certo",
+      "Errado"
     ],
     "right": 1,
-    "comment": "A alternativa correta é: Marinha, Exército e Aeronáutica. Fundamento: CF, art. 142.",
+    "comment": "Correto. Na teoria clássica, o poder originário inaugura nova ordem jurídica, sem submissão ao rito de reforma anterior. Isso não exclui condicionamentos políticos e sociais.",
     "optionComments": [
-      "As duas polícias não integram as Forças Armadas.",
-      "A alternativa correta é: Marinha, Exército e Aeronáutica. Fundamento: CF, art. 142.",
-      "A PF não integra as Forças Armadas.",
-      "São forças auxiliares e reserva do Exército, não as três instituições do art. 142.",
-      "A Polícia Civil não integra as Forças Armadas."
+      "Incorreto. Na teoria clássica, o poder originário inaugura nova ordem jurídica, sem submissão ao rito de reforma anterior. Isso não exclui condicionamentos políticos e sociais.",
+      "Correto. Na teoria clássica, o poder originário inaugura nova ordem jurídica, sem submissão ao rito de reforma anterior. Isso não exclui condicionamentos políticos e sociais."
     ],
-    "legalBasis": "CF, art. 142",
-    "reference": "CF, art. 142",
-    "trap": "Não confunda as atribuições e os prazos constitucionais: Marinha, Exército e Aeronáutica.",
+    "legalBasis": "Teoria do poder constituinte; CF, art. 60 (contraste)",
+    "reference": "Teoria do poder constituinte; CF, art. 60 (contraste)",
+    "trap": "O rito de reforma vincula o poder derivado, não o originário.",
     "sources": [
       {
         "title": "Constituição Federal — Planalto",
-        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
     "status": "pendente_verificacao",
     "reviewedAt": null
-  }
-]
+  },
+  {
+    "id": "DC-00003",
+    "title": "Limite circunstancial",
+    "disc": "Direito Constitucional",
+    "topic": "Teoria da Constituição e poder constituinte",
+    "subtopic": "Limite circunstancial",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
