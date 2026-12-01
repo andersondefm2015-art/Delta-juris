@@ -1,0 +1,894 @@
+[
+  {
+    "id": "DCIV-00001",
+    "title": "Vacatio legis",
+    "disc": "Direito Civil",
+    "topic": "LINDB",
+    "subtopic": "Vacatio legis",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Salvo disposição contrária, a lei começa a vigorar no Brasil 45 dias depois de oficialmente publicada.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "O prazo geral interno é de 45 dias, ressalvada disposição contrária.",
+    "optionComments": [
+      "Correto. O prazo geral interno é de 45 dias, ressalvada disposição contrária.",
+      "Incorreto. O prazo geral interno é de 45 dias, ressalvada disposição contrária."
+    ],
+    "legalBasis": "LINDB, art. 1º",
+    "reference": "LINDB, art. 1º",
+    "trap": "O prazo geral interno é de 45 dias, ressalvada disposição contrária.",
+    "sources": [
+      {
+        "title": "LINDB, art. 1º",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00002",
+    "title": "Repristinação",
+    "disc": "Direito Civil",
+    "topic": "LINDB",
+    "subtopic": "Repristinação",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A revogação da lei revogadora restaura automaticamente a lei anterior.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "A repristinação depende de disposição em contrário.",
+    "optionComments": [
+      "Incorreto. A repristinação depende de disposição em contrário.",
+      "Correto. A repristinação depende de disposição em contrário."
+    ],
+    "legalBasis": "LINDB, art. 2º, § 3º",
+    "reference": "LINDB, art. 2º, § 3º",
+    "trap": "A repristinação depende de disposição em contrário.",
+    "sources": [
+      {
+        "title": "LINDB, art. 2º, § 3º",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00003",
+    "title": "Integração",
+    "disc": "Direito Civil",
+    "topic": "LINDB",
+    "subtopic": "Integração",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Na omissão da lei, o juiz decide mediante analogia, costumes e princípios gerais de direito.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "São os mecanismos de integração expressamente previstos na LINDB.",
+    "optionComments": [
+      "Correto. São os mecanismos de integração expressamente previstos na LINDB.",
+      "Incorreto. São os mecanismos de integração expressamente previstos na LINDB."
+    ],
+    "legalBasis": "LINDB, art. 4º",
+    "reference": "LINDB, art. 4º",
+    "trap": "São os mecanismos de integração expressamente previstos na LINDB.",
+    "sources": [
+      {
+        "title": "LINDB, art. 4º",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00004",
+    "title": "Direito adquirido",
+    "disc": "Direito Civil",
+    "topic": "LINDB",
+    "subtopic": "Direito adquirido",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A lei nova pode atingir livremente o direito adquirido por ter efeito imediato.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "O efeito imediato deve respeitar direito adquirido, ato jurídico perfeito e coisa julgada.",
+    "optionComments": [
+      "Incorreto. O efeito imediato deve respeitar direito adquirido, ato jurídico perfeito e coisa julgada.",
+      "Correto. O efeito imediato deve respeitar direito adquirido, ato jurídico perfeito e coisa julgada."
+    ],
+    "legalBasis": "LINDB, art. 6º",
+    "reference": "LINDB, art. 6º",
+    "trap": "O efeito imediato deve respeitar direito adquirido, ato jurídico perfeito e coisa julgada.",
+    "sources": [
+      {
+        "title": "LINDB, art. 6º",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00005",
+    "title": "Personalidade",
+    "disc": "Direito Civil",
+    "topic": "Pessoas naturais e direitos da personalidade",
+    "subtopic": "Personalidade",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A personalidade civil começa com o nascimento com vida, resguardados desde a concepção os direitos do nascituro.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "O dispositivo distingue início da personalidade e proteção do nascituro.",
+    "optionComments": [
+      "Correto. O dispositivo distingue início da personalidade e proteção do nascituro.",
+      "Incorreto. O dispositivo distingue início da personalidade e proteção do nascituro."
+    ],
+    "legalBasis": "CC, art. 2º",
+    "reference": "CC, art. 2º",
+    "trap": "O dispositivo distingue início da personalidade e proteção do nascituro.",
+    "sources": [
+      {
+        "title": "CC, art. 2º",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00006",
+    "title": "Incapacidade absoluta",
+    "disc": "Direito Civil",
+    "topic": "Pessoas naturais e direitos da personalidade",
+    "subtopic": "Incapacidade absoluta",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Uma pessoa adulta com deficiência é absolutamente incapaz apenas em razão da deficiência.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "A incapacidade absoluta restringe-se aos menores de 16 anos.",
+    "optionComments": [
+      "Incorreto. A incapacidade absoluta restringe-se aos menores de 16 anos.",
+      "Correto. A incapacidade absoluta restringe-se aos menores de 16 anos."
+    ],
+    "legalBasis": "CC, art. 3º",
+    "reference": "CC, art. 3º",
+    "trap": "A incapacidade absoluta restringe-se aos menores de 16 anos.",
+    "sources": [
+      {
+        "title": "CC, art. 3º",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00007",
+    "title": "Emancipação",
+    "disc": "Direito Civil",
+    "topic": "Pessoas naturais e direitos da personalidade",
+    "subtopic": "Emancipação",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A emancipação voluntária pelos pais de filho com 16 anos completos exige homologação judicial.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "A concessão parental por instrumento público independe de homologação judicial.",
+    "optionComments": [
+      "Incorreto. A concessão parental por instrumento público independe de homologação judicial.",
+      "Correto. A concessão parental por instrumento público independe de homologação judicial."
+    ],
+    "legalBasis": "CC, art. 5º, parágrafo único, I",
+    "reference": "CC, art. 5º, parágrafo único, I",
+    "trap": "A concessão parental por instrumento público independe de homologação judicial.",
+    "sources": [
+      {
+        "title": "CC, art. 5º, parágrafo único, I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00008",
+    "title": "Comoriência",
+    "disc": "Direito Civil",
+    "topic": "Pessoas naturais e direitos da personalidade",
+    "subtopic": "Comoriência",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Se não for possível determinar a precedência das mortes de pessoas falecidas na mesma ocasião, presumem-se simultâneas.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "A comoriência impede presumir uma ordem de falecimentos sem prova.",
+    "optionComments": [
+      "Correto. A comoriência impede presumir uma ordem de falecimentos sem prova.",
+      "Incorreto. A comoriência impede presumir uma ordem de falecimentos sem prova."
+    ],
+    "legalBasis": "CC, art. 8º",
+    "reference": "CC, art. 8º",
+    "trap": "A comoriência impede presumir uma ordem de falecimentos sem prova.",
+    "sources": [
+      {
+        "title": "CC, art. 8º",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00009",
+    "title": "Vigência no exterior",
+    "disc": "Direito Civil",
+    "topic": "LINDB",
+    "subtopic": "Vigência no exterior",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Quando admitida, a obrigatoriedade da lei brasileira em Estado estrangeiro começa, em regra, após qual prazo da publicação?",
+    "opts": [
+      "15 dias",
+      "30 dias",
+      "45 dias",
+      "3 meses",
+      "6 meses"
+    ],
+    "right": 3,
+    "comment": "A LINDB estabelece três meses para essa hipótese.",
+    "optionComments": [
+      "Incorreto. A LINDB estabelece três meses para essa hipótese.",
+      "Incorreto. A LINDB estabelece três meses para essa hipótese.",
+      "Incorreto. A LINDB estabelece três meses para essa hipótese.",
+      "Correto. A LINDB estabelece três meses para essa hipótese.",
+      "Incorreto. A LINDB estabelece três meses para essa hipótese."
+    ],
+    "legalBasis": "LINDB, art. 1º, § 1º",
+    "reference": "LINDB, art. 1º, § 1º",
+    "trap": "A LINDB estabelece três meses para essa hipótese.",
+    "sources": [
+      {
+        "title": "LINDB, art. 1º, § 1º",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00010",
+    "title": "Correção de lei",
+    "disc": "Direito Civil",
+    "topic": "LINDB",
+    "subtopic": "Correção de lei",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Uma lei já vigente recebe correção em seu texto. Para a LINDB, a correção é considerada:",
+    "opts": [
+      "Ato sem eficácia normativa",
+      "Lei nova",
+      "Revogação total obrigatória",
+      "Interpretação judicial",
+      "Costume jurídico"
+    ],
+    "right": 1,
+    "comment": "Correções a texto de lei em vigor consideram-se lei nova.",
+    "optionComments": [
+      "Incorreto. Correções a texto de lei em vigor consideram-se lei nova.",
+      "Correto. Correções a texto de lei em vigor consideram-se lei nova.",
+      "Incorreto. Correções a texto de lei em vigor consideram-se lei nova.",
+      "Incorreto. Correções a texto de lei em vigor consideram-se lei nova.",
+      "Incorreto. Correções a texto de lei em vigor consideram-se lei nova."
+    ],
+    "legalBasis": "LINDB, art. 1º, § 4º",
+    "reference": "LINDB, art. 1º, § 4º",
+    "trap": "Correções a texto de lei em vigor consideram-se lei nova.",
+    "sources": [
+      {
+        "title": "LINDB, art. 1º, § 4º",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00011",
+    "title": "Decisão administrativa",
+    "disc": "Direito Civil",
+    "topic": "LINDB",
+    "subtopic": "Decisão administrativa",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Uma autoridade pretende decidir exclusivamente com base em valores jurídicos abstratos. Qual exigência legal deve observar?",
+    "opts": [
+      "Dispensar motivação",
+      "Consultar sempre o Congresso",
+      "Considerar as consequências práticas da decisão",
+      "Ignorar alternativas disponíveis",
+      "Exigir autorização judicial prévia"
+    ],
+    "right": 2,
+    "comment": "O art. 20 exige consideração das consequências práticas.",
+    "optionComments": [
+      "Incorreto. O art. 20 exige consideração das consequências práticas.",
+      "Incorreto. O art. 20 exige consideração das consequências práticas.",
+      "Correto. O art. 20 exige consideração das consequências práticas.",
+      "Incorreto. O art. 20 exige consideração das consequências práticas.",
+      "Incorreto. O art. 20 exige consideração das consequências práticas."
+    ],
+    "legalBasis": "LINDB, art. 20",
+    "reference": "LINDB, art. 20",
+    "trap": "O art. 20 exige consideração das consequências práticas.",
+    "sources": [
+      {
+        "title": "LINDB, art. 20",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00012",
+    "title": "Responsabilidade pessoal",
+    "disc": "Direito Civil",
+    "topic": "LINDB",
+    "subtopic": "Responsabilidade pessoal",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Segundo o art. 28, o agente público responde pessoalmente por suas decisões ou opiniões técnicas em caso de:",
+    "opts": [
+      "Qualquer divergência interpretativa",
+      "Responsabilidade objetiva",
+      "Culpa leve necessariamente",
+      "Mero resultado desfavorável",
+      "Dolo ou erro grosseiro"
+    ],
+    "right": 4,
+    "comment": "O dispositivo exige dolo ou erro grosseiro para essa hipótese específica.",
+    "optionComments": [
+      "Incorreto. O dispositivo exige dolo ou erro grosseiro para essa hipótese específica.",
+      "Incorreto. O dispositivo exige dolo ou erro grosseiro para essa hipótese específica.",
+      "Incorreto. O dispositivo exige dolo ou erro grosseiro para essa hipótese específica.",
+      "Incorreto. O dispositivo exige dolo ou erro grosseiro para essa hipótese específica.",
+      "Correto. O dispositivo exige dolo ou erro grosseiro para essa hipótese específica."
+    ],
+    "legalBasis": "LINDB, art. 28",
+    "reference": "LINDB, art. 28",
+    "trap": "O dispositivo exige dolo ou erro grosseiro para essa hipótese específica.",
+    "sources": [
+      {
+        "title": "LINDB, art. 28",
+        "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00013",
+    "title": "Capacidade relativa",
+    "disc": "Direito Civil",
+    "topic": "Pessoas naturais e direitos da personalidade",
+    "subtopic": "Capacidade relativa",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Uma adolescente de 17 anos não emancipada é, quanto ao exercício pessoal dos atos civis:",
+    "opts": [
+      "Relativamente incapaz",
+      "Absolutamente incapaz",
+      "Plenamente capaz",
+      "Pessoa jurídica",
+      "Incapaz apenas após interdição"
+    ],
+    "right": 0,
+    "comment": "Os maiores de 16 e menores de 18 anos são relativamente incapazes.",
+    "optionComments": [
+      "Correto. Os maiores de 16 e menores de 18 anos são relativamente incapazes.",
+      "Incorreto. Os maiores de 16 e menores de 18 anos são relativamente incapazes.",
+      "Incorreto. Os maiores de 16 e menores de 18 anos são relativamente incapazes.",
+      "Incorreto. Os maiores de 16 e menores de 18 anos são relativamente incapazes.",
+      "Incorreto. Os maiores de 16 e menores de 18 anos são relativamente incapazes."
+    ],
+    "legalBasis": "CC, art. 4º, I",
+    "reference": "CC, art. 4º, I",
+    "trap": "Os maiores de 16 e menores de 18 anos são relativamente incapazes.",
+    "sources": [
+      {
+        "title": "CC, art. 4º, I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00014",
+    "title": "Emancipação por casamento",
+    "disc": "Direito Civil",
+    "topic": "Pessoas naturais e direitos da personalidade",
+    "subtopic": "Emancipação por casamento",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Uma adolescente de 17 anos contrai casamento válido. Qual efeito civil decorre do casamento?",
+    "opts": [
+      "Incapacidade absoluta",
+      "Capacidade somente para atos patrimoniais",
+      "Emancipação",
+      "Necessidade de emancipação judicial adicional",
+      "Suspensão da personalidade"
+    ],
+    "right": 2,
+    "comment": "O casamento é causa legal de cessação da incapacidade do menor.",
+    "optionComments": [
+      "Incorreto. O casamento é causa legal de cessação da incapacidade do menor.",
+      "Incorreto. O casamento é causa legal de cessação da incapacidade do menor.",
+      "Correto. O casamento é causa legal de cessação da incapacidade do menor.",
+      "Incorreto. O casamento é causa legal de cessação da incapacidade do menor.",
+      "Incorreto. O casamento é causa legal de cessação da incapacidade do menor."
+    ],
+    "legalBasis": "CC, art. 5º, parágrafo único, II",
+    "reference": "CC, art. 5º, parágrafo único, II",
+    "trap": "O casamento é causa legal de cessação da incapacidade do menor.",
+    "sources": [
+      {
+        "title": "CC, art. 5º, parágrafo único, II",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00015",
+    "title": "Morte presumida",
+    "disc": "Direito Civil",
+    "topic": "Pessoas naturais e direitos da personalidade",
+    "subtopic": "Morte presumida",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Após esgotadas as buscas, é extremamente provável a morte de pessoa em perigo de vida. Qual medida admite o Código Civil?",
+    "opts": [
+      "Somente declaração de ausência",
+      "Declaração de morte presumida sem decretação de ausência",
+      "Registro automático sem decisão",
+      "Presunção de incapacidade relativa",
+      "Emancipação judicial"
+    ],
+    "right": 1,
+    "comment": "A morte presumida pode ser declarada sem ausência, fixando-se a data provável da morte.",
+    "optionComments": [
+      "Incorreto. A morte presumida pode ser declarada sem ausência, fixando-se a data provável da morte.",
+      "Correto. A morte presumida pode ser declarada sem ausência, fixando-se a data provável da morte.",
+      "Incorreto. A morte presumida pode ser declarada sem ausência, fixando-se a data provável da morte.",
+      "Incorreto. A morte presumida pode ser declarada sem ausência, fixando-se a data provável da morte.",
+      "Incorreto. A morte presumida pode ser declarada sem ausência, fixando-se a data provável da morte."
+    ],
+    "legalBasis": "CC, art. 7º, I e parágrafo único",
+    "reference": "CC, art. 7º, I e parágrafo único",
+    "trap": "A morte presumida pode ser declarada sem ausência, fixando-se a data provável da morte.",
+    "sources": [
+      {
+        "title": "CC, art. 7º, I e parágrafo único",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00016",
+    "title": "Direitos da personalidade",
+    "disc": "Direito Civil",
+    "topic": "Pessoas naturais e direitos da personalidade",
+    "subtopic": "Direitos da personalidade",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Qual é a regra geral sobre os direitos da personalidade, ressalvadas as exceções legais?",
+    "opts": [
+      "Livre transmissão onerosa",
+      "Renúncia definitiva irrestrita",
+      "Prescrição anual de todos os direitos",
+      "Intransmissibilidade e irrenunciabilidade",
+      "Disponibilidade ilimitada"
+    ],
+    "right": 3,
+    "comment": "O art. 11 estabelece intransmissibilidade e irrenunciabilidade.",
+    "optionComments": [
+      "Incorreto. O art. 11 estabelece intransmissibilidade e irrenunciabilidade.",
+      "Incorreto. O art. 11 estabelece intransmissibilidade e irrenunciabilidade.",
+      "Incorreto. O art. 11 estabelece intransmissibilidade e irrenunciabilidade.",
+      "Correto. O art. 11 estabelece intransmissibilidade e irrenunciabilidade.",
+      "Incorreto. O art. 11 estabelece intransmissibilidade e irrenunciabilidade."
+    ],
+    "legalBasis": "CC, art. 11",
+    "reference": "CC, art. 11",
+    "trap": "O art. 11 estabelece intransmissibilidade e irrenunciabilidade.",
+    "sources": [
+      {
+        "title": "CC, art. 11",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00017",
+    "title": "Nome civil",
+    "disc": "Direito Civil",
+    "topic": "Pessoas naturais e direitos da personalidade",
+    "subtopic": "Nome civil",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O direito ao nome compreende:",
+    "opts": [
+      "Somente o prenome",
+      "Somente o sobrenome",
+      "Apenas o pseudônimo",
+      "Somente o nome empresarial",
+      "Prenome e sobrenome"
+    ],
+    "right": 4,
+    "comment": "O nome civil compreende prenome e sobrenome.",
+    "optionComments": [
+      "Incorreto. O nome civil compreende prenome e sobrenome.",
+      "Incorreto. O nome civil compreende prenome e sobrenome.",
+      "Incorreto. O nome civil compreende prenome e sobrenome.",
+      "Incorreto. O nome civil compreende prenome e sobrenome.",
+      "Correto. O nome civil compreende prenome e sobrenome."
+    ],
+    "legalBasis": "CC, art. 16",
+    "reference": "CC, art. 16",
+    "trap": "O nome civil compreende prenome e sobrenome.",
+    "sources": [
+      {
+        "title": "CC, art. 16",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00018",
+    "title": "Pseudônimo",
+    "disc": "Direito Civil",
+    "topic": "Pessoas naturais e direitos da personalidade",
+    "subtopic": "Pseudônimo",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O pseudônimo adotado para atividades lícitas recebe:",
+    "opts": [
+      "A proteção conferida ao nome",
+      "Proteção apenas mediante registro de marca",
+      "Proteção somente após a morte",
+      "Nenhuma proteção civil",
+      "Proteção exclusivamente penal"
+    ],
+    "right": 0,
+    "comment": "O pseudônimo lícito goza da proteção conferida ao nome.",
+    "optionComments": [
+      "Correto. O pseudônimo lícito goza da proteção conferida ao nome.",
+      "Incorreto. O pseudônimo lícito goza da proteção conferida ao nome.",
+      "Incorreto. O pseudônimo lícito goza da proteção conferida ao nome.",
+      "Incorreto. O pseudônimo lícito goza da proteção conferida ao nome.",
+      "Incorreto. O pseudônimo lícito goza da proteção conferida ao nome."
+    ],
+    "legalBasis": "CC, art. 19",
+    "reference": "CC, art. 19",
+    "trap": "O pseudônimo lícito goza da proteção conferida ao nome.",
+    "sources": [
+      {
+        "title": "CC, art. 19",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00019",
+    "title": "Nome em propaganda",
+    "disc": "Direito Civil",
+    "topic": "Pessoas naturais e direitos da personalidade",
+    "subtopic": "Nome em propaganda",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Uma empresa utiliza o nome de terceiro em propaganda comercial sem autorização. Segundo o Código Civil:",
+    "opts": [
+      "É permitido se não houver lucro",
+      "É permitido se o nome for comum",
+      "É vedado o uso sem autorização",
+      "É permitido se a pessoa for adulta",
+      "É permitido se não houver fotografia"
+    ],
+    "right": 2,
+    "comment": "O art. 18 veda o uso não autorizado do nome em propaganda comercial.",
+    "optionComments": [
+      "Incorreto. O art. 18 veda o uso não autorizado do nome em propaganda comercial.",
+      "Incorreto. O art. 18 veda o uso não autorizado do nome em propaganda comercial.",
+      "Correto. O art. 18 veda o uso não autorizado do nome em propaganda comercial.",
+      "Incorreto. O art. 18 veda o uso não autorizado do nome em propaganda comercial.",
+      "Incorreto. O art. 18 veda o uso não autorizado do nome em propaganda comercial."
+    ],
+    "legalBasis": "CC, art. 18",
+    "reference": "CC, art. 18",
+    "trap": "O art. 18 veda o uso não autorizado do nome em propaganda comercial.",
+    "sources": [
+      {
+        "title": "CC, art. 18",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00020",
+    "title": "Disposição do corpo",
+    "disc": "Direito Civil",
+    "topic": "Pessoas naturais e direitos da personalidade",
+    "subtopic": "Disposição do corpo",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Uma pessoa dispõe gratuitamente de seu corpo para fins científicos após a morte. Segundo o Código Civil, o ato é:",
+    "opts": [
+      "Sempre nulo",
+      "Válido e livremente revogável a qualquer tempo",
+      "Válido apenas se oneroso",
+      "Irrevogável desde a assinatura",
+      "Dependente de autorização legislativa individual"
+    ],
+    "right": 1,
+    "comment": "A disposição gratuita para finalidade científica ou altruística após a morte é válida e revogável.",
+    "optionComments": [
+      "Incorreto. A disposição gratuita para finalidade científica ou altruística após a morte é válida e revogável.",
+      "Correto. A disposição gratuita para finalidade científica ou altruística após a morte é válida e revogável.",
+      "Incorreto. A disposição gratuita para finalidade científica ou altruística após a morte é válida e revogável.",
+      "Incorreto. A disposição gratuita para finalidade científica ou altruística após a morte é válida e revogável.",
+      "Incorreto. A disposição gratuita para finalidade científica ou altruística após a morte é válida e revogável."
+    ],
+    "legalBasis": "CC, art. 14",
+    "reference": "CC, art. 14",
+    "trap": "A disposição gratuita para finalidade científica ou altruística após a morte é válida e revogável.",
+    "sources": [
+      {
+        "title": "CC, art. 14",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  }
+]
