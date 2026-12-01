@@ -1837,12 +1837,12 @@
     "trap": "A exigência constitucional não alcança os cargos em comissão de livre nomeação e exoneração.",
     "sources": [
       {
-        "title": "CF, art. 37, II",
+        "title": "Constituição Federal",
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00042",
@@ -1878,12 +1878,12 @@
     "trap": "A prorrogação é única e por período igual ao inicialmente fixado.",
     "sources": [
       {
-        "title": "CF, art. 37, III",
+        "title": "Constituição Federal",
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00043",
@@ -1919,12 +1919,12 @@
     "trap": "A avaliação especial por comissão é condição constitucional para aquisição da estabilidade.",
     "sources": [
       {
-        "title": "CF, art. 41, caput e § 4º",
+        "title": "Constituição Federal",
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00044",
@@ -1960,12 +1960,12 @@
     "trap": "Também há hipóteses de processo administrativo com ampla defesa e avaliação periódica de desempenho, além do art. 169.",
     "sources": [
       {
-        "title": "CF, arts. 41, § 1º, e 169, § 4º",
+        "title": "Constituição Federal",
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00045",
@@ -2001,12 +2001,12 @@
     "trap": "São exercidas exclusivamente por servidores ocupantes de cargo efetivo.",
     "sources": [
       {
-        "title": "CF, art. 37, V",
+        "title": "Constituição Federal",
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00046",
@@ -2042,12 +2042,12 @@
     "trap": "A contratação temporária não é autorização genérica para substituir o concurso.",
     "sources": [
       {
-        "title": "CF, art. 37, IX",
+        "title": "Constituição Federal",
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00047",
@@ -2083,12 +2083,12 @@
     "trap": "A dispensa de prova de culpa não elimina a necessidade de nexo causal entre atuação e dano.",
     "sources": [
       {
-        "title": "CF, art. 37, § 6º",
+        "title": "Constituição Federal",
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00048",
@@ -2114,22 +2114,22 @@
       "Errado"
     ],
     "right": 0,
-    "comment": "A responsabilidade regressiva não se confunde com a responsabilidade objetiva perante a vítima; a legislação pode dimensionar a culpa relevante.",
+    "comment": "O art. 37, § 6º, assegura o regresso em caso de dolo ou culpa do agente. Não se deve confundir essa regra constitucional com o regime específico de decisões e opiniões técnicas do art. 28 da LINDB.",
     "optionComments": [
-      "Correto. A responsabilidade regressiva não se confunde com a responsabilidade objetiva perante a vítima; a legislação pode dimensionar a culpa relevante.",
-      "Incorreto. A responsabilidade regressiva não se confunde com a responsabilidade objetiva perante a vítima; a legislação pode dimensionar a culpa relevante."
+      "Correto. O art. 37, § 6º, assegura o regresso em caso de dolo ou culpa do agente. Não se deve confundir essa regra constitucional com o regime específico de decisões e opiniões técnicas do art. 28 da LINDB.",
+      "Incorreto. O texto constitucional prevê dolo ou culpa."
     ],
     "legalBasis": "CF, art. 37, § 6º",
     "reference": "CF, art. 37, § 6º",
     "trap": "A responsabilidade regressiva não se confunde com a responsabilidade objetiva perante a vítima; a legislação pode dimensionar a culpa relevante.",
     "sources": [
       {
-        "title": "CF, art. 37, § 6º",
+        "title": "Constituição Federal",
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00049",
@@ -2171,12 +2171,12 @@
     "trap": "Cargos em comissão destinam-se apenas a direção, chefia e assessoramento.",
     "sources": [
       {
-        "title": "CF, art. 37, V",
+        "title": "Constituição Federal",
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00050",
@@ -2218,12 +2218,12 @@
     "trap": "A compatibilidade de horários é exigida para as hipóteses constitucionais de acumulação.",
     "sources": [
       {
-        "title": "CF, art. 37, XVI, c",
+        "title": "Constituição Federal",
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00051",
@@ -2265,12 +2265,12 @@
     "trap": "A invalidação judicial da demissão determina a reintegração.",
     "sources": [
       {
-        "title": "CF, art. 41, § 2º",
+        "title": "Constituição Federal",
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00052",
@@ -2312,12 +2312,12 @@
     "trap": "O servidor fica em disponibilidade até adequado aproveitamento em outro cargo.",
     "sources": [
       {
-        "title": "CF, art. 41, § 3º",
+        "title": "Constituição Federal",
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00053",
@@ -2359,12 +2359,12 @@
     "trap": "O art. 37, § 6º, prevê responsabilidade objetiva da pessoa jurídica perante terceiros.",
     "sources": [
       {
-        "title": "CF, art. 37, § 6º",
+        "title": "Constituição Federal",
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00054",
@@ -2406,12 +2406,12 @@
     "trap": "O dispositivo alcança pessoas jurídicas privadas prestadoras de serviços públicos.",
     "sources": [
       {
-        "title": "CF, art. 37, § 6º",
+        "title": "Constituição Federal",
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00055",
@@ -2487,13 +2487,13 @@
       "Revogação posterior da decisão"
     ],
     "right": 2,
-    "comment": "O art. 28 estabelece dolo ou erro grosseiro para decisões e opiniões técnicas.",
+    "comment": "O art. 28 da LINDB exige dolo ou erro grosseiro para responsabilização pessoal por decisões ou opiniões técnicas. A regra não equivale a imunidade geral do agente.",
     "optionComments": [
-      "Incorreto. O art. 28 estabelece dolo ou erro grosseiro para decisões e opiniões técnicas.",
-      "Incorreto. O art. 28 estabelece dolo ou erro grosseiro para decisões e opiniões técnicas.",
-      "Correto. O art. 28 estabelece dolo ou erro grosseiro para decisões e opiniões técnicas.",
-      "Incorreto. O art. 28 estabelece dolo ou erro grosseiro para decisões e opiniões técnicas.",
-      "Incorreto. O art. 28 estabelece dolo ou erro grosseiro para decisões e opiniões técnicas."
+      "Incorreto. Resultado desfavorável não basta.",
+      "Incorreto. Divergência interpretativa não basta por si só.",
+      "Correto. O art. 28 da LINDB exige dolo ou erro grosseiro para responsabilização pessoal por decisões ou opiniões técnicas. A regra não equivale a imunidade geral do agente.",
+      "Incorreto. A responsabilidade pessoal não é objetiva nessa hipótese.",
+      "Incorreto. Revogação posterior não demonstra dolo ou erro grosseiro."
     ],
     "legalBasis": "LINDB, art. 28",
     "reference": "LINDB, art. 28",
@@ -2504,8 +2504,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00057",
@@ -2547,12 +2547,12 @@
     "trap": "A causa exclusiva da vítima rompe o nexo causal necessário à responsabilidade.",
     "sources": [
       {
-        "title": "CF, art. 37, § 6º",
+        "title": "Constituição Federal",
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00058",
@@ -2594,12 +2594,12 @@
     "trap": "O regime de omissão exige atenção ao dever jurídico específico e às circunstâncias; não há solução automática para todos os casos.",
     "sources": [
       {
-        "title": "CF, art. 37, § 6º",
+        "title": "Constituição Federal",
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00059",
@@ -2641,12 +2641,12 @@
     "trap": "A publicidade integra os princípios expressos da Administração, ressalvados os sigilos legítimos.",
     "sources": [
       {
-        "title": "CF, art. 37, caput",
+        "title": "Constituição Federal",
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00060",
@@ -2688,12 +2688,12 @@
     "trap": "O art. 37, XI, estabelece o teto e os subtetos constitucionais.",
     "sources": [
       {
-        "title": "CF, art. 37, XI",
+        "title": "Constituição Federal",
         "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-01"
   },
   {
     "id": "DA-00061",
