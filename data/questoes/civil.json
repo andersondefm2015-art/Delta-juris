@@ -1782,5 +1782,897 @@
     ],
     "status": "pendente_verificacao",
     "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00041",
+    "title": "Prescrição",
+    "disc": "Direito Civil",
+    "topic": "Prescrição e decadência",
+    "subtopic": "Prescrição",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Violado o direito, nasce para o titular a pretensão, que pode extinguir-se pela prescrição.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "A prescrição atinge a pretensão nascida da violação do direito.",
+    "optionComments": [
+      "Correto. A prescrição atinge a pretensão nascida da violação do direito.",
+      "Incorreto. A prescrição atinge a pretensão nascida da violação do direito."
+    ],
+    "legalBasis": "CC, art. 189",
+    "reference": "CC, art. 189",
+    "trap": "A prescrição atinge a pretensão nascida da violação do direito.",
+    "sources": [
+      {
+        "title": "CC, art. 189",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00042",
+    "title": "Renúncia à prescrição",
+    "disc": "Direito Civil",
+    "topic": "Prescrição e decadência",
+    "subtopic": "Renúncia à prescrição",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "É válida a renúncia antecipada à prescrição, antes de consumado o prazo.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "A renúncia somente vale após consumada a prescrição e sem prejuízo de terceiro.",
+    "optionComments": [
+      "Incorreto. A renúncia somente vale após consumada a prescrição e sem prejuízo de terceiro.",
+      "Correto. A renúncia somente vale após consumada a prescrição e sem prejuízo de terceiro."
+    ],
+    "legalBasis": "CC, art. 191",
+    "reference": "CC, art. 191",
+    "trap": "A renúncia somente vale após consumada a prescrição e sem prejuízo de terceiro.",
+    "sources": [
+      {
+        "title": "CC, art. 191",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00043",
+    "title": "Prazos prescricionais",
+    "disc": "Direito Civil",
+    "topic": "Prescrição e decadência",
+    "subtopic": "Prazos prescricionais",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "As partes podem reduzir convencionalmente os prazos legais de prescrição.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "Os prazos prescricionais não podem ser alterados por acordo.",
+    "optionComments": [
+      "Incorreto. Os prazos prescricionais não podem ser alterados por acordo.",
+      "Correto. Os prazos prescricionais não podem ser alterados por acordo."
+    ],
+    "legalBasis": "CC, art. 192",
+    "reference": "CC, art. 192",
+    "trap": "Os prazos prescricionais não podem ser alterados por acordo.",
+    "sources": [
+      {
+        "title": "CC, art. 192",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00044",
+    "title": "Impedimento da prescrição",
+    "disc": "Direito Civil",
+    "topic": "Prescrição e decadência",
+    "subtopic": "Impedimento da prescrição",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Não corre prescrição entre os cônjuges na constância da sociedade conjugal.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "A sociedade conjugal constitui causa legal de impedimento ou suspensão.",
+    "optionComments": [
+      "Correto. A sociedade conjugal constitui causa legal de impedimento ou suspensão.",
+      "Incorreto. A sociedade conjugal constitui causa legal de impedimento ou suspensão."
+    ],
+    "legalBasis": "CC, art. 197",
+    "reference": "CC, art. 197",
+    "trap": "A sociedade conjugal constitui causa legal de impedimento ou suspensão.",
+    "sources": [
+      {
+        "title": "CC, art. 197",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00045",
+    "title": "Interrupção",
+    "disc": "Direito Civil",
+    "topic": "Prescrição e decadência",
+    "subtopic": "Interrupção",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A interrupção da prescrição pode ocorrer ilimitadas vezes para a mesma pretensão.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "A interrupção somente pode ocorrer uma vez.",
+    "optionComments": [
+      "Incorreto. A interrupção somente pode ocorrer uma vez.",
+      "Correto. A interrupção somente pode ocorrer uma vez."
+    ],
+    "legalBasis": "CC, art. 202",
+    "reference": "CC, art. 202",
+    "trap": "A interrupção somente pode ocorrer uma vez.",
+    "sources": [
+      {
+        "title": "CC, art. 202",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00046",
+    "title": "Prescrição intercorrente",
+    "disc": "Direito Civil",
+    "topic": "Prescrição e decadência",
+    "subtopic": "Prescrição intercorrente",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A prescrição intercorrente observa o mesmo prazo da prescrição da pretensão.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "O prazo é o mesmo, observadas as causas legais e o art. 921 do CPC.",
+    "optionComments": [
+      "Correto. O prazo é o mesmo, observadas as causas legais e o art. 921 do CPC.",
+      "Incorreto. O prazo é o mesmo, observadas as causas legais e o art. 921 do CPC."
+    ],
+    "legalBasis": "CC, art. 206-A",
+    "reference": "CC, art. 206-A",
+    "trap": "O prazo é o mesmo, observadas as causas legais e o art. 921 do CPC.",
+    "sources": [
+      {
+        "title": "CC, art. 206-A",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00047",
+    "title": "Decadência legal",
+    "disc": "Direito Civil",
+    "topic": "Prescrição e decadência",
+    "subtopic": "Decadência legal",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O juiz deve conhecer de ofício a decadência estabelecida em lei.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "A decadência legal deve ser conhecida de ofício.",
+    "optionComments": [
+      "Correto. A decadência legal deve ser conhecida de ofício.",
+      "Incorreto. A decadência legal deve ser conhecida de ofício."
+    ],
+    "legalBasis": "CC, art. 210",
+    "reference": "CC, art. 210",
+    "trap": "A decadência legal deve ser conhecida de ofício.",
+    "sources": [
+      {
+        "title": "CC, art. 210",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00048",
+    "title": "Decadência convencional",
+    "disc": "Direito Civil",
+    "topic": "Prescrição e decadência",
+    "subtopic": "Decadência convencional",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O juiz pode suprir de ofício a falta de alegação da decadência convencional.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "A parte beneficiada pode alegá-la em qualquer grau, mas o juiz não pode suprir a alegação.",
+    "optionComments": [
+      "Incorreto. A parte beneficiada pode alegá-la em qualquer grau, mas o juiz não pode suprir a alegação.",
+      "Correto. A parte beneficiada pode alegá-la em qualquer grau, mas o juiz não pode suprir a alegação."
+    ],
+    "legalBasis": "CC, art. 211",
+    "reference": "CC, art. 211",
+    "trap": "A parte beneficiada pode alegá-la em qualquer grau, mas o juiz não pode suprir a alegação.",
+    "sources": [
+      {
+        "title": "CC, art. 211",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00049",
+    "title": "Prazo geral",
+    "disc": "Direito Civil",
+    "topic": "Prescrição e decadência",
+    "subtopic": "Prazo geral",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Não havendo prazo prescricional específico, qual prazo se aplica à pretensão?",
+    "opts": [
+      "Dez anos",
+      "Cinco anos",
+      "Três anos",
+      "Dois anos",
+      "Um ano"
+    ],
+    "right": 0,
+    "comment": "O prazo geral é decenal; os demais dependem de previsão específica.",
+    "optionComments": [
+      "Correto. O prazo geral é decenal; os demais dependem de previsão específica.",
+      "Incorreto. O prazo geral é decenal; os demais dependem de previsão específica.",
+      "Incorreto. O prazo geral é decenal; os demais dependem de previsão específica.",
+      "Incorreto. O prazo geral é decenal; os demais dependem de previsão específica.",
+      "Incorreto. O prazo geral é decenal; os demais dependem de previsão específica."
+    ],
+    "legalBasis": "CC, art. 205",
+    "reference": "CC, art. 205",
+    "trap": "O prazo geral é decenal; os demais dependem de previsão específica.",
+    "sources": [
+      {
+        "title": "CC, art. 205",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00050",
+    "title": "Decadência e renúncia",
+    "disc": "Direito Civil",
+    "topic": "Prescrição e decadência",
+    "subtopic": "Decadência e renúncia",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Uma parte renuncia à decadência fixada em lei. Qual a consequência?",
+    "opts": [
+      "A renúncia converte decadência em prescrição",
+      "A renúncia é nula",
+      "A renúncia é válida após o prazo",
+      "A renúncia depende apenas de escritura",
+      "A renúncia interrompe o prazo"
+    ],
+    "right": 1,
+    "comment": "A decadência legal não admite renúncia.",
+    "optionComments": [
+      "Incorreto. A decadência legal não admite renúncia.",
+      "Correto. A decadência legal não admite renúncia.",
+      "Incorreto. A decadência legal não admite renúncia.",
+      "Incorreto. A decadência legal não admite renúncia.",
+      "Incorreto. A decadência legal não admite renúncia."
+    ],
+    "legalBasis": "CC, art. 209",
+    "reference": "CC, art. 209",
+    "trap": "A decadência legal não admite renúncia.",
+    "sources": [
+      {
+        "title": "CC, art. 209",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00051",
+    "title": "Solidariedade",
+    "disc": "Direito Civil",
+    "topic": "Obrigações",
+    "subtopic": "Solidariedade",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Dois devedores assumem obrigação divisível, sem cláusula de solidariedade ou previsão legal. Qual regra se aplica?",
+    "opts": [
+      "A solidariedade decorre do número de devedores",
+      "A solidariedade é presumida até prova contrária",
+      "A solidariedade não se presume",
+      "A solidariedade é automática",
+      "A solidariedade decorre da divisibilidade"
+    ],
+    "right": 2,
+    "comment": "A solidariedade resulta da lei ou da vontade das partes.",
+    "optionComments": [
+      "Incorreto. A solidariedade resulta da lei ou da vontade das partes.",
+      "Incorreto. A solidariedade resulta da lei ou da vontade das partes.",
+      "Correto. A solidariedade resulta da lei ou da vontade das partes.",
+      "Incorreto. A solidariedade resulta da lei ou da vontade das partes.",
+      "Incorreto. A solidariedade resulta da lei ou da vontade das partes."
+    ],
+    "legalBasis": "CC, art. 265",
+    "reference": "CC, art. 265",
+    "trap": "A solidariedade resulta da lei ou da vontade das partes.",
+    "sources": [
+      {
+        "title": "CC, art. 265",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00052",
+    "title": "Solidariedade passiva",
+    "disc": "Direito Civil",
+    "topic": "Obrigações",
+    "subtopic": "Solidariedade passiva",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Em dívida solidária de R$ 30 mil, o credor cobra integralmente um dos três devedores. Qual a solução?",
+    "opts": [
+      "Deve cobrar todos simultaneamente",
+      "Deve primeiro dividir judicialmente a dívida",
+      "A cobrança extingue a solidariedade dos demais",
+      "A cobrança integral é admitida",
+      "Só pode cobrar R$ 10 mil"
+    ],
+    "right": 3,
+    "comment": "O credor pode exigir de um ou alguns devedores a dívida comum, parcial ou totalmente.",
+    "optionComments": [
+      "Incorreto. O credor pode exigir de um ou alguns devedores a dívida comum, parcial ou totalmente.",
+      "Incorreto. O credor pode exigir de um ou alguns devedores a dívida comum, parcial ou totalmente.",
+      "Incorreto. O credor pode exigir de um ou alguns devedores a dívida comum, parcial ou totalmente.",
+      "Correto. O credor pode exigir de um ou alguns devedores a dívida comum, parcial ou totalmente.",
+      "Incorreto. O credor pode exigir de um ou alguns devedores a dívida comum, parcial ou totalmente."
+    ],
+    "legalBasis": "CC, art. 275",
+    "reference": "CC, art. 275",
+    "trap": "O credor pode exigir de um ou alguns devedores a dívida comum, parcial ou totalmente.",
+    "sources": [
+      {
+        "title": "CC, art. 275",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00053",
+    "title": "Obrigação de dar",
+    "disc": "Direito Civil",
+    "topic": "Obrigações",
+    "subtopic": "Obrigação de dar",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Antes da tradição, coisa certa perece sem culpa do devedor. Qual consequência?",
+    "opts": [
+      "O devedor deve sempre pagar perdas e danos",
+      "O credor deve pagar integralmente o preço",
+      "O devedor deve entregar coisa diversa",
+      "A obrigação torna-se solidária",
+      "Resolve-se a obrigação para ambas as partes"
+    ],
+    "right": 4,
+    "comment": "Sem culpa e antes da tradição, a obrigação se resolve.",
+    "optionComments": [
+      "Incorreto. Sem culpa e antes da tradição, a obrigação se resolve.",
+      "Incorreto. Sem culpa e antes da tradição, a obrigação se resolve.",
+      "Incorreto. Sem culpa e antes da tradição, a obrigação se resolve.",
+      "Incorreto. Sem culpa e antes da tradição, a obrigação se resolve.",
+      "Correto. Sem culpa e antes da tradição, a obrigação se resolve."
+    ],
+    "legalBasis": "CC, art. 234",
+    "reference": "CC, art. 234",
+    "trap": "Sem culpa e antes da tradição, a obrigação se resolve.",
+    "sources": [
+      {
+        "title": "CC, art. 234",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00054",
+    "title": "Obrigação de fazer",
+    "disc": "Direito Civil",
+    "topic": "Obrigações",
+    "subtopic": "Obrigação de fazer",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Prestação fungível não é executada pelo devedor em mora. Qual faculdade tem o credor?",
+    "opts": [
+      "Mandar executá-la por terceiro à custa do devedor",
+      "Exigir necessariamente execução pessoal",
+      "Renunciar obrigatoriamente às perdas e danos",
+      "Converter a obrigação em solidariedade",
+      "Aguardar indefinidamente a execução"
+    ],
+    "right": 0,
+    "comment": "A prestação fungível pode ser executada por terceiro à custa do devedor, sem prejuízo da indenização cabível.",
+    "optionComments": [
+      "Correto. A prestação fungível pode ser executada por terceiro à custa do devedor, sem prejuízo da indenização cabível.",
+      "Incorreto. A prestação fungível pode ser executada por terceiro à custa do devedor, sem prejuízo da indenização cabível.",
+      "Incorreto. A prestação fungível pode ser executada por terceiro à custa do devedor, sem prejuízo da indenização cabível.",
+      "Incorreto. A prestação fungível pode ser executada por terceiro à custa do devedor, sem prejuízo da indenização cabível.",
+      "Incorreto. A prestação fungível pode ser executada por terceiro à custa do devedor, sem prejuízo da indenização cabível."
+    ],
+    "legalBasis": "CC, art. 249",
+    "reference": "CC, art. 249",
+    "trap": "A prestação fungível pode ser executada por terceiro à custa do devedor, sem prejuízo da indenização cabível.",
+    "sources": [
+      {
+        "title": "CC, art. 249",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00055",
+    "title": "Obrigação de não fazer",
+    "disc": "Direito Civil",
+    "topic": "Obrigações",
+    "subtopic": "Obrigação de não fazer",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Sem culpa do devedor, torna-se impossível abster-se do ato prometido. Qual efeito?",
+    "opts": [
+      "O credor pode exigir cumprimento impossível",
+      "Extingue-se a obrigação",
+      "Há multa obrigatória",
+      "Há responsabilidade objetiva automática",
+      "Converte-se em obrigação solidária"
+    ],
+    "right": 1,
+    "comment": "A impossibilidade sem culpa extingue a obrigação de não fazer.",
+    "optionComments": [
+      "Incorreto. A impossibilidade sem culpa extingue a obrigação de não fazer.",
+      "Correto. A impossibilidade sem culpa extingue a obrigação de não fazer.",
+      "Incorreto. A impossibilidade sem culpa extingue a obrigação de não fazer.",
+      "Incorreto. A impossibilidade sem culpa extingue a obrigação de não fazer.",
+      "Incorreto. A impossibilidade sem culpa extingue a obrigação de não fazer."
+    ],
+    "legalBasis": "CC, art. 250",
+    "reference": "CC, art. 250",
+    "trap": "A impossibilidade sem culpa extingue a obrigação de não fazer.",
+    "sources": [
+      {
+        "title": "CC, art. 250",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00056",
+    "title": "Pagamento",
+    "disc": "Direito Civil",
+    "topic": "Obrigações",
+    "subtopic": "Pagamento",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O devedor paga a terceiro sem poderes para receber. Em que hipótese o pagamento pode valer?",
+    "opts": [
+      "Somente se houver solidariedade",
+      "Nunca, mesmo se ratificado",
+      "Se ratificado pelo credor ou na medida em que reverter em seu proveito",
+      "Sempre que o terceiro emitir recibo",
+      "Sempre que o devedor agir com pressa"
+    ],
+    "right": 2,
+    "comment": "O pagamento deve ser feito ao credor ou representante, ressalvadas ratificação e proveito.",
+    "optionComments": [
+      "Incorreto. O pagamento deve ser feito ao credor ou representante, ressalvadas ratificação e proveito.",
+      "Incorreto. O pagamento deve ser feito ao credor ou representante, ressalvadas ratificação e proveito.",
+      "Correto. O pagamento deve ser feito ao credor ou representante, ressalvadas ratificação e proveito.",
+      "Incorreto. O pagamento deve ser feito ao credor ou representante, ressalvadas ratificação e proveito.",
+      "Incorreto. O pagamento deve ser feito ao credor ou representante, ressalvadas ratificação e proveito."
+    ],
+    "legalBasis": "CC, art. 308",
+    "reference": "CC, art. 308",
+    "trap": "O pagamento deve ser feito ao credor ou representante, ressalvadas ratificação e proveito.",
+    "sources": [
+      {
+        "title": "CC, art. 308",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00057",
+    "title": "Mora",
+    "disc": "Direito Civil",
+    "topic": "Obrigações",
+    "subtopic": "Mora",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Obrigação positiva, líquida e com vencimento certo não é cumprida no termo. Como se constitui a mora?",
+    "opts": [
+      "Somente por protesto",
+      "Somente por interpelação extrajudicial",
+      "Somente após sentença",
+      "De pleno direito",
+      "Apenas por citação judicial"
+    ],
+    "right": 3,
+    "comment": "O inadimplemento no termo constitui mora de pleno direito.",
+    "optionComments": [
+      "Incorreto. O inadimplemento no termo constitui mora de pleno direito.",
+      "Incorreto. O inadimplemento no termo constitui mora de pleno direito.",
+      "Incorreto. O inadimplemento no termo constitui mora de pleno direito.",
+      "Correto. O inadimplemento no termo constitui mora de pleno direito.",
+      "Incorreto. O inadimplemento no termo constitui mora de pleno direito."
+    ],
+    "legalBasis": "CC, art. 397",
+    "reference": "CC, art. 397",
+    "trap": "O inadimplemento no termo constitui mora de pleno direito.",
+    "sources": [
+      {
+        "title": "CC, art. 397",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00058",
+    "title": "Perdas e danos",
+    "disc": "Direito Civil",
+    "topic": "Obrigações",
+    "subtopic": "Perdas e danos",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Salvo exceção legal, quais parcelas integram perdas e danos?",
+    "opts": [
+      "Apenas dano emergente",
+      "Apenas lucro cessante",
+      "Somente multa contratual",
+      "Somente despesas judiciais",
+      "Dano emergente e lucro razoavelmente cessante"
+    ],
+    "right": 4,
+    "comment": "A reparação abrange o que efetivamente se perdeu e o que razoavelmente se deixou de lucrar.",
+    "optionComments": [
+      "Incorreto. A reparação abrange o que efetivamente se perdeu e o que razoavelmente se deixou de lucrar.",
+      "Incorreto. A reparação abrange o que efetivamente se perdeu e o que razoavelmente se deixou de lucrar.",
+      "Incorreto. A reparação abrange o que efetivamente se perdeu e o que razoavelmente se deixou de lucrar.",
+      "Incorreto. A reparação abrange o que efetivamente se perdeu e o que razoavelmente se deixou de lucrar.",
+      "Correto. A reparação abrange o que efetivamente se perdeu e o que razoavelmente se deixou de lucrar."
+    ],
+    "legalBasis": "CC, art. 402",
+    "reference": "CC, art. 402",
+    "trap": "A reparação abrange o que efetivamente se perdeu e o que razoavelmente se deixou de lucrar.",
+    "sources": [
+      {
+        "title": "CC, art. 402",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00059",
+    "title": "Cláusula penal",
+    "disc": "Direito Civil",
+    "topic": "Obrigações",
+    "subtopic": "Cláusula penal",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Uma obrigação principal vale R$ 10 mil. Qual limite legal da cláusula penal?",
+    "opts": [
+      "R$ 10 mil",
+      "R$ 20 mil",
+      "R$ 30 mil",
+      "R$ 50 mil",
+      "Não existe limite legal"
+    ],
+    "right": 0,
+    "comment": "A cominação não pode exceder o valor da obrigação principal.",
+    "optionComments": [
+      "Correto. A cominação não pode exceder o valor da obrigação principal.",
+      "Incorreto. A cominação não pode exceder o valor da obrigação principal.",
+      "Incorreto. A cominação não pode exceder o valor da obrigação principal.",
+      "Incorreto. A cominação não pode exceder o valor da obrigação principal.",
+      "Incorreto. A cominação não pode exceder o valor da obrigação principal."
+    ],
+    "legalBasis": "CC, art. 412",
+    "reference": "CC, art. 412",
+    "trap": "A cominação não pode exceder o valor da obrigação principal.",
+    "sources": [
+      {
+        "title": "CC, art. 412",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DCIV-00060",
+    "title": "Arras penitenciais",
+    "disc": "Direito Civil",
+    "topic": "Obrigações",
+    "subtopic": "Arras penitenciais",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Contrato prevê direito de arrependimento e arras. Qual função das arras nessa hipótese?",
+    "opts": [
+      "Sem qualquer efeito patrimonial",
+      "Exclusivamente indenizatória, sem indenização suplementar",
+      "Exclusivamente confirmatória, com indenização suplementar obrigatória",
+      "Punitiva criminal",
+      "Constitutiva de garantia real"
+    ],
+    "right": 1,
+    "comment": "Havendo direito de arrependimento, as arras têm função exclusivamente indenizatória, sem indenização suplementar.",
+    "optionComments": [
+      "Incorreto. Havendo direito de arrependimento, as arras têm função exclusivamente indenizatória, sem indenização suplementar.",
+      "Correto. Havendo direito de arrependimento, as arras têm função exclusivamente indenizatória, sem indenização suplementar.",
+      "Incorreto. Havendo direito de arrependimento, as arras têm função exclusivamente indenizatória, sem indenização suplementar.",
+      "Incorreto. Havendo direito de arrependimento, as arras têm função exclusivamente indenizatória, sem indenização suplementar.",
+      "Incorreto. Havendo direito de arrependimento, as arras têm função exclusivamente indenizatória, sem indenização suplementar."
+    ],
+    "legalBasis": "CC, art. 420",
+    "reference": "CC, art. 420",
+    "trap": "Havendo direito de arrependimento, as arras têm função exclusivamente indenizatória, sem indenização suplementar.",
+    "sources": [
+      {
+        "title": "CC, art. 420",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
   }
 ]
