@@ -3566,5 +3566,897 @@
     ],
     "status": "pendente_verificacao",
     "reviewedAt": ""
+  },
+  {
+    "id": "DA-00081",
+    "title": "Dolo",
+    "disc": "Direito Administrativo",
+    "topic": "Improbidade administrativa",
+    "subtopic": "Dolo",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A mera voluntariedade do agente, sem vontade livre e consciente de alcançar o resultado ilícito tipificado, basta para caracterizar improbidade administrativa.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "Correto. A lei exige dolo, não bastando a mera voluntariedade.",
+    "optionComments": [
+      "Incorreto. A lei exige dolo, não bastando a mera voluntariedade.",
+      "Correto. A lei exige dolo, não bastando a mera voluntariedade."
+    ],
+    "legalBasis": "Lei 8.429/1992, art. 1º, § 2º",
+    "reference": "Lei 8.429/1992, art. 1º, § 2º",
+    "trap": "Correto. A lei exige dolo, não bastando a mera voluntariedade.",
+    "sources": [
+      {
+        "title": "Lei 8.429/1992, art. 1º, § 2º",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00082",
+    "title": "Dano efetivo",
+    "disc": "Direito Administrativo",
+    "topic": "Improbidade administrativa",
+    "subtopic": "Dano efetivo",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Para a configuração do ato de improbidade do art. 10, exige-se perda patrimonial efetiva e comprovada.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "Correto. O art. 10 exige dano efetivo e comprovado, além do dolo.",
+    "optionComments": [
+      "Correto. O art. 10 exige dano efetivo e comprovado, além do dolo.",
+      "Incorreto. O art. 10 exige dano efetivo e comprovado, além do dolo."
+    ],
+    "legalBasis": "Lei 8.429/1992, art. 10",
+    "reference": "Lei 8.429/1992, art. 10",
+    "trap": "Correto. O art. 10 exige dano efetivo e comprovado, além do dolo.",
+    "sources": [
+      {
+        "title": "Lei 8.429/1992, art. 10",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00083",
+    "title": "Divergência interpretativa",
+    "disc": "Direito Administrativo",
+    "topic": "Improbidade administrativa",
+    "subtopic": "Divergência interpretativa",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A divergência interpretativa da lei baseada em jurisprudência, ainda que não pacificada, configura automaticamente improbidade se posteriormente rejeitada pelo Judiciário.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "Correto. A divergência interpretativa descrita no art. 1º, § 8º, não configura improbidade por si só.",
+    "optionComments": [
+      "Incorreto. A divergência interpretativa descrita no art. 1º, § 8º, não configura improbidade por si só.",
+      "Correto. A divergência interpretativa descrita no art. 1º, § 8º, não configura improbidade por si só."
+    ],
+    "legalBasis": "Lei 8.429/1992, art. 1º, § 8º",
+    "reference": "Lei 8.429/1992, art. 1º, § 8º",
+    "trap": "Correto. A divergência interpretativa descrita no art. 1º, § 8º, não configura improbidade por si só.",
+    "sources": [
+      {
+        "title": "Lei 8.429/1992, art. 1º, § 8º",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00084",
+    "title": "Terceiro",
+    "disc": "Direito Administrativo",
+    "topic": "Improbidade administrativa",
+    "subtopic": "Terceiro",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O particular que induz dolosamente a prática de ato de improbidade pode sujeitar-se às disposições da lei, mesmo sem ser agente público.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "Correto. O art. 3º alcança quem induz ou concorre dolosamente.",
+    "optionComments": [
+      "Correto. O art. 3º alcança quem induz ou concorre dolosamente.",
+      "Incorreto. O art. 3º alcança quem induz ou concorre dolosamente."
+    ],
+    "legalBasis": "Lei 8.429/1992, art. 3º",
+    "reference": "Lei 8.429/1992, art. 3º",
+    "trap": "Correto. O art. 3º alcança quem induz ou concorre dolosamente.",
+    "sources": [
+      {
+        "title": "Lei 8.429/1992, art. 3º",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00085",
+    "title": "Serviço adequado",
+    "disc": "Direito Administrativo",
+    "topic": "Serviços públicos",
+    "subtopic": "Serviço adequado",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A modicidade das tarifas integra o conceito legal de serviço adequado.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "Correto. A modicidade é uma das condições expressas do serviço adequado.",
+    "optionComments": [
+      "Correto. A modicidade é uma das condições expressas do serviço adequado.",
+      "Incorreto. A modicidade é uma das condições expressas do serviço adequado."
+    ],
+    "legalBasis": "Lei 8.987/1995, art. 6º, § 1º",
+    "reference": "Lei 8.987/1995, art. 6º, § 1º",
+    "trap": "Correto. A modicidade é uma das condições expressas do serviço adequado.",
+    "sources": [
+      {
+        "title": "Lei 8.987/1995, art. 6º, § 1º",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00086",
+    "title": "Emergência",
+    "disc": "Direito Administrativo",
+    "topic": "Serviços públicos",
+    "subtopic": "Emergência",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A interrupção do serviço público concedido em situação de emergência caracteriza necessariamente descontinuidade ilícita.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 1,
+    "comment": "Correto. A interrupção em emergência é ressalvada pelo art. 6º, § 3º.",
+    "optionComments": [
+      "Incorreto. A interrupção em emergência é ressalvada pelo art. 6º, § 3º.",
+      "Correto. A interrupção em emergência é ressalvada pelo art. 6º, § 3º."
+    ],
+    "legalBasis": "Lei 8.987/1995, art. 6º, § 3º",
+    "reference": "Lei 8.987/1995, art. 6º, § 3º",
+    "trap": "Correto. A interrupção em emergência é ressalvada pelo art. 6º, § 3º.",
+    "sources": [
+      {
+        "title": "Lei 8.987/1995, art. 6º, § 3º",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00087",
+    "title": "Controle externo",
+    "disc": "Direito Administrativo",
+    "topic": "Controle da Administração",
+    "subtopic": "Controle externo",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O controle externo federal é exercido pelo Congresso Nacional com o auxílio do Tribunal de Contas da União.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "Correto. A competência constitucional é do Congresso, auxiliado pelo TCU.",
+    "optionComments": [
+      "Correto. A competência constitucional é do Congresso, auxiliado pelo TCU.",
+      "Incorreto. A competência constitucional é do Congresso, auxiliado pelo TCU."
+    ],
+    "legalBasis": "CF, art. 71",
+    "reference": "CF, art. 71",
+    "trap": "Correto. A competência constitucional é do Congresso, auxiliado pelo TCU.",
+    "sources": [
+      {
+        "title": "CF, art. 71",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00088",
+    "title": "Controle interno",
+    "disc": "Direito Administrativo",
+    "topic": "Controle da Administração",
+    "subtopic": "Controle interno",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "CEBRASPE",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O responsável pelo controle interno que conhece irregularidade e deixa de comunicá-la ao TCU pode responder solidariamente.",
+    "opts": [
+      "Certo",
+      "Errado"
+    ],
+    "right": 0,
+    "comment": "Correto. O art. 74, § 1º, prevê responsabilidade solidária pela omissão.",
+    "optionComments": [
+      "Correto. O art. 74, § 1º, prevê responsabilidade solidária pela omissão.",
+      "Incorreto. O art. 74, § 1º, prevê responsabilidade solidária pela omissão."
+    ],
+    "legalBasis": "CF, art. 74, § 1º",
+    "reference": "CF, art. 74, § 1º",
+    "trap": "Correto. O art. 74, § 1º, prevê responsabilidade solidária pela omissão.",
+    "sources": [
+      {
+        "title": "CF, art. 74, § 1º",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00089",
+    "title": "Enriquecimento ilícito",
+    "disc": "Direito Administrativo",
+    "topic": "Improbidade administrativa",
+    "subtopic": "Enriquecimento ilícito",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Um servidor recebe dolosamente vantagem econômica indevida para facilitar contrato administrativo. Qual enquadramento é diretamente aplicável ao recebimento da vantagem?",
+    "opts": [
+      "Art. 10, independentemente de dano",
+      "Art. 9º, enriquecimento ilícito",
+      "Mera irregularidade formal",
+      "Responsabilidade exclusivamente civil contratual",
+      "Ato lícito se o contrato for executado"
+    ],
+    "right": 1,
+    "comment": "O recebimento de vantagem indevida em razão da função caracteriza enriquecimento ilícito doloso.",
+    "optionComments": [
+      "O art. 10 exige dano efetivo.",
+      "O recebimento de vantagem indevida em razão da função caracteriza enriquecimento ilícito doloso.",
+      "Há vantagem indevida dolosa.",
+      "A conduta pode configurar improbidade.",
+      "A execução não legitima a vantagem."
+    ],
+    "legalBasis": "Lei 8.429/1992, art. 9º, I",
+    "reference": "Lei 8.429/1992, art. 9º, I",
+    "trap": "O recebimento de vantagem indevida em razão da função caracteriza enriquecimento ilícito doloso.",
+    "sources": [
+      {
+        "title": "Lei 8.429/1992, art. 9º, I",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00090",
+    "title": "Sucessão",
+    "disc": "Direito Administrativo",
+    "topic": "Improbidade administrativa",
+    "subtopic": "Sucessão",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O sucessor de agente que causou dano ao erário responde, nos termos do art. 8º da LIA, em qual limite?",
+    "opts": [
+      "Todo seu patrimônio pessoal",
+      "Multa civil ilimitada",
+      "Valor da herança ou patrimônio transferido",
+      "Perda de seus direitos políticos",
+      "Nenhuma reparação em qualquer caso"
+    ],
+    "right": 2,
+    "comment": "A obrigação reparatória é limitada ao patrimônio recebido.",
+    "optionComments": [
+      "A responsabilidade é limitada.",
+      "O dispositivo trata da reparação.",
+      "A obrigação reparatória é limitada ao patrimônio recebido.",
+      "Sanção pessoal não se transmite.",
+      "A lei prevê reparação limitada."
+    ],
+    "legalBasis": "Lei 8.429/1992, art. 8º",
+    "reference": "Lei 8.429/1992, art. 8º",
+    "trap": "A obrigação reparatória é limitada ao patrimônio recebido.",
+    "sources": [
+      {
+        "title": "Lei 8.429/1992, art. 8º",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00091",
+    "title": "Sanções",
+    "disc": "Direito Administrativo",
+    "topic": "Improbidade administrativa",
+    "subtopic": "Sanções",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Sobre as sanções por improbidade, qual regra consta do art. 12?",
+    "opts": [
+      "Sempre cumulativas",
+      "Sempre exclusivamente penais",
+      "Aplicadas sem considerar gravidade",
+      "Isoladas ou cumulativas conforme a gravidade do fato",
+      "Exclusivamente advertência"
+    ],
+    "right": 3,
+    "comment": "É a regra expressa do caput.",
+    "optionComments": [
+      "A aplicação pode ser isolada.",
+      "São sanções de improbidade.",
+      "A gravidade deve ser considerada.",
+      "É a regra expressa do caput.",
+      "A lei prevê outras sanções."
+    ],
+    "legalBasis": "Lei 8.429/1992, art. 12",
+    "reference": "Lei 8.429/1992, art. 12",
+    "trap": "É a regra expressa do caput.",
+    "sources": [
+      {
+        "title": "Lei 8.429/1992, art. 12",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00092",
+    "title": "Concessão",
+    "disc": "Direito Administrativo",
+    "topic": "Serviços públicos",
+    "subtopic": "Concessão",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Um município pretende delegar serviço público por concessão comum. Qual característica corresponde à definição legal?",
+    "opts": [
+      "Delegação sem licitação",
+      "Delegação a pessoa física",
+      "Prazo necessariamente indeterminado",
+      "Execução por conta e risco exclusivo do usuário",
+      "Delegação mediante licitação a pessoa jurídica ou consórcio, por prazo determinado"
+    ],
+    "right": 4,
+    "comment": "Corresponde à definição legal.",
+    "optionComments": [
+      "A concessão exige licitação.",
+      "A concessão é a pessoa jurídica ou consórcio de empresas.",
+      "A concessão tem prazo determinado.",
+      "O concessionário assume a execução por sua conta e risco.",
+      "Corresponde à definição legal."
+    ],
+    "legalBasis": "Lei 8.987/1995, art. 2º, II",
+    "reference": "Lei 8.987/1995, art. 2º, II",
+    "trap": "Corresponde à definição legal.",
+    "sources": [
+      {
+        "title": "Lei 8.987/1995, art. 2º, II",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00093",
+    "title": "Encampação",
+    "disc": "Direito Administrativo",
+    "topic": "Serviços públicos",
+    "subtopic": "Encampação",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "O poder concedente pretende retomar serviço durante o prazo da concessão por interesse público. Qual requisito caracteriza a encampação?",
+    "opts": [
+      "Lei autorizativa específica e prévio pagamento da indenização",
+      "Inadimplemento obrigatório da concessionária",
+      "Dispensa de indenização em qualquer caso",
+      "Sentença penal condenatória",
+      "Ato exclusivo do concessionário"
+    ],
+    "right": 0,
+    "comment": "São requisitos do art. 37.",
+    "optionComments": [
+      "São requisitos do art. 37.",
+      "É hipótese distinta, de caducidade.",
+      "A encampação exige pagamento prévio.",
+      "Não é requisito legal.",
+      "A retomada é pelo poder concedente."
+    ],
+    "legalBasis": "Lei 8.987/1995, art. 37",
+    "reference": "Lei 8.987/1995, art. 37",
+    "trap": "São requisitos do art. 37.",
+    "sources": [
+      {
+        "title": "Lei 8.987/1995, art. 37",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00094",
+    "title": "Caducidade",
+    "disc": "Direito Administrativo",
+    "topic": "Serviços públicos",
+    "subtopic": "Caducidade",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FGV",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Diante de inadimplemento contratual da concessionária, qual medida de extinção pode ser adotada após processo administrativo com ampla defesa?",
+    "opts": [
+      "Encampação por interesse público",
+      "Caducidade",
+      "Anistia automática",
+      "Renovação compulsória",
+      "Permissão tácita"
+    ],
+    "right": 1,
+    "comment": "A caducidade pode decorrer da inexecução contratual.",
+    "optionComments": [
+      "Não é a hipótese específica de inadimplemento.",
+      "A caducidade pode decorrer da inexecução contratual.",
+      "Não é modalidade de extinção.",
+      "Não decorre do inadimplemento.",
+      "Não é medida de extinção."
+    ],
+    "legalBasis": "Lei 8.987/1995, art. 38",
+    "reference": "Lei 8.987/1995, art. 38",
+    "trap": "A caducidade pode decorrer da inexecução contratual.",
+    "sources": [
+      {
+        "title": "Lei 8.987/1995, art. 38",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00095",
+    "title": "Contas presidenciais",
+    "disc": "Direito Administrativo",
+    "topic": "Controle da Administração",
+    "subtopic": "Contas presidenciais",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Compete ao TCU, quanto às contas anuais do Presidente da República:",
+    "opts": [
+      "Julgá-las definitivamente",
+      "Ignorá-las",
+      "Apreciá-las mediante parecer prévio em 60 dias do recebimento",
+      "Remetê-las exclusivamente ao STF",
+      "Aprová-las por silêncio em 10 dias"
+    ],
+    "right": 2,
+    "comment": "É a atribuição do art. 71, I.",
+    "optionComments": [
+      "O julgamento compete ao Congresso.",
+      "Há competência expressa.",
+      "É a atribuição do art. 71, I.",
+      "Não é a regra constitucional.",
+      "Não há essa previsão."
+    ],
+    "legalBasis": "CF, arts. 49, IX, e 71, I",
+    "reference": "CF, arts. 49, IX, e 71, I",
+    "trap": "É a atribuição do art. 71, I.",
+    "sources": [
+      {
+        "title": "CF, arts. 49, IX, e 71, I",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00096",
+    "title": "Registro de admissão",
+    "disc": "Direito Administrativo",
+    "topic": "Controle da Administração",
+    "subtopic": "Registro de admissão",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Na apreciação da legalidade dos atos de admissão de pessoal para registro, qual nomeação é ressalvada pelo art. 71, III?",
+    "opts": [
+      "Cargo efetivo",
+      "Emprego público",
+      "Admissão em fundação pública",
+      "Cargo de provimento em comissão",
+      "Admissão em autarquia"
+    ],
+    "right": 3,
+    "comment": "É a ressalva expressa.",
+    "optionComments": [
+      "Em regra sujeito à apreciação.",
+      "Em regra sujeito à apreciação.",
+      "Integra a abrangência constitucional.",
+      "É a ressalva expressa.",
+      "Integra a abrangência constitucional."
+    ],
+    "legalBasis": "CF, art. 71, III",
+    "reference": "CF, art. 71, III",
+    "trap": "É a ressalva expressa.",
+    "sources": [
+      {
+        "title": "CF, art. 71, III",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00097",
+    "title": "Denúncia ao TCU",
+    "disc": "Direito Administrativo",
+    "topic": "Controle da Administração",
+    "subtopic": "Denúncia ao TCU",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FCC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Quem possui legitimidade constitucional para denunciar irregularidades ao TCU, na forma da lei?",
+    "opts": [
+      "Somente senador",
+      "Somente ministro",
+      "Somente servidor efetivo",
+      "Somente partido governista",
+      "Qualquer cidadão, partido político, associação ou sindicato"
+    ],
+    "right": 4,
+    "comment": "É o rol do art. 74, § 2º.",
+    "optionComments": [
+      "A legitimidade é mais ampla.",
+      "Não há essa exclusividade.",
+      "O cidadão também pode denunciar.",
+      "Não existe essa restrição.",
+      "É o rol do art. 74, § 2º."
+    ],
+    "legalBasis": "CF, art. 74, § 2º",
+    "reference": "CF, art. 74, § 2º",
+    "trap": "É o rol do art. 74, § 2º.",
+    "sources": [
+      {
+        "title": "CF, art. 74, § 2º",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00098",
+    "title": "Permissão",
+    "disc": "Direito Administrativo",
+    "topic": "Serviços públicos",
+    "subtopic": "Permissão",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Qual instrumento formaliza a permissão de serviço público segundo a Lei 8.987/1995?",
+    "opts": [
+      "Contrato de adesão",
+      "Sentença judicial",
+      "Acordo verbal obrigatório",
+      "Decreto legislativo exclusivamente",
+      "Mandado de segurança"
+    ],
+    "right": 0,
+    "comment": "O art. 40 prevê contrato de adesão.",
+    "optionComments": [
+      "O art. 40 prevê contrato de adesão.",
+      "Não é instrumento de formalização.",
+      "A lei exige contrato.",
+      "Não substitui o contrato.",
+      "É ação judicial, não instrumento de delegação."
+    ],
+    "legalBasis": "Lei 8.987/1995, art. 40",
+    "reference": "Lei 8.987/1995, art. 40",
+    "trap": "O art. 40 prevê contrato de adesão.",
+    "sources": [
+      {
+        "title": "Lei 8.987/1995, art. 40",
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00099",
+    "title": "Fiscalização",
+    "disc": "Direito Administrativo",
+    "topic": "Controle da Administração",
+    "subtopic": "Fiscalização",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "A fiscalização contábil, financeira, orçamentária, operacional e patrimonial da União abrange, entre outros, quais aspectos?",
+    "opts": [
+      "Apenas legalidade",
+      "Legalidade, legitimidade e economicidade",
+      "Somente popularidade",
+      "Apenas conveniência partidária",
+      "Exclusivamente lucro"
+    ],
+    "right": 1,
+    "comment": "São critérios expressos no art. 70.",
+    "optionComments": [
+      "A Constituição inclui outros aspectos.",
+      "São critérios expressos no art. 70.",
+      "Não é critério constitucional.",
+      "Não é critério constitucional.",
+      "Não é o critério exclusivo."
+    ],
+    "legalBasis": "CF, art. 70",
+    "reference": "CF, art. 70",
+    "trap": "São critérios expressos no art. 70.",
+    "sources": [
+      {
+        "title": "CF, art. 70",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
+  },
+  {
+    "id": "DA-00100",
+    "title": "Controle judicial",
+    "disc": "Direito Administrativo",
+    "topic": "Controle da Administração",
+    "subtopic": "Controle judicial",
+    "contentType": "legislacao",
+    "court": "",
+    "sumula": "",
+    "bank": "FUNDATEC",
+    "careers": [
+      "Delegado PC",
+      "Delegado PF",
+      "Juiz de Direito",
+      "Promotor de Justiça",
+      "Defensor Público"
+    ],
+    "difficulty": "Intermediário",
+    "prompt": "Um administrado sofre lesão a direito por ato administrativo. Qual garantia constitucional permite submetê-la ao Judiciário?",
+    "opts": [
+      "Sigilo absoluto dos atos",
+      "Imunidade administrativa geral",
+      "Inafastabilidade da jurisdição",
+      "Obrigatoriedade universal de esgotar recursos administrativos",
+      "Exclusividade do controle legislativo"
+    ],
+    "right": 2,
+    "comment": "A lei não excluirá lesão ou ameaça a direito da apreciação judicial.",
+    "optionComments": [
+      "Não impede a tutela judicial.",
+      "Não existe imunidade geral.",
+      "A lei não excluirá lesão ou ameaça a direito da apreciação judicial.",
+      "Não é regra geral constitucional.",
+      "Não afasta o controle judicial."
+    ],
+    "legalBasis": "CF, art. 5º, XXXV",
+    "reference": "CF, art. 5º, XXXV",
+    "trap": "A lei não excluirá lesão ou ameaça a direito da apreciação judicial.",
+    "sources": [
+      {
+        "title": "CF, art. 5º, XXXV",
+        "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+      }
+    ],
+    "status": "pendente_verificacao",
+    "reviewedAt": ""
   }
 ]
