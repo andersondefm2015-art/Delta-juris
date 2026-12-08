@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-07T22:51:43.212428+00:00",
+  "updated_at": "2026-12-08T21:22:07.486639+00:00",
   "items": [
     {
       "id": "62728987cc2b7dc92f42",
@@ -1505,14 +1505,20 @@
     {
       "source": "STF",
       "url": "https://portal.stf.jus.br/textos/verTexto.asp?servico=informativoSTF",
-      "status": "ok",
-      "count": 3
+      "status": "error",
+      "count": 0
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "source": "STF",
+      "url": "https://portal.stf.jus.br/textos/verTexto.asp?servico=informativoSTF",
+      "message": "HTTP Error 403: Forbidden"
+    }
+  ],
   "stats": {
-    "fetched": 144,
+    "fetched": 141,
     "stored": 148,
-    "failed_sources": 0
+    "failed_sources": 1
   }
 }
