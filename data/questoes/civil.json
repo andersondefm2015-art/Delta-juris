@@ -2701,8 +2701,8 @@
     "right": 0,
     "comment": "A função social limita a liberdade contratual.",
     "optionComments": [
-      "Correto. A função social limita a liberdade contratual.",
-      "Incorreto. A função social limita a liberdade contratual."
+      "Correto. O art. 421 subordina a liberdade contratual à função social.",
+      "Incorreto. A autonomia privada não é ilimitada: a função social constitui limite expresso."
     ],
     "legalBasis": "CC, art. 421",
     "reference": "CC, art. 421",
@@ -2742,8 +2742,8 @@
     "right": 1,
     "comment": "Probidade e boa-fé são exigidas na conclusão e na execução.",
     "optionComments": [
-      "Incorreto. Probidade e boa-fé são exigidas na conclusão e na execução.",
-      "Correto. Probidade e boa-fé são exigidas na conclusão e na execução."
+      "Incorreto. O art. 422 também exige boa-fé durante a execução.",
+      "Correto. A probidade e a boa-fé são exigidas tanto na conclusão quanto na execução."
     ],
     "legalBasis": "CC, art. 422",
     "reference": "CC, art. 422",
@@ -2783,8 +2783,8 @@
     "right": 0,
     "comment": "A interpretação favorável ao aderente é prevista expressamente.",
     "optionComments": [
-      "Correto. A interpretação favorável ao aderente é prevista expressamente.",
-      "Incorreto. A interpretação favorável ao aderente é prevista expressamente."
+      "Correto. O art. 423 protege o aderente diante de cláusulas ambíguas ou contraditórias.",
+      "Incorreto. A interpretação não deve favorecer quem redigiu unilateralmente a cláusula ambígua."
     ],
     "legalBasis": "CC, art. 423",
     "reference": "CC, art. 423",
@@ -2824,8 +2824,8 @@
     "right": 1,
     "comment": "A cláusula de renúncia antecipada nessa hipótese é nula.",
     "optionComments": [
-      "Incorreto. A cláusula de renúncia antecipada nessa hipótese é nula.",
-      "Correto. A cláusula de renúncia antecipada nessa hipótese é nula."
+      "Incorreto. O art. 424 declara nula a renúncia antecipada a direito decorrente da natureza do negócio.",
+      "Correto. A proteção do aderente impede essa renúncia antecipada específica."
     ],
     "legalBasis": "CC, art. 424",
     "reference": "CC, art. 424",
@@ -2865,8 +2865,8 @@
     "right": 0,
     "comment": "O vício oculto relevante autoriza a redibição.",
     "optionComments": [
-      "Correto. O vício oculto relevante autoriza a redibição.",
-      "Incorreto. O vício oculto relevante autoriza a redibição."
+      "Correto. O art. 441 admite a rejeição por defeito oculto que torne a coisa imprópria ao uso ou diminua seu valor.",
+      "Incorreto. A existência de contrato comutativo não impede a redibição por vício oculto relevante."
     ],
     "legalBasis": "CC, art. 441",
     "reference": "CC, art. 441",
@@ -2906,8 +2906,8 @@
     "right": 1,
     "comment": "O adquirente pode optar pelo abatimento do preço.",
     "optionComments": [
-      "Incorreto. O adquirente pode optar pelo abatimento do preço.",
-      "Correto. O adquirente pode optar pelo abatimento do preço."
+      "Incorreto. O art. 442 permite conservar a coisa e reclamar abatimento do preço.",
+      "Correto. A redibição não é a única alternativa: cabe ação estimatória."
     ],
     "legalBasis": "CC, art. 442",
     "reference": "CC, art. 442",
@@ -2947,8 +2947,8 @@
     "right": 0,
     "comment": "A garantia subsiste na aquisição em hasta pública.",
     "optionComments": [
-      "Correto. A garantia subsiste na aquisição em hasta pública.",
-      "Incorreto. A garantia subsiste na aquisição em hasta pública."
+      "Correto. O art. 447 mantém expressamente a garantia mesmo na aquisição em hasta pública.",
+      "Incorreto. A aquisição em hasta pública não exclui, por si só, a garantia legal."
     ],
     "legalBasis": "CC, art. 447",
     "reference": "CC, art. 447",
@@ -2988,8 +2988,8 @@
     "right": 0,
     "comment": "A forma legalmente exigida para o contrato também rege o distrato.",
     "optionComments": [
-      "Correto. A forma legalmente exigida para o contrato também rege o distrato.",
-      "Incorreto. A forma legalmente exigida para o contrato também rege o distrato."
+      "Correto. O art. 472 exige a forma legalmente exigida para o contrato.",
+      "Incorreto. Não se trata necessariamente da forma escolhida voluntariamente pelas partes, mas da forma exigida."
     ],
     "legalBasis": "CC, art. 472",
     "reference": "CC, art. 472",
@@ -3032,11 +3032,11 @@
     "right": 1,
     "comment": "A cláusula expressa opera de pleno direito; a tácita depende de interpelação judicial.",
     "optionComments": [
-      "Incorreto. A cláusula expressa opera de pleno direito; a tácita depende de interpelação judicial.",
-      "Correto. A cláusula expressa opera de pleno direito; a tácita depende de interpelação judicial.",
-      "Incorreto. A cláusula expressa opera de pleno direito; a tácita depende de interpelação judicial.",
-      "Incorreto. A cláusula expressa opera de pleno direito; a tácita depende de interpelação judicial.",
-      "Incorreto. A cláusula expressa opera de pleno direito; a tácita depende de interpelação judicial."
+      "Incorreto. A interpelação judicial é prevista para a cláusula tácita, não para a expressa como regra geral do art. 474.",
+      "Correto. A cláusula resolutiva expressa opera de pleno direito, conforme art. 474.",
+      "Incorreto. A cláusula expressa é admitida pelo Código Civil.",
+      "Incorreto. O art. 474 não condiciona genericamente sua eficácia ao registro imobiliário.",
+      "Incorreto. A regra não exige novo acordo entre as partes para a resolução."
     ],
     "legalBasis": "CC, art. 474",
     "reference": "CC, art. 474",
@@ -3079,11 +3079,11 @@
     "right": 2,
     "comment": "O credor pode escolher resolução ou cumprimento, com indenização cabível.",
     "optionComments": [
-      "Incorreto. O credor pode escolher resolução ou cumprimento, com indenização cabível.",
-      "Incorreto. O credor pode escolher resolução ou cumprimento, com indenização cabível.",
-      "Correto. O credor pode escolher resolução ou cumprimento, com indenização cabível.",
-      "Incorreto. O credor pode escolher resolução ou cumprimento, com indenização cabível.",
-      "Incorreto. O credor pode escolher resolução ou cumprimento, com indenização cabível."
+      "Incorreto. O art. 475 permite também exigir cumprimento ou resolução.",
+      "Incorreto. A resolução é uma opção, não a única.",
+      "Correto. O lesado pode optar entre resolução e cumprimento, com perdas e danos quando cabíveis.",
+      "Incorreto. O inadimplemento contratual comum não autoriza prisão civil.",
+      "Incorreto. O inadimplemento não invalida automaticamente outros contratos."
     ],
     "legalBasis": "CC, art. 475",
     "reference": "CC, art. 475",
@@ -3126,11 +3126,11 @@
     "right": 3,
     "comment": "A exceção de contrato não cumprido impede essa exigência.",
     "optionComments": [
-      "Incorreto. A exceção de contrato não cumprido impede essa exigência.",
-      "Incorreto. A exceção de contrato não cumprido impede essa exigência.",
-      "Incorreto. A exceção de contrato não cumprido impede essa exigência.",
-      "Correto. A exceção de contrato não cumprido impede essa exigência.",
-      "Incorreto. A exceção de contrato não cumprido impede essa exigência."
+      "Incorreto. A exigência encontra limite na exceção de contrato não cumprido.",
+      "Incorreto. O descumprimento não torna o contrato inexistente.",
+      "Incorreto. Não há conversão da prestação em liberalidade.",
+      "Correto. O art. 476 impede a exigência da prestação alheia antes do cumprimento da própria, no caso apresentado.",
+      "Incorreto. A mora de ambos não decorre necessariamente da situação."
     ],
     "legalBasis": "CC, art. 476",
     "reference": "CC, art. 476",
@@ -3173,11 +3173,11 @@
     "right": 0,
     "comment": "O devedor pode pedir a resolução nas condições legais.",
     "optionComments": [
-      "Correto. O devedor pode pedir a resolução nas condições legais.",
-      "Incorreto. O devedor pode pedir a resolução nas condições legais.",
-      "Incorreto. O devedor pode pedir a resolução nas condições legais.",
-      "Incorreto. O devedor pode pedir a resolução nas condições legais.",
-      "Incorreto. O devedor pode pedir a resolução nas condições legais."
+      "Correto. O art. 478 autoriza o devedor a pedir resolução quando preenchidos os requisitos descritos.",
+      "Incorreto. O fato superveniente não constitui nulidade originária.",
+      "Incorreto. A onerosidade excessiva não autoriza prisão do credor.",
+      "Incorreto. Não existe conversão obrigatória em gratuidade; o art. 479 admite evitar a resolução mediante modificação equitativa.",
+      "Incorreto. A resolução prevista no art. 478 depende de pedido."
     ],
     "legalBasis": "CC, art. 478",
     "reference": "CC, art. 478",
@@ -3220,11 +3220,11 @@
     "right": 4,
     "comment": "O art. 186 abrange dano exclusivamente moral causado por conduta culposa.",
     "optionComments": [
-      "Incorreto. O art. 186 abrange dano exclusivamente moral causado por conduta culposa.",
-      "Incorreto. O art. 186 abrange dano exclusivamente moral causado por conduta culposa.",
-      "Incorreto. O art. 186 abrange dano exclusivamente moral causado por conduta culposa.",
-      "Incorreto. O art. 186 abrange dano exclusivamente moral causado por conduta culposa.",
-      "Correto. O art. 186 abrange dano exclusivamente moral causado por conduta culposa."
+      "Incorreto. O art. 186 admite expressamente dano exclusivamente moral.",
+      "Incorreto. A negligência é modalidade de culpa prevista no dispositivo.",
+      "Incorreto. O ilícito civil independe de tipificação criminal.",
+      "Incorreto. A natureza moral do dano não elimina a culpa.",
+      "Correto. A negligência que viola direito e causa dano moral pode configurar ilícito civil."
     ],
     "legalBasis": "CC, art. 186",
     "reference": "CC, art. 186",
@@ -3267,11 +3267,11 @@
     "right": 1,
     "comment": "O excesso manifesto aos limites legais caracteriza abuso de direito.",
     "optionComments": [
-      "Incorreto. O excesso manifesto aos limites legais caracteriza abuso de direito.",
-      "Correto. O excesso manifesto aos limites legais caracteriza abuso de direito.",
-      "Incorreto. O excesso manifesto aos limites legais caracteriza abuso de direito.",
-      "Incorreto. O excesso manifesto aos limites legais caracteriza abuso de direito.",
-      "Incorreto. O excesso manifesto aos limites legais caracteriza abuso de direito."
+      "Incorreto. O excesso manifesto impede qualificar a conduta como necessariamente regular.",
+      "Correto. O art. 187 caracteriza como ilícito o abuso dos limites da boa-fé, dos bons costumes ou da finalidade econômica ou social.",
+      "Incorreto. O abuso civil não implica automaticamente crime.",
+      "Incorreto. O abuso não equivale à inexistência de negócio jurídico.",
+      "Incorreto. A existência de contrato não é requisito geral do abuso de direito."
     ],
     "legalBasis": "CC, art. 187",
     "reference": "CC, art. 187",
@@ -3314,11 +3314,11 @@
     "right": 2,
     "comment": "A atividade de risco pode gerar responsabilidade objetiva, sem dispensar dano e nexo causal.",
     "optionComments": [
-      "Incorreto. A atividade de risco pode gerar responsabilidade objetiva, sem dispensar dano e nexo causal.",
-      "Incorreto. A atividade de risco pode gerar responsabilidade objetiva, sem dispensar dano e nexo causal.",
-      "Correto. A atividade de risco pode gerar responsabilidade objetiva, sem dispensar dano e nexo causal.",
-      "Incorreto. A atividade de risco pode gerar responsabilidade objetiva, sem dispensar dano e nexo causal.",
-      "Incorreto. A atividade de risco pode gerar responsabilidade objetiva, sem dispensar dano e nexo causal."
+      "Incorreto. A atividade de risco pode gerar reparação sem prova de dolo.",
+      "Incorreto. O risco da atividade não confere imunidade.",
+      "Correto. O art. 927, parágrafo único, prevê responsabilidade objetiva nessa hipótese, exigidos os demais pressupostos.",
+      "Incorreto. A regra trata de reparação civil.",
+      "Incorreto. A responsabilidade objetiva não dispensa a existência de dano."
     ],
     "legalBasis": "CC, art. 927, parágrafo único",
     "reference": "CC, art. 927, parágrafo único",
@@ -3361,11 +3361,11 @@
     "right": 3,
     "comment": "O empregador responde pelos atos do empregado no exercício do trabalho ou em razão dele, independentemente de culpa própria.",
     "optionComments": [
-      "Incorreto. O empregador responde pelos atos do empregado no exercício do trabalho ou em razão dele, independentemente de culpa própria.",
-      "Incorreto. O empregador responde pelos atos do empregado no exercício do trabalho ou em razão dele, independentemente de culpa própria.",
-      "Incorreto. O empregador responde pelos atos do empregado no exercício do trabalho ou em razão dele, independentemente de culpa própria.",
-      "Correto. O empregador responde pelos atos do empregado no exercício do trabalho ou em razão dele, independentemente de culpa própria.",
-      "Incorreto. O empregador responde pelos atos do empregado no exercício do trabalho ou em razão dele, independentemente de culpa própria."
+      "Incorreto. A ordem do empregador não é requisito dos arts. 932 e 933.",
+      "Incorreto. O empregador pode responder por ato do empregado no exercício do trabalho ou em razão dele.",
+      "Incorreto. A condenação penal não é condição geral da reparação civil.",
+      "Correto. O art. 933 dispensa prova de culpa própria do empregador, presentes os demais requisitos.",
+      "Incorreto. A responsabilidade não se limita a danos materiais."
     ],
     "legalBasis": "CC, art. 932, III, e 933",
     "reference": "CC, art. 932, III, e 933",
@@ -3408,11 +3408,11 @@
     "right": 0,
     "comment": "Quem ressarce dano causado por outrem pode exercer regresso, ressalvada a exceção legal relativa a descendente incapaz.",
     "optionComments": [
-      "Correto. Quem ressarce dano causado por outrem pode exercer regresso, ressalvada a exceção legal relativa a descendente incapaz.",
-      "Incorreto. Quem ressarce dano causado por outrem pode exercer regresso, ressalvada a exceção legal relativa a descendente incapaz.",
-      "Incorreto. Quem ressarce dano causado por outrem pode exercer regresso, ressalvada a exceção legal relativa a descendente incapaz.",
-      "Incorreto. Quem ressarce dano causado por outrem pode exercer regresso, ressalvada a exceção legal relativa a descendente incapaz.",
-      "Incorreto. Quem ressarce dano causado por outrem pode exercer regresso, ressalvada a exceção legal relativa a descendente incapaz."
+      "Correto. O art. 934 admite regresso contra o causador, observados os pressupostos; excepciona o descendente absoluta ou relativamente incapaz.",
+      "Incorreto. O direito de regresso não autoriza prisão.",
+      "Incorreto. O ressarcimento não pode ser unilateralmente cancelado por essa razão.",
+      "Incorreto. O regresso é dirigido ao causador, não à vítima indenizada.",
+      "Incorreto. Não há responsabilidade automática do Estado pelo pagamento."
     ],
     "legalBasis": "CC, art. 934",
     "reference": "CC, art. 934",
@@ -3455,11 +3455,11 @@
     "right": 4,
     "comment": "A indenização mede-se pela extensão do dano, ressalvada a possibilidade legal de redução equitativa.",
     "optionComments": [
-      "Incorreto. A indenização mede-se pela extensão do dano, ressalvada a possibilidade legal de redução equitativa.",
-      "Incorreto. A indenização mede-se pela extensão do dano, ressalvada a possibilidade legal de redução equitativa.",
-      "Incorreto. A indenização mede-se pela extensão do dano, ressalvada a possibilidade legal de redução equitativa.",
-      "Incorreto. A indenização mede-se pela extensão do dano, ressalvada a possibilidade legal de redução equitativa.",
-      "Correto. A indenização mede-se pela extensão do dano, ressalvada a possibilidade legal de redução equitativa."
+      "Incorreto. O patrimônio do responsável não é o critério geral do art. 944.",
+      "Incorreto. Não existe esse valor fixo geral no dispositivo.",
+      "Incorreto. A gravidade penal não é o critério geral da indenização civil.",
+      "Incorreto. O valor contratual não determina necessariamente a extensão do dano.",
+      "Correto. O art. 944 adota a extensão do dano, admitindo redução equitativa na hipótese de seu parágrafo único."
     ],
     "legalBasis": "CC, art. 944",
     "reference": "CC, art. 944",
@@ -3502,11 +3502,11 @@
     "right": 1,
     "comment": "A culpa concorrente é considerada comparativamente na fixação da indenização.",
     "optionComments": [
-      "Incorreto. A culpa concorrente é considerada comparativamente na fixação da indenização.",
-      "Correto. A culpa concorrente é considerada comparativamente na fixação da indenização.",
-      "Incorreto. A culpa concorrente é considerada comparativamente na fixação da indenização.",
-      "Incorreto. A culpa concorrente é considerada comparativamente na fixação da indenização.",
-      "Incorreto. A culpa concorrente é considerada comparativamente na fixação da indenização."
+      "Incorreto. A contribuição culposa da vítima pode influenciar o valor.",
+      "Correto. O art. 945 compara a gravidade da culpa da vítima com a do autor.",
+      "Incorreto. A culpa concorrente não exclui necessariamente a indenização.",
+      "Incorreto. A lei não fixa redução automática de cinquenta por cento.",
+      "Incorreto. A renda da vítima não é o critério comparativo previsto no art. 945."
     ],
     "legalBasis": "CC, art. 945",
     "reference": "CC, art. 945",
@@ -3549,11 +3549,11 @@
     "right": 2,
     "comment": "O dono ou detentor ressarce o dano, salvo prova de culpa da vítima ou força maior.",
     "optionComments": [
-      "Incorreto. O dono ou detentor ressarce o dano, salvo prova de culpa da vítima ou força maior.",
-      "Incorreto. O dono ou detentor ressarce o dano, salvo prova de culpa da vítima ou força maior.",
-      "Correto. O dono ou detentor ressarce o dano, salvo prova de culpa da vítima ou força maior.",
-      "Incorreto. O dono ou detentor ressarce o dano, salvo prova de culpa da vítima ou força maior.",
-      "Incorreto. O dono ou detentor ressarce o dano, salvo prova de culpa da vítima ou força maior."
+      "Incorreto. O dever de ressarcir não pressupõe contrato com a vítima.",
+      "Incorreto. A ausência de condenação penal não é excludente prevista no art. 936.",
+      "Correto. O art. 936 prevê expressamente culpa da vítima ou força maior como defesas.",
+      "Incorreto. O desconhecimento do comportamento do animal não constitui, por si só, defesa legal.",
+      "Incorreto. A falta de seguro não exclui o dever de ressarcir."
     ],
     "legalBasis": "CC, art. 936",
     "reference": "CC, art. 936",
