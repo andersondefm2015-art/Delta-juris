@@ -3593,8 +3593,8 @@
     "right": 0,
     "comment": "A posse não exige o exercício de todos os poderes dominiais.",
     "optionComments": [
-      "Correto. A posse não exige o exercício de todos os poderes dominiais.",
-      "Incorreto. A posse não exige o exercício de todos os poderes dominiais."
+      "O art. 1.196 admite exercício de fato pleno ou não de poderes da propriedade.",
+      "Não se exige exercício simultâneo de todos os poderes dominiais."
     ],
     "legalBasis": "CC, art. 1196",
     "reference": "CC, art. 1196",
@@ -3634,8 +3634,8 @@
     "right": 1,
     "comment": "A relação de dependência e o cumprimento de ordens caracterizam detenção.",
     "optionComments": [
-      "Incorreto. A relação de dependência e o cumprimento de ordens caracterizam detenção.",
-      "Correto. A relação de dependência e o cumprimento de ordens caracterizam detenção."
+      "A dependência e o cumprimento de ordens afastam a autonomia possessória nessa hipótese.",
+      "O art. 1.198 caracteriza como detentor quem conserva a posse em nome de outro sob suas ordens."
     ],
     "legalBasis": "CC, art. 1198",
     "reference": "CC, art. 1198",
@@ -3675,8 +3675,8 @@
     "right": 0,
     "comment": "As duas posses coexistem e o possuidor direto pode defender sua posse inclusive contra o indireto.",
     "optionComments": [
-      "Correto. As duas posses coexistem e o possuidor direto pode defender sua posse inclusive contra o indireto.",
-      "Incorreto. As duas posses coexistem e o possuidor direto pode defender sua posse inclusive contra o indireto."
+      "O desdobramento da posse permite coexistência de posse direta e indireta (art. 1.197).",
+      "A locação não extingue a posse indireta do locador."
     ],
     "legalBasis": "CC, art. 1197",
     "reference": "CC, art. 1197",
@@ -3716,8 +3716,8 @@
     "right": 1,
     "comment": "A posse justa não é violenta, clandestina nem precária.",
     "optionComments": [
-      "Incorreto. A posse justa não é violenta, clandestina nem precária.",
-      "Correto. A posse justa não é violenta, clandestina nem precária."
+      "A clandestinidade é expressamente incompatível com a posse justa.",
+      "O art. 1.200 exige ausência de violência, clandestinidade e precariedade."
     ],
     "legalBasis": "CC, art. 1200",
     "reference": "CC, art. 1200",
@@ -3757,8 +3757,8 @@
     "right": 1,
     "comment": "O prazo geral é de quinze anos, independentemente de título e boa-fé, com redução legal em hipóteses específicas.",
     "optionComments": [
-      "Incorreto. O prazo geral é de quinze anos, independentemente de título e boa-fé, com redução legal em hipóteses específicas.",
-      "Correto. O prazo geral é de quinze anos, independentemente de título e boa-fé, com redução legal em hipóteses específicas."
+      "Justo título e boa-fé não são requisitos da modalidade extraordinária.",
+      "O art. 1.238 dispensa título e boa-fé, exigindo os demais requisitos legais."
     ],
     "legalBasis": "CC, art. 1238",
     "reference": "CC, art. 1238",
@@ -3798,8 +3798,8 @@
     "right": 0,
     "comment": "Exige também moradia própria ou familiar e ausência de propriedade de outro imóvel urbano ou rural.",
     "optionComments": [
-      "Correto. Exige também moradia própria ou familiar e ausência de propriedade de outro imóvel urbano ou rural.",
-      "Incorreto. Exige também moradia própria ou familiar e ausência de propriedade de outro imóvel urbano ou rural."
+      "Área máxima de 250 m² e cinco anos sem oposição são requisitos, além dos demais do art. 1.240.",
+      "Esses requisitos estão expressamente previstos; não são, contudo, suficientes isoladamente."
     ],
     "legalBasis": "CC, art. 1240",
     "reference": "CC, art. 1240",
@@ -3839,8 +3839,8 @@
     "right": 0,
     "comment": "Enquanto não registrado o título, o alienante continua sendo considerado dono do imóvel.",
     "optionComments": [
-      "Correto. Enquanto não registrado o título, o alienante continua sendo considerado dono do imóvel.",
-      "Incorreto. Enquanto não registrado o título, o alienante continua sendo considerado dono do imóvel."
+      "O registro do título translativo é a regra do art. 1.245 para transmissão imobiliária entre vivos.",
+      "A mera celebração do contrato não transfere, em regra, o domínio imobiliário."
     ],
     "legalBasis": "CC, art. 1245",
     "reference": "CC, art. 1245",
@@ -3880,8 +3880,8 @@
     "right": 1,
     "comment": "A concessão exige escritura pública registrada no cartório de registro de imóveis.",
     "optionComments": [
-      "Incorreto. A concessão exige escritura pública registrada no cartório de registro de imóveis.",
-      "Correto. A concessão exige escritura pública registrada no cartório de registro de imóveis."
+      "Contrato verbal não satisfaz a solenidade prevista no art. 1.369.",
+      "O direito de superfície exige escritura pública registrada no registro imobiliário."
     ],
     "legalBasis": "CC, art. 1369",
     "reference": "CC, art. 1369",
@@ -3924,11 +3924,11 @@
     "right": 0,
     "comment": "O art. 1393 distingue a alienação do direito da cessão de seu exercício.",
     "optionComments": [
-      "Correto. O art. 1393 distingue a alienação do direito da cessão de seu exercício.",
-      "Incorreto. O art. 1393 distingue a alienação do direito da cessão de seu exercício.",
-      "Incorreto. O art. 1393 distingue a alienação do direito da cessão de seu exercício.",
-      "Incorreto. O art. 1393 distingue a alienação do direito da cessão de seu exercício.",
-      "Incorreto. O art. 1393 distingue a alienação do direito da cessão de seu exercício."
+      "O art. 1.393 veda alienar o usufruto, mas admite cessão gratuita ou onerosa do exercício.",
+      "A alienação do próprio direito é vedada.",
+      "A lei permite expressamente ceder o exercício.",
+      "A cessão também pode ser onerosa.",
+      "O usufruto não se transforma automaticamente em domínio."
     ],
     "legalBasis": "CC, art. 1393",
     "reference": "CC, art. 1393",
@@ -3971,11 +3971,11 @@
     "right": 1,
     "comment": "O parentesco entre irmãos constitui impedimento matrimonial.",
     "optionComments": [
-      "Incorreto. O parentesco entre irmãos constitui impedimento matrimonial.",
-      "Correto. O parentesco entre irmãos constitui impedimento matrimonial.",
-      "Incorreto. O parentesco entre irmãos constitui impedimento matrimonial.",
-      "Incorreto. O parentesco entre irmãos constitui impedimento matrimonial.",
-      "Incorreto. O parentesco entre irmãos constitui impedimento matrimonial."
+      "Não é mera causa suspensiva: trata-se de impedimento do art. 1.521, IV.",
+      "Irmãos bilaterais ou unilaterais estão abrangidos pelo impedimento legal.",
+      "Autorização parental não supera impedimento matrimonial.",
+      "A maioridade não elimina o parentesco impeditivo.",
+      "A ausência de filhos não afasta o impedimento."
     ],
     "legalBasis": "CC, art. 1521",
     "reference": "CC, art. 1521",
@@ -4018,11 +4018,11 @@
     "right": 2,
     "comment": "A comunhão parcial é o regime legal supletivo.",
     "optionComments": [
-      "Incorreto. A comunhão parcial é o regime legal supletivo.",
-      "Incorreto. A comunhão parcial é o regime legal supletivo.",
-      "Correto. A comunhão parcial é o regime legal supletivo.",
-      "Incorreto. A comunhão parcial é o regime legal supletivo.",
-      "Incorreto. A comunhão parcial é o regime legal supletivo."
+      "A comunhão universal não é o regime supletivo.",
+      "A separação convencional depende de escolha válida.",
+      "O art. 1.640 estabelece a comunhão parcial na hipótese descrita.",
+      "A participação final nos aquestos depende de convenção.",
+      "O enunciado exclui hipótese de separação obrigatória."
     ],
     "legalBasis": "CC, art. 1640",
     "reference": "CC, art. 1640",
@@ -4065,11 +4065,11 @@
     "right": 3,
     "comment": "Os bens recebidos por sucessão individual são excluídos da comunhão.",
     "optionComments": [
-      "Incorreto. Os bens recebidos por sucessão individual são excluídos da comunhão.",
-      "Incorreto. Os bens recebidos por sucessão individual são excluídos da comunhão.",
-      "Incorreto. Os bens recebidos por sucessão individual são excluídos da comunhão.",
-      "Correto. Os bens recebidos por sucessão individual são excluídos da comunhão.",
-      "Incorreto. Os bens recebidos por sucessão individual são excluídos da comunhão."
+      "A sucessão individual constitui exceção à comunicabilidade.",
+      "A titularidade não se transfere ao outro cônjuge pelo casamento.",
+      "O regime patrimonial não implica renúncia à herança.",
+      "O art. 1.659, I, exclui os bens recebidos individualmente por sucessão.",
+      "O valor do imóvel não é o critério legal dessa exclusão."
     ],
     "legalBasis": "CC, art. 1659",
     "reference": "CC, art. 1659",
@@ -4112,11 +4112,11 @@
     "right": 4,
     "comment": "O dispositivo não fixa prazo mínimo nem exige escritura constitutiva.",
     "optionComments": [
-      "Incorreto. O dispositivo não fixa prazo mínimo nem exige escritura constitutiva.",
-      "Incorreto. O dispositivo não fixa prazo mínimo nem exige escritura constitutiva.",
-      "Incorreto. O dispositivo não fixa prazo mínimo nem exige escritura constitutiva.",
-      "Incorreto. O dispositivo não fixa prazo mínimo nem exige escritura constitutiva.",
-      "Correto. O dispositivo não fixa prazo mínimo nem exige escritura constitutiva."
+      "A lei não estabelece prazo mínimo de cinco anos.",
+      "A escritura pode documentar a união, mas não é requisito constitutivo indispensável.",
+      "Filhos comuns não são requisito legal.",
+      "Registro prévio não é condição indispensável.",
+      "A convivência pública, contínua e duradoura com objetivo familiar corresponde ao art. 1.723."
     ],
     "legalBasis": "CC, art. 1723",
     "reference": "CC, art. 1723",
@@ -4159,11 +4159,11 @@
     "right": 0,
     "comment": "O art. 1725 estabelece a comunhão parcial como regra supletiva.",
     "optionComments": [
-      "Correto. O art. 1725 estabelece a comunhão parcial como regra supletiva.",
-      "Incorreto. O art. 1725 estabelece a comunhão parcial como regra supletiva.",
-      "Incorreto. O art. 1725 estabelece a comunhão parcial como regra supletiva.",
-      "Incorreto. O art. 1725 estabelece a comunhão parcial como regra supletiva.",
-      "Incorreto. O art. 1725 estabelece a comunhão parcial como regra supletiva."
+      "O art. 1.725 prevê comunhão parcial no que couber, ressalvado contrato escrito e hipóteses especiais.",
+      "A comunhão universal não é a regra supletiva.",
+      "Não se presume escolha convencional de separação.",
+      "A participação final nos aquestos não é o regime supletivo.",
+      "A ausência de contrato não implica ausência de regime patrimonial."
     ],
     "legalBasis": "CC, art. 1725",
     "reference": "CC, art. 1725",
@@ -4206,11 +4206,11 @@
     "right": 1,
     "comment": "O princípio da saisine determina a transmissão imediata aos herdeiros legítimos e testamentários.",
     "optionComments": [
-      "Incorreto. O princípio da saisine determina a transmissão imediata aos herdeiros legítimos e testamentários.",
-      "Correto. O princípio da saisine determina a transmissão imediata aos herdeiros legítimos e testamentários.",
-      "Incorreto. O princípio da saisine determina a transmissão imediata aos herdeiros legítimos e testamentários.",
-      "Incorreto. O princípio da saisine determina a transmissão imediata aos herdeiros legítimos e testamentários.",
-      "Incorreto. O princípio da saisine determina a transmissão imediata aos herdeiros legítimos e testamentários."
+      "A partilha individualiza os quinhões, não inaugura a transmissão hereditária.",
+      "O art. 1.784 determina transmissão desde a abertura da sucessão.",
+      "O recolhimento tributário não constitui o marco da transmissão pela saisine.",
+      "O inventário não é condição para a transmissão imediata.",
+      "A transmissão hereditária decorre da lei, independentemente de autorização judicial prévia."
     ],
     "legalBasis": "CC, art. 1784",
     "reference": "CC, art. 1784",
@@ -4253,11 +4253,11 @@
     "right": 2,
     "comment": "A renúncia exige forma expressa e solene.",
     "optionComments": [
-      "Incorreto. A renúncia exige forma expressa e solene.",
-      "Incorreto. A renúncia exige forma expressa e solene.",
-      "Correto. A renúncia exige forma expressa e solene.",
-      "Incorreto. A renúncia exige forma expressa e solene.",
-      "Incorreto. A renúncia exige forma expressa e solene."
+      "Declaração verbal não atende à forma solene.",
+      "Mensagem privada não equivale a instrumento público ou termo judicial.",
+      "O art. 1.806 exige instrumento público ou termo judicial.",
+      "Silêncio não satisfaz a exigência de renúncia expressa.",
+      "Instrumento particular simples não atende à forma exigida."
     ],
     "legalBasis": "CC, art. 1806",
     "reference": "CC, art. 1806",
@@ -4300,11 +4300,11 @@
     "right": 3,
     "comment": "A questão limita-se ao texto do artigo, sem abordar a discussão jurisprudencial sobre companheiros.",
     "optionComments": [
-      "Incorreto. A questão limita-se ao texto do artigo, sem abordar a discussão jurisprudencial sobre companheiros.",
-      "Incorreto. A questão limita-se ao texto do artigo, sem abordar a discussão jurisprudencial sobre companheiros.",
-      "Incorreto. A questão limita-se ao texto do artigo, sem abordar a discussão jurisprudencial sobre companheiros.",
-      "Correto. A questão limita-se ao texto do artigo, sem abordar a discussão jurisprudencial sobre companheiros.",
-      "Incorreto. A questão limita-se ao texto do artigo, sem abordar a discussão jurisprudencial sobre companheiros."
+      "Colaterais não integram a enumeração literal do art. 1.845.",
+      "A enumeração também inclui ascendentes e cônjuge.",
+      "A enumeração também inclui descendentes e cônjuge.",
+      "Essa é a redação literal do art. 1.845; a questão não resolve a controvérsia sobre companheiros.",
+      "Os colaterais não são herdeiros necessários pelo texto do dispositivo."
     ],
     "legalBasis": "CC, art. 1845",
     "reference": "CC, art. 1845",
@@ -4347,11 +4347,11 @@
     "right": 4,
     "comment": "A metade reservada constitui a legítima.",
     "optionComments": [
-      "Incorreto. A metade reservada constitui a legítima.",
-      "Incorreto. A metade reservada constitui a legítima.",
-      "Incorreto. A metade reservada constitui a legítima.",
-      "Incorreto. A metade reservada constitui a legítima.",
-      "Correto. A metade reservada constitui a legítima."
+      "Um quarto não corresponde à reserva legal.",
+      "Um terço não corresponde à legítima.",
+      "Dois terços não é a fração prevista no art. 1.846.",
+      "A reserva legal não abrange necessariamente toda a herança.",
+      "O art. 1.846 reserva metade dos bens da herança aos herdeiros necessários."
     ],
     "legalBasis": "CC, art. 1846",
     "reference": "CC, art. 1846",
@@ -4394,11 +4394,11 @@
     "right": 0,
     "comment": "O inciso I abrange homicídio doloso consumado ou tentado contra as pessoas indicadas na lei.",
     "optionComments": [
-      "Correto. O inciso I abrange homicídio doloso consumado ou tentado contra as pessoas indicadas na lei.",
-      "Incorreto. O inciso I abrange homicídio doloso consumado ou tentado contra as pessoas indicadas na lei.",
-      "Incorreto. O inciso I abrange homicídio doloso consumado ou tentado contra as pessoas indicadas na lei.",
-      "Incorreto. O inciso I abrange homicídio doloso consumado ou tentado contra as pessoas indicadas na lei.",
-      "Incorreto. O inciso I abrange homicídio doloso consumado ou tentado contra as pessoas indicadas na lei."
+      "O art. 1.814, I, inclui autoria de homicídio doloso tentado contra o autor da sucessão.",
+      "Discordância familiar, isoladamente, não é causa legal de indignidade.",
+      "Residência em outro município não é causa legal.",
+      "Recusar doação em vida não configura por si só indignidade.",
+      "Ausência de contato telefônico não é causa legal autônoma de indignidade."
     ],
     "legalBasis": "CC, art. 1814",
     "reference": "CC, art. 1814",
@@ -4441,11 +4441,11 @@
     "right": 1,
     "comment": "A deserdação exige causa legal expressamente declarada em testamento.",
     "optionComments": [
-      "Incorreto. A deserdação exige causa legal expressamente declarada em testamento.",
-      "Correto. A deserdação exige causa legal expressamente declarada em testamento.",
-      "Incorreto. A deserdação exige causa legal expressamente declarada em testamento.",
-      "Incorreto. A deserdação exige causa legal expressamente declarada em testamento.",
-      "Incorreto. A deserdação exige causa legal expressamente declarada em testamento."
+      "Declaração verbal não atende à forma testamentária exigida.",
+      "O art. 1.964 exige declaração expressa da causa em testamento; sua prova é disciplinada pelo art. 1.965.",
+      "O silêncio não constitui declaração expressa da causa.",
+      "Pedido informal de herdeiro não substitui a manifestação testamentária.",
+      "Acordo posterior à morte não substitui a declaração do testador."
     ],
     "legalBasis": "CC, art. 1964",
     "reference": "CC, art. 1964",
