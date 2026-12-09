@@ -929,8 +929,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00022",
@@ -961,7 +961,7 @@
       "Incorreto. O grupo econômico isoladamente não demonstra abuso da personalidade.",
       "Correto. O § 4º exige os pressupostos do caput, não bastando o grupo econômico."
     ],
-    "legalBasis": "CC, art. 50",
+    "legalBasis": "CC, art. 50, caput e § 4º",
     "reference": "CC, art. 50",
     "trap": "O § 4º exige os requisitos do caput; o grupo econômico isoladamente não basta.",
     "sources": [
@@ -970,8 +970,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00023",
@@ -1011,8 +1011,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00024",
@@ -1052,8 +1052,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00025",
@@ -1093,8 +1093,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00026",
@@ -1134,8 +1134,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00027",
@@ -1175,8 +1175,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00028",
@@ -1216,8 +1216,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00029",
@@ -1263,8 +1263,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00030",
@@ -1310,8 +1310,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00031",
@@ -1357,8 +1357,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00032",
@@ -1404,8 +1404,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00033",
@@ -1451,8 +1451,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00034",
@@ -1498,8 +1498,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00035",
@@ -1528,7 +1528,7 @@
       "Representação legal"
     ],
     "right": 2,
-    "comment": "A lesão exige premente necessidade ou inexperiência e desproporção manifesta.",
+    "comment": "A lesão exige premente necessidade ou inexperiência e desproporção manifesta. A anulação pode ser evitada mediante recomposição suficiente do equilíbrio, conforme o § 2º.",
     "optionComments": [
       "Incorreto. Comoriência diz respeito à morte simultânea presumida.",
       "Incorreto. Encargo é modalidade acessória, não esse defeito de consentimento.",
@@ -1545,8 +1545,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00036",
@@ -1592,8 +1592,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00037",
@@ -1639,8 +1639,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00038",
@@ -1662,22 +1662,22 @@
     "difficulty": "Intermediário",
     "prompt": "Qual situação não constitui coação nos termos do Código Civil?",
     "opts": [
-      "Ameaça de dano iminente e considerável à pessoa",
-      "Ameaça grave contra familiar",
-      "Ameaça ilícita de dano considerável aos bens",
-      "Ameaça grave apta a incutir fundado temor",
+      "Ameaça ilícita que incute fundado temor de dano iminente e considerável à pessoa",
+      "Ameaça ilícita que incute fundado temor de dano iminente e considerável à família",
+      "Ameaça ilícita que incute fundado temor de dano iminente e considerável aos bens",
+      "Ameaça ilícita de dano iminente e considerável à pessoa, considerada a situação concreta da vítima, que lhe incute fundado temor",
       "Ameaça do exercício normal de um direito"
     ],
     "right": 4,
     "comment": "O exercício normal de direito e o simples temor reverencial não constituem coação.",
     "optionComments": [
-      "Incorreto. A ameaça descrita pode configurar coação se produzir fundado temor.",
-      "Incorreto. A ameaça contra familiar pode configurar coação.",
-      "Incorreto. A ameaça ilícita contra bens pode configurar coação.",
-      "Incorreto. O fundado temor de dano iminente e considerável é elemento relevante.",
+      "Incorreto. A situação preenche os elementos da coação contra a pessoa.",
+      "Incorreto. O art. 151 também protege a família.",
+      "Incorreto. A ameaça aos bens pode viciar a vontade.",
+      "Incorreto. A avaliação concreta da vítima é prevista no art. 152.",
       "Correto. O exercício normal de direito não constitui coação, conforme art. 153."
     ],
-    "legalBasis": "CC, art. 153",
+    "legalBasis": "CC, arts. 151 a 153",
     "reference": "CC, art. 153",
     "trap": "O exercício normal de direito e o simples temor reverencial não constituem coação.",
     "sources": [
@@ -1686,8 +1686,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00039",
@@ -1733,8 +1733,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00040",
@@ -1771,7 +1771,7 @@
       "Incorreto. Não há aquisição automática de participação societária.",
       "Incorreto. A fraude não extingue a obrigação originária."
     ],
-    "legalBasis": "CC, art. 158",
+    "legalBasis": "CC, art. 158, caput e § 2º",
     "reference": "CC, art. 158",
     "trap": "O art. 158 permite anular transmissões gratuitas fraudulentas por credores quirografários anteriores.",
     "sources": [
@@ -1780,8 +1780,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00041",
