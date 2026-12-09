@@ -1809,8 +1809,8 @@
     "right": 0,
     "comment": "A prescrição atinge a pretensão nascida da violação do direito.",
     "optionComments": [
-      "Correto. A prescrição atinge a pretensão nascida da violação do direito.",
-      "Incorreto. A prescrição atinge a pretensão nascida da violação do direito."
+      "Correto. A violação do direito faz nascer a pretensão, conforme art. 189.",
+      "Incorreto. Confunde a pretensão com o direito subjetivo: é a pretensão que se sujeita à prescrição."
     ],
     "legalBasis": "CC, art. 189",
     "reference": "CC, art. 189",
@@ -1850,8 +1850,8 @@
     "right": 1,
     "comment": "A renúncia somente vale após consumada a prescrição e sem prejuízo de terceiro.",
     "optionComments": [
-      "Incorreto. A renúncia somente vale após consumada a prescrição e sem prejuízo de terceiro.",
-      "Correto. A renúncia somente vale após consumada a prescrição e sem prejuízo de terceiro."
+      "Incorreto. O art. 191 impede a renúncia antes da consumação do prazo.",
+      "Correto. A renúncia pode ser expressa ou tácita, após a consumação e sem prejuízo de terceiro."
     ],
     "legalBasis": "CC, art. 191",
     "reference": "CC, art. 191",
@@ -1891,8 +1891,8 @@
     "right": 1,
     "comment": "Os prazos prescricionais não podem ser alterados por acordo.",
     "optionComments": [
-      "Incorreto. Os prazos prescricionais não podem ser alterados por acordo.",
-      "Correto. Os prazos prescricionais não podem ser alterados por acordo."
+      "Incorreto. Nem a redução nem a ampliação convencional são permitidas pelo art. 192.",
+      "Correto. Os prazos prescricionais são indisponíveis por acordo das partes."
     ],
     "legalBasis": "CC, art. 192",
     "reference": "CC, art. 192",
@@ -1932,8 +1932,8 @@
     "right": 0,
     "comment": "A sociedade conjugal constitui causa legal de impedimento ou suspensão.",
     "optionComments": [
-      "Correto. A sociedade conjugal constitui causa legal de impedimento ou suspensão.",
-      "Incorreto. A sociedade conjugal constitui causa legal de impedimento ou suspensão."
+      "Correto. O art. 197, I, impede o curso da prescrição durante a sociedade conjugal.",
+      "Incorreto. A regra não exige que os cônjuges estejam litigando ou que haja incapacidade."
     ],
     "legalBasis": "CC, art. 197",
     "reference": "CC, art. 197",
@@ -1973,8 +1973,8 @@
     "right": 1,
     "comment": "A interrupção somente pode ocorrer uma vez.",
     "optionComments": [
-      "Incorreto. A interrupção somente pode ocorrer uma vez.",
-      "Correto. A interrupção somente pode ocorrer uma vez."
+      "Incorreto. O art. 202 limita a interrupção a uma vez, não a sucessivas renovações.",
+      "Correto. A ocorrência de outra causa interruptiva não autoriza reinícios ilimitados da mesma prescrição."
     ],
     "legalBasis": "CC, art. 202",
     "reference": "CC, art. 202",
@@ -2014,8 +2014,8 @@
     "right": 0,
     "comment": "O prazo é o mesmo, observadas as causas legais e o art. 921 do CPC.",
     "optionComments": [
-      "Correto. O prazo é o mesmo, observadas as causas legais e o art. 921 do CPC.",
-      "Incorreto. O prazo é o mesmo, observadas as causas legais e o art. 921 do CPC."
+      "Correto. O art. 206-A adota o prazo da pretensão, observadas as causas legais e o art. 921 do CPC.",
+      "Incorreto. Não existe prazo intercorrente único e autônomo aplicável a todas as pretensões."
     ],
     "legalBasis": "CC, art. 206-A",
     "reference": "CC, art. 206-A",
@@ -2055,8 +2055,8 @@
     "right": 0,
     "comment": "A decadência legal deve ser conhecida de ofício.",
     "optionComments": [
-      "Correto. A decadência legal deve ser conhecida de ofício.",
-      "Incorreto. A decadência legal deve ser conhecida de ofício."
+      "Correto. O art. 210 impõe o conhecimento de ofício da decadência legal.",
+      "Incorreto. A exigência de alegação pela parte diz respeito à decadência convencional, não à legal."
     ],
     "legalBasis": "CC, art. 210",
     "reference": "CC, art. 210",
@@ -2096,8 +2096,8 @@
     "right": 1,
     "comment": "A parte beneficiada pode alegá-la em qualquer grau, mas o juiz não pode suprir a alegação.",
     "optionComments": [
-      "Incorreto. A parte beneficiada pode alegá-la em qualquer grau, mas o juiz não pode suprir a alegação.",
-      "Correto. A parte beneficiada pode alegá-la em qualquer grau, mas o juiz não pode suprir a alegação."
+      "Incorreto. O art. 211 veda ao juiz suprir a alegação da decadência convencional.",
+      "Correto. A parte beneficiada pode alegar a decadência convencional em qualquer grau de jurisdição."
     ],
     "legalBasis": "CC, art. 211",
     "reference": "CC, art. 211",
@@ -2140,11 +2140,11 @@
     "right": 0,
     "comment": "O prazo geral é decenal; os demais dependem de previsão específica.",
     "optionComments": [
-      "Correto. O prazo geral é decenal; os demais dependem de previsão específica.",
-      "Incorreto. O prazo geral é decenal; os demais dependem de previsão específica.",
-      "Incorreto. O prazo geral é decenal; os demais dependem de previsão específica.",
-      "Incorreto. O prazo geral é decenal; os demais dependem de previsão específica.",
-      "Incorreto. O prazo geral é decenal; os demais dependem de previsão específica."
+      "Correto. O art. 205 fixa dez anos quando a lei não prevê prazo menor.",
+      "Incorreto. Cinco anos é prazo específico de determinadas pretensões, como cobrança de dívida líquida constante de instrumento.",
+      "Incorreto. Três anos aplica-se a hipóteses específicas, como reparação civil extracontratual.",
+      "Incorreto. Dois anos aplica-se, por exemplo, à pretensão de prestações alimentares vencidas.",
+      "Incorreto. Um ano é reservado a hipóteses específicas do art. 206, § 1º."
     ],
     "legalBasis": "CC, art. 205",
     "reference": "CC, art. 205",
@@ -2187,11 +2187,11 @@
     "right": 1,
     "comment": "A decadência legal não admite renúncia.",
     "optionComments": [
-      "Incorreto. A decadência legal não admite renúncia.",
-      "Correto. A decadência legal não admite renúncia.",
-      "Incorreto. A decadência legal não admite renúncia.",
-      "Incorreto. A decadência legal não admite renúncia.",
-      "Incorreto. A decadência legal não admite renúncia."
+      "Incorreto. A renúncia não modifica a natureza jurídica do prazo.",
+      "Correto. O art. 209 declara nula a renúncia à decadência legal.",
+      "Incorreto. A possibilidade de renunciar após a consumação é regra da prescrição, não da decadência legal.",
+      "Incorreto. A escritura não sana a vedação legal à renúncia.",
+      "Incorreto. A renúncia nula não constitui causa de interrupção do prazo."
     ],
     "legalBasis": "CC, art. 209",
     "reference": "CC, art. 209",
@@ -2234,11 +2234,11 @@
     "right": 2,
     "comment": "A solidariedade resulta da lei ou da vontade das partes.",
     "optionComments": [
-      "Incorreto. A solidariedade resulta da lei ou da vontade das partes.",
-      "Incorreto. A solidariedade resulta da lei ou da vontade das partes.",
-      "Correto. A solidariedade resulta da lei ou da vontade das partes.",
-      "Incorreto. A solidariedade resulta da lei ou da vontade das partes.",
-      "Incorreto. A solidariedade resulta da lei ou da vontade das partes."
+      "Incorreto. A pluralidade de devedores não basta para constituir solidariedade.",
+      "Incorreto. Não há presunção relativa de solidariedade.",
+      "Correto. O art. 265 exige lei ou vontade das partes; na obrigação divisível aplica-se em regra o art. 257.",
+      "Incorreto. A solidariedade não nasce automaticamente da contratação conjunta.",
+      "Incorreto. Divisibilidade permite fracionamento da prestação, não implica solidariedade."
     ],
     "legalBasis": "CC, art. 265",
     "reference": "CC, art. 265",
@@ -2281,11 +2281,11 @@
     "right": 3,
     "comment": "O credor pode exigir de um ou alguns devedores a dívida comum, parcial ou totalmente.",
     "optionComments": [
-      "Incorreto. O credor pode exigir de um ou alguns devedores a dívida comum, parcial ou totalmente.",
-      "Incorreto. O credor pode exigir de um ou alguns devedores a dívida comum, parcial ou totalmente.",
-      "Incorreto. O credor pode exigir de um ou alguns devedores a dívida comum, parcial ou totalmente.",
-      "Correto. O credor pode exigir de um ou alguns devedores a dívida comum, parcial ou totalmente.",
-      "Incorreto. O credor pode exigir de um ou alguns devedores a dívida comum, parcial ou totalmente."
+      "Incorreto. O litisconsórcio de todos os devedores não é necessário para cobrar dívida solidária.",
+      "Incorreto. O credor não precisa promover divisão judicial prévia.",
+      "Incorreto. A demanda contra um devedor não implica renúncia à solidariedade dos demais.",
+      "Correto. O art. 275 permite exigir a totalidade de qualquer devedor solidário.",
+      "Incorreto. A quota interna de cada devedor não limita a cobrança externa do credor."
     ],
     "legalBasis": "CC, art. 275",
     "reference": "CC, art. 275",
@@ -2328,11 +2328,11 @@
     "right": 4,
     "comment": "Sem culpa e antes da tradição, a obrigação se resolve.",
     "optionComments": [
-      "Incorreto. Sem culpa e antes da tradição, a obrigação se resolve.",
-      "Incorreto. Sem culpa e antes da tradição, a obrigação se resolve.",
-      "Incorreto. Sem culpa e antes da tradição, a obrigação se resolve.",
-      "Incorreto. Sem culpa e antes da tradição, a obrigação se resolve.",
-      "Correto. Sem culpa e antes da tradição, a obrigação se resolve."
+      "Incorreto. Perdas e danos pressupõem culpa nesta hipótese do art. 234.",
+      "Incorreto. A resolução libera ambas as partes, não preserva a obrigação de pagar o preço.",
+      "Incorreto. A coisa certa não pode ser substituída unilateralmente por outra.",
+      "Incorreto. O perecimento não cria solidariedade.",
+      "Correto. O art. 234 resolve a obrigação para ambas as partes se a perda ocorre sem culpa antes da tradição."
     ],
     "legalBasis": "CC, art. 234",
     "reference": "CC, art. 234",
@@ -2375,11 +2375,11 @@
     "right": 0,
     "comment": "A prestação fungível pode ser executada por terceiro à custa do devedor, sem prejuízo da indenização cabível.",
     "optionComments": [
-      "Correto. A prestação fungível pode ser executada por terceiro à custa do devedor, sem prejuízo da indenização cabível.",
-      "Incorreto. A prestação fungível pode ser executada por terceiro à custa do devedor, sem prejuízo da indenização cabível.",
-      "Incorreto. A prestação fungível pode ser executada por terceiro à custa do devedor, sem prejuízo da indenização cabível.",
-      "Incorreto. A prestação fungível pode ser executada por terceiro à custa do devedor, sem prejuízo da indenização cabível.",
-      "Incorreto. A prestação fungível pode ser executada por terceiro à custa do devedor, sem prejuízo da indenização cabível."
+      "Correto. O art. 249 autoriza execução por terceiro às custas do devedor, sem prejuízo da indenização cabível.",
+      "Incorreto. A execução pessoal não é indispensável em prestação fungível.",
+      "Incorreto. A execução substitutiva não elimina o direito à indenização cabível.",
+      "Incorreto. A mora não cria solidariedade entre devedores.",
+      "Incorreto. O credor pode buscar execução substitutiva, não precisa aguardar indefinidamente."
     ],
     "legalBasis": "CC, art. 249",
     "reference": "CC, art. 249",
@@ -2422,11 +2422,11 @@
     "right": 1,
     "comment": "A impossibilidade sem culpa extingue a obrigação de não fazer.",
     "optionComments": [
-      "Incorreto. A impossibilidade sem culpa extingue a obrigação de não fazer.",
-      "Correto. A impossibilidade sem culpa extingue a obrigação de não fazer.",
-      "Incorreto. A impossibilidade sem culpa extingue a obrigação de não fazer.",
-      "Incorreto. A impossibilidade sem culpa extingue a obrigação de não fazer.",
-      "Incorreto. A impossibilidade sem culpa extingue a obrigação de não fazer."
+      "Incorreto. Não se exige prestação tornada impossível sem culpa.",
+      "Correto. O art. 250 extingue a obrigação de não fazer nessa hipótese.",
+      "Incorreto. Não há multa obrigatória pela impossibilidade sem culpa.",
+      "Incorreto. A impossibilidade descrita não gera automaticamente responsabilidade objetiva.",
+      "Incorreto. A impossibilidade não constitui vínculo solidário."
     ],
     "legalBasis": "CC, art. 250",
     "reference": "CC, art. 250",
@@ -2469,11 +2469,11 @@
     "right": 2,
     "comment": "O pagamento deve ser feito ao credor ou representante, ressalvadas ratificação e proveito.",
     "optionComments": [
-      "Incorreto. O pagamento deve ser feito ao credor ou representante, ressalvadas ratificação e proveito.",
-      "Incorreto. O pagamento deve ser feito ao credor ou representante, ressalvadas ratificação e proveito.",
-      "Correto. O pagamento deve ser feito ao credor ou representante, ressalvadas ratificação e proveito.",
-      "Incorreto. O pagamento deve ser feito ao credor ou representante, ressalvadas ratificação e proveito.",
-      "Incorreto. O pagamento deve ser feito ao credor ou representante, ressalvadas ratificação e proveito."
+      "Incorreto. A solidariedade não é requisito da ratificação do pagamento.",
+      "Incorreto. O art. 308 admite expressamente ratificação pelo credor.",
+      "Correto. O pagamento vale se ratificado ou na medida em que beneficiar o credor.",
+      "Incorreto. Recibo de terceiro sem poderes não basta por si só.",
+      "Incorreto. A pressa do devedor não torna o terceiro legitimado a receber."
     ],
     "legalBasis": "CC, art. 308",
     "reference": "CC, art. 308",
@@ -2516,11 +2516,11 @@
     "right": 3,
     "comment": "O inadimplemento no termo constitui mora de pleno direito.",
     "optionComments": [
-      "Incorreto. O inadimplemento no termo constitui mora de pleno direito.",
-      "Incorreto. O inadimplemento no termo constitui mora de pleno direito.",
-      "Incorreto. O inadimplemento no termo constitui mora de pleno direito.",
-      "Correto. O inadimplemento no termo constitui mora de pleno direito.",
-      "Incorreto. O inadimplemento no termo constitui mora de pleno direito."
+      "Incorreto. O protesto não é requisito geral da mora ex re.",
+      "Incorreto. A interpelação é necessária em regra quando não há termo, não neste caso.",
+      "Incorreto. A mora não depende de sentença constitutiva.",
+      "Correto. O art. 397 estabelece mora de pleno direito pelo inadimplemento no termo.",
+      "Incorreto. A citação não é indispensável quando a mora já decorre do vencimento."
     ],
     "legalBasis": "CC, art. 397",
     "reference": "CC, art. 397",
@@ -2563,11 +2563,11 @@
     "right": 4,
     "comment": "A reparação abrange o que efetivamente se perdeu e o que razoavelmente se deixou de lucrar.",
     "optionComments": [
-      "Incorreto. A reparação abrange o que efetivamente se perdeu e o que razoavelmente se deixou de lucrar.",
-      "Incorreto. A reparação abrange o que efetivamente se perdeu e o que razoavelmente se deixou de lucrar.",
-      "Incorreto. A reparação abrange o que efetivamente se perdeu e o que razoavelmente se deixou de lucrar.",
-      "Incorreto. A reparação abrange o que efetivamente se perdeu e o que razoavelmente se deixou de lucrar.",
-      "Correto. A reparação abrange o que efetivamente se perdeu e o que razoavelmente se deixou de lucrar."
+      "Incorreto. O dano emergente não esgota a reparação.",
+      "Incorreto. O lucro cessante não exclui a perda efetivamente sofrida.",
+      "Incorreto. A multa contratual não define por si só as parcelas do art. 402.",
+      "Incorreto. Despesas judiciais não esgotam as perdas e danos.",
+      "Correto. O art. 402 abrange perda efetiva e lucro razoavelmente frustrado, ressalvadas exceções legais."
     ],
     "legalBasis": "CC, art. 402",
     "reference": "CC, art. 402",
@@ -2610,11 +2610,11 @@
     "right": 0,
     "comment": "A cominação não pode exceder o valor da obrigação principal.",
     "optionComments": [
-      "Correto. A cominação não pode exceder o valor da obrigação principal.",
-      "Incorreto. A cominação não pode exceder o valor da obrigação principal.",
-      "Incorreto. A cominação não pode exceder o valor da obrigação principal.",
-      "Incorreto. A cominação não pode exceder o valor da obrigação principal.",
-      "Incorreto. A cominação não pode exceder o valor da obrigação principal."
+      "Correto. O art. 412 limita a pena ao valor da obrigação principal.",
+      "Incorreto. R$ 20 mil correspondem ao dobro do principal e excedem o limite do art. 412.",
+      "Incorreto. R$ 30 mil superam o principal em R$ 20 mil.",
+      "Incorreto. R$ 50 mil correspondem a cinco vezes o principal, acima do limite.",
+      "Incorreto. Existe limite expresso no art. 412; ainda pode haver redução equitativa nos termos do art. 413."
     ],
     "legalBasis": "CC, art. 412",
     "reference": "CC, art. 412",
@@ -2657,11 +2657,11 @@
     "right": 1,
     "comment": "Havendo direito de arrependimento, as arras têm função exclusivamente indenizatória, sem indenização suplementar.",
     "optionComments": [
-      "Incorreto. Havendo direito de arrependimento, as arras têm função exclusivamente indenizatória, sem indenização suplementar.",
-      "Correto. Havendo direito de arrependimento, as arras têm função exclusivamente indenizatória, sem indenização suplementar.",
-      "Incorreto. Havendo direito de arrependimento, as arras têm função exclusivamente indenizatória, sem indenização suplementar.",
-      "Incorreto. Havendo direito de arrependimento, as arras têm função exclusivamente indenizatória, sem indenização suplementar.",
-      "Incorreto. Havendo direito de arrependimento, as arras têm função exclusivamente indenizatória, sem indenização suplementar."
+      "Incorreto. As arras penitenciais produzem efeitos patrimoniais: perda ou devolução mais o equivalente.",
+      "Correto. O art. 420 atribui função exclusivamente indenizatória e exclui indenização suplementar.",
+      "Incorreto. A previsão de arrependimento distingue as arras penitenciais das confirmatórias.",
+      "Incorreto. As arras são instituto civil, não sanção criminal.",
+      "Incorreto. As arras não constituem por si mesmas direito real de garantia."
     ],
     "legalBasis": "CC, art. 420",
     "reference": "CC, art. 420",
