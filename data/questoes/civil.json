@@ -3605,8 +3605,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00082",
@@ -3646,8 +3646,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00083",
@@ -3687,8 +3687,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00084",
@@ -3728,8 +3728,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00085",
@@ -3755,10 +3755,10 @@
       "Errado"
     ],
     "right": 1,
-    "comment": "O prazo geral é de quinze anos, independentemente de título e boa-fé, com redução legal em hipóteses específicas.",
+    "comment": "A modalidade extraordinária dispensa justo título e boa-fé. Exige posse como dono, contínua e sem oposição, durante quinze anos, reduzidos a dez se houver moradia habitual ou obras ou serviços produtivos (art. 1.238).",
     "optionComments": [
       "Justo título e boa-fé não são requisitos da modalidade extraordinária.",
-      "O art. 1.238 dispensa título e boa-fé, exigindo os demais requisitos legais."
+      "A modalidade extraordinária dispensa justo título e boa-fé. Exige posse como dono, contínua e sem oposição, durante quinze anos, reduzidos a dez se houver moradia habitual ou obras ou serviços produtivos (art. 1.238)."
     ],
     "legalBasis": "CC, art. 1238",
     "reference": "CC, art. 1238",
@@ -3769,8 +3769,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00086",
@@ -3796,9 +3796,9 @@
       "Errado"
     ],
     "right": 0,
-    "comment": "Exige também moradia própria ou familiar e ausência de propriedade de outro imóvel urbano ou rural.",
+    "comment": "Além do limite de área e do prazo, exige posse como dono, ininterrupta, moradia própria ou familiar e inexistência de outro imóvel urbano ou rural. O benefício não pode ser reconhecido mais de uma vez ao mesmo possuidor (art. 1.240).",
     "optionComments": [
-      "Área máxima de 250 m² e cinco anos sem oposição são requisitos, além dos demais do art. 1.240.",
+      "Além do limite de área e do prazo, exige posse como dono, ininterrupta, moradia própria ou familiar e inexistência de outro imóvel urbano ou rural. O benefício não pode ser reconhecido mais de uma vez ao mesmo possuidor (art. 1.240).",
       "Esses requisitos estão expressamente previstos; não são, contudo, suficientes isoladamente."
     ],
     "legalBasis": "CC, art. 1240",
@@ -3810,8 +3810,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00087",
@@ -3851,8 +3851,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00088",
@@ -3892,8 +3892,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00089",
@@ -3939,8 +3939,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00090",
@@ -3986,8 +3986,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00091",
@@ -4033,8 +4033,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00092",
@@ -4080,8 +4080,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00093",
@@ -4127,8 +4127,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00094",
@@ -4174,8 +4174,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00095",
@@ -4221,8 +4221,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00096",
@@ -4268,8 +4268,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00097",
@@ -4315,8 +4315,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00098",
@@ -4362,8 +4362,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00099",
@@ -4392,9 +4392,9 @@
       "Ausência de contato telefônico."
     ],
     "right": 0,
-    "comment": "O inciso I abrange homicídio doloso consumado ou tentado contra as pessoas indicadas na lei.",
+    "comment": "O homicídio doloso tentado ou consumado contra o autor da sucessão é causa de indignidade. O art. 1.814, I, também alcança coautores e partícipes e prevê outras vítimas protegidas. O art. 1.815-A prevê exclusão imediata com o trânsito em julgado da condenação penal nas hipóteses do art. 1.814.",
     "optionComments": [
-      "O art. 1.814, I, inclui autoria de homicídio doloso tentado contra o autor da sucessão.",
+      "O homicídio doloso tentado ou consumado contra o autor da sucessão é causa de indignidade. O art. 1.814, I, também alcança coautores e partícipes e prevê outras vítimas protegidas. O art. 1.815-A prevê exclusão imediata com o trânsito em julgado da condenação penal nas hipóteses do art. 1.814.",
       "Discordância familiar, isoladamente, não é causa legal de indignidade.",
       "Residência em outro município não é causa legal.",
       "Recusar doação em vida não configura por si só indignidade.",
@@ -4409,8 +4409,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00100",
@@ -4439,10 +4439,10 @@
       "Acordo privado posterior à morte."
     ],
     "right": 1,
-    "comment": "A deserdação exige causa legal expressamente declarada em testamento.",
+    "comment": "A causa legal da deserdação deve ser expressa em testamento (art. 1.964). Pelo art. 1.965, cabe ao beneficiado provar sua veracidade, no prazo de quatro anos contado da abertura do testamento.",
     "optionComments": [
       "Declaração verbal não atende à forma testamentária exigida.",
-      "O art. 1.964 exige declaração expressa da causa em testamento; sua prova é disciplinada pelo art. 1.965.",
+      "A causa legal da deserdação deve ser expressa em testamento (art. 1.964). Pelo art. 1.965, cabe ao beneficiado provar sua veracidade, no prazo de quatro anos contado da abertura do testamento.",
       "O silêncio não constitui declaração expressa da causa.",
       "Pedido informal de herdeiro não substitui a manifestação testamentária.",
       "Acordo posterior à morte não substitui a declaração do testador."
@@ -4456,7 +4456,7 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   }
 ]
