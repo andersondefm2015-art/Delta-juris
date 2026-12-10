@@ -1821,8 +1821,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00042",
@@ -1862,8 +1862,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00043",
@@ -1903,8 +1903,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00044",
@@ -1944,8 +1944,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00045",
@@ -1985,8 +1985,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00046",
@@ -2026,8 +2026,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00047",
@@ -2067,8 +2067,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00048",
@@ -2108,8 +2108,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00049",
@@ -2155,8 +2155,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00050",
@@ -2202,8 +2202,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00051",
@@ -2249,8 +2249,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00052",
@@ -2296,8 +2296,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00053",
@@ -2317,7 +2317,7 @@
       "Defensor Público"
     ],
     "difficulty": "Intermediário",
-    "prompt": "Antes da tradição, coisa certa perece sem culpa do devedor. Qual consequência?",
+    "prompt": "Em obrigação de dar coisa certa (não de restituir), a coisa perece antes da tradição, sem culpa do devedor e sem mora. Qual consequência?",
     "opts": [
       "O devedor deve sempre pagar perdas e danos",
       "O credor deve pagar integralmente o preço",
@@ -2326,25 +2326,25 @@
       "Resolve-se a obrigação para ambas as partes"
     ],
     "right": 4,
-    "comment": "Sem culpa e antes da tradição, a obrigação se resolve.",
+    "comment": "Na obrigação de entrega de coisa certa, a perda fortuita antes da tradição resolve o vínculo para ambas as partes. A restituição de coisa certa segue regra própria do art. 238.",
     "optionComments": [
       "Incorreto. Perdas e danos pressupõem culpa nesta hipótese do art. 234.",
       "Incorreto. A resolução libera ambas as partes, não preserva a obrigação de pagar o preço.",
       "Incorreto. A coisa certa não pode ser substituída unilateralmente por outra.",
       "Incorreto. O perecimento não cria solidariedade.",
-      "Correto. O art. 234 resolve a obrigação para ambas as partes se a perda ocorre sem culpa antes da tradição."
+      "Correto. Na obrigação de entrega de coisa certa, a perda fortuita antes da tradição resolve o vínculo para ambas as partes. A restituição de coisa certa segue regra própria do art. 238."
     ],
     "legalBasis": "CC, art. 234",
     "reference": "CC, art. 234",
-    "trap": "Sem culpa e antes da tradição, a obrigação se resolve.",
+    "trap": "Na obrigação de entrega de coisa certa, a perda fortuita antes da tradição resolve o vínculo para ambas as partes. A restituição de coisa certa segue regra própria do art. 238.",
     "sources": [
       {
         "title": "CC, art. 234",
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00054",
@@ -2364,7 +2364,7 @@
       "Defensor Público"
     ],
     "difficulty": "Intermediário",
-    "prompt": "Prestação fungível não é executada pelo devedor em mora. Qual faculdade tem o credor?",
+    "prompt": "Uma obrigação de fazer fungível não é executada pelo devedor em mora. Segundo o art. 249 do CC, qual faculdade tem o credor?",
     "opts": [
       "Mandar executá-la por terceiro à custa do devedor",
       "Exigir necessariamente execução pessoal",
@@ -2373,9 +2373,9 @@
       "Aguardar indefinidamente a execução"
     ],
     "right": 0,
-    "comment": "A prestação fungível pode ser executada por terceiro à custa do devedor, sem prejuízo da indenização cabível.",
+    "comment": "Cabe execução substitutiva às custas do devedor, preservada a indenização cabível. Em situação urgente, o parágrafo único permite agir sem autorização judicial.",
     "optionComments": [
-      "Correto. O art. 249 autoriza execução por terceiro às custas do devedor, sem prejuízo da indenização cabível.",
+      "Correto. Cabe execução substitutiva às custas do devedor, preservada a indenização cabível. Em situação urgente, o parágrafo único permite agir sem autorização judicial.",
       "Incorreto. A execução pessoal não é indispensável em prestação fungível.",
       "Incorreto. A execução substitutiva não elimina o direito à indenização cabível.",
       "Incorreto. A mora não cria solidariedade entre devedores.",
@@ -2383,15 +2383,15 @@
     ],
     "legalBasis": "CC, art. 249",
     "reference": "CC, art. 249",
-    "trap": "A prestação fungível pode ser executada por terceiro à custa do devedor, sem prejuízo da indenização cabível.",
+    "trap": "Cabe execução substitutiva às custas do devedor, preservada a indenização cabível. Em situação urgente, o parágrafo único permite agir sem autorização judicial.",
     "sources": [
       {
         "title": "CC, art. 249",
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00055",
@@ -2437,8 +2437,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00056",
@@ -2458,7 +2458,7 @@
       "Defensor Público"
     ],
     "difficulty": "Intermediário",
-    "prompt": "O devedor paga a terceiro sem poderes para receber. Em que hipótese o pagamento pode valer?",
+    "prompt": "O devedor paga a terceiro sem poderes para receber, que não é credor putativo. Segundo o art. 308 do CC, em que hipótese o pagamento pode valer?",
     "opts": [
       "Somente se houver solidariedade",
       "Nunca, mesmo se ratificado",
@@ -2467,25 +2467,25 @@
       "Sempre que o devedor agir com pressa"
     ],
     "right": 2,
-    "comment": "O pagamento deve ser feito ao credor ou representante, ressalvadas ratificação e proveito.",
+    "comment": "A ratificação ou o benefício efetivo ao credor pode conferir eficácia ao pagamento. O credor putativo de boa-fé é hipótese distinta, disciplinada pelo art. 309.",
     "optionComments": [
       "Incorreto. A solidariedade não é requisito da ratificação do pagamento.",
       "Incorreto. O art. 308 admite expressamente ratificação pelo credor.",
-      "Correto. O pagamento vale se ratificado ou na medida em que beneficiar o credor.",
+      "Correto. A ratificação ou o benefício efetivo ao credor pode conferir eficácia ao pagamento. O credor putativo de boa-fé é hipótese distinta, disciplinada pelo art. 309.",
       "Incorreto. Recibo de terceiro sem poderes não basta por si só.",
       "Incorreto. A pressa do devedor não torna o terceiro legitimado a receber."
     ],
     "legalBasis": "CC, art. 308",
     "reference": "CC, art. 308",
-    "trap": "O pagamento deve ser feito ao credor ou representante, ressalvadas ratificação e proveito.",
+    "trap": "A ratificação ou o benefício efetivo ao credor pode conferir eficácia ao pagamento. O credor putativo de boa-fé é hipótese distinta, disciplinada pelo art. 309.",
     "sources": [
       {
         "title": "CC, art. 308",
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00057",
@@ -2505,7 +2505,7 @@
       "Defensor Público"
     ],
     "difficulty": "Intermediário",
-    "prompt": "Obrigação positiva, líquida e com vencimento certo não é cumprida no termo. Como se constitui a mora?",
+    "prompt": "Obrigação positiva, líquida e com vencimento certo não é cumprida no termo por fato imputável ao devedor. Como se constitui a mora?",
     "opts": [
       "Somente por protesto",
       "Somente por interpelação extrajudicial",
@@ -2514,25 +2514,25 @@
       "Apenas por citação judicial"
     ],
     "right": 3,
-    "comment": "O inadimplemento no termo constitui mora de pleno direito.",
+    "comment": "A mora decorre do vencimento, sem interpelação, desde que o atraso seja imputável ao devedor (arts. 396 e 397).",
     "optionComments": [
       "Incorreto. O protesto não é requisito geral da mora ex re.",
       "Incorreto. A interpelação é necessária em regra quando não há termo, não neste caso.",
       "Incorreto. A mora não depende de sentença constitutiva.",
-      "Correto. O art. 397 estabelece mora de pleno direito pelo inadimplemento no termo.",
+      "Correto. A mora decorre do vencimento, sem interpelação, desde que o atraso seja imputável ao devedor (arts. 396 e 397).",
       "Incorreto. A citação não é indispensável quando a mora já decorre do vencimento."
     ],
     "legalBasis": "CC, art. 397",
     "reference": "CC, art. 397",
-    "trap": "O inadimplemento no termo constitui mora de pleno direito.",
+    "trap": "A mora decorre do vencimento, sem interpelação, desde que o atraso seja imputável ao devedor (arts. 396 e 397).",
     "sources": [
       {
         "title": "CC, art. 397",
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00058",
@@ -2578,8 +2578,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00059",
@@ -2625,8 +2625,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00060",
@@ -2672,8 +2672,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00061",
