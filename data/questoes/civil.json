@@ -2699,9 +2699,9 @@
       "Errado"
     ],
     "right": 0,
-    "comment": "A função social limita a liberdade contratual.",
+    "comment": "A autonomia contratual é limitada pela função social. Nas relações privadas, a intervenção é mínima e a revisão é excepcional, conforme o parágrafo único do art. 421.",
     "optionComments": [
-      "Correto. O art. 421 subordina a liberdade contratual à função social.",
+      "Correto. A autonomia contratual é limitada pela função social. Nas relações privadas, a intervenção é mínima e a revisão é excepcional, conforme o parágrafo único do art. 421.",
       "Incorreto. A autonomia privada não é ilimitada: a função social constitui limite expresso."
     ],
     "legalBasis": "CC, art. 421",
@@ -2713,8 +2713,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00062",
@@ -2754,8 +2754,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00063",
@@ -2795,8 +2795,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00064",
@@ -2836,8 +2836,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00065",
@@ -2863,9 +2863,9 @@
       "Errado"
     ],
     "right": 0,
-    "comment": "O vício oculto relevante autoriza a redibição.",
+    "comment": "O defeito oculto que compromete o uso ou reduz o valor da coisa permite a redibição; a regra também alcança doações onerosas.",
     "optionComments": [
-      "Correto. O art. 441 admite a rejeição por defeito oculto que torne a coisa imprópria ao uso ou diminua seu valor.",
+      "Correto. O defeito oculto que compromete o uso ou reduz o valor da coisa permite a redibição; a regra também alcança doações onerosas.",
       "Incorreto. A existência de contrato comutativo não impede a redibição por vício oculto relevante."
     ],
     "legalBasis": "CC, art. 441",
@@ -2877,8 +2877,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00066",
@@ -2918,8 +2918,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00067",
@@ -2959,8 +2959,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00068",
@@ -3000,8 +3000,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00069",
@@ -3047,8 +3047,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00070",
@@ -3094,8 +3094,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00071",
@@ -3141,8 +3141,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00072",
@@ -3171,9 +3171,9 @@
       "Extinção automática sem pedido"
     ],
     "right": 0,
-    "comment": "O devedor pode pedir a resolução nas condições legais.",
+    "comment": "O devedor pode pedir resolução; os efeitos da sentença retroagem à citação. O réu pode evitá-la oferecendo ajuste equitativo das condições (art. 479).",
     "optionComments": [
-      "Correto. O art. 478 autoriza o devedor a pedir resolução quando preenchidos os requisitos descritos.",
+      "Correto. O devedor pode pedir resolução; os efeitos da sentença retroagem à citação. O réu pode evitá-la oferecendo ajuste equitativo das condições (art. 479).",
       "Incorreto. O fato superveniente não constitui nulidade originária.",
       "Incorreto. A onerosidade excessiva não autoriza prisão do credor.",
       "Incorreto. Não existe conversão obrigatória em gratuidade; o art. 479 admite evitar a resolução mediante modificação equitativa.",
@@ -3188,8 +3188,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00073",
@@ -3235,8 +3235,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00074",
@@ -3282,8 +3282,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00075",
@@ -3329,8 +3329,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00076",
@@ -3376,8 +3376,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00077",
@@ -3423,8 +3423,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00078",
@@ -3453,13 +3453,13 @@
       "Extensão do dano"
     ],
     "right": 4,
-    "comment": "A indenização mede-se pela extensão do dano, ressalvada a possibilidade legal de redução equitativa.",
+    "comment": "O parâmetro geral é o prejuízo sofrido. O juiz pode reduzir equitativamente a indenização quando houver desproporção excessiva entre culpa e dano, nos termos do parágrafo único do art. 944.",
     "optionComments": [
       "Incorreto. O patrimônio do responsável não é o critério geral do art. 944.",
       "Incorreto. Não existe esse valor fixo geral no dispositivo.",
       "Incorreto. A gravidade penal não é o critério geral da indenização civil.",
       "Incorreto. O valor contratual não determina necessariamente a extensão do dano.",
-      "Correto. O art. 944 adota a extensão do dano, admitindo redução equitativa na hipótese de seu parágrafo único."
+      "Correto. O parâmetro geral é o prejuízo sofrido. O juiz pode reduzir equitativamente a indenização quando houver desproporção excessiva entre culpa e dano, nos termos do parágrafo único do art. 944."
     ],
     "legalBasis": "CC, art. 944",
     "reference": "CC, art. 944",
@@ -3470,8 +3470,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00079",
@@ -3517,8 +3517,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00080",
@@ -3564,8 +3564,8 @@
         "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
       }
     ],
-    "status": "pendente_verificacao",
-    "reviewedAt": ""
+    "status": "validada",
+    "reviewedAt": "2026-12-09"
   },
   {
     "id": "DCIV-00081",
