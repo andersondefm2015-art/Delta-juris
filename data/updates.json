@@ -1,7 +1,27 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-08T21:22:07.486639+00:00",
+  "updated_at": "2026-12-10T00:05:29.652559+00:00",
   "items": [
+    {
+      "id": "7fa545e6e09e1db01445",
+      "source": "STJ",
+      "title": "Informativo n. 913 - 9 de Dezembro de 2026",
+      "url": "https://ww2.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0913.cod.&from=feed",
+      "published": "2026-12-09T00:00:00-03:00",
+      "category": "Não classificado",
+      "content_status": "metadata_only",
+      "verified_legal_summary": false
+    },
+    {
+      "id": "e55b39cc681a4c990815",
+      "source": "STJ",
+      "title": "Legitimidade passiva nas ações de indenização por falha na prestação de serviços de atendimento médico ocorrida em unidade de saúde privada conveniada ao Sistema Único de Saúde (SUS).",
+      "url": "https://scon.stj.jus.br/SCON/pesquisa_pronta/toc.jsp?livre=@docn='4515'",
+      "published": "2026-12-09T00:00:00-03:00",
+      "category": "Não classificado",
+      "content_status": "metadata_only",
+      "verified_legal_summary": false
+    },
     {
       "id": "62728987cc2b7dc92f42",
       "source": "STJ",
@@ -1518,7 +1538,7 @@
   ],
   "stats": {
     "fetched": 141,
-    "stored": 148,
+    "stored": 150,
     "failed_sources": 1
   }
 }
