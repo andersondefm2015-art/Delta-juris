@@ -1,7 +1,17 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-15T06:38:48.557052+00:00",
+  "updated_at": "2026-12-16T04:19:20.922727+00:00",
   "items": [
+    {
+      "id": "c3e421bc134e3aee2023",
+      "source": "STJ",
+      "title": "Informativo n. 914 - 15 de Dezembro de 2026",
+      "url": "https://ww2.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0914.cod.&from=feed",
+      "published": "2026-12-15T00:00:00-03:00",
+      "category": "Não classificado",
+      "content_status": "metadata_only",
+      "verified_legal_summary": false
+    },
     {
       "id": "7fa545e6e09e1db01445",
       "source": "STJ",
@@ -1538,7 +1548,7 @@
   ],
   "stats": {
     "fetched": 141,
-    "stored": 150,
+    "stored": 151,
     "failed_sources": 1
   }
 }
