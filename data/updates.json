@@ -1,7 +1,17 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-22T02:40:35.874039+00:00",
+  "updated_at": "2026-12-22T16:45:17.240673+00:00",
   "items": [
+    {
+      "id": "40af7c6a320da22a8ec9",
+      "source": "STJ",
+      "title": "A reiteração automática de ordens de bloqueio pelo SISBAJUD (\"teimosinha\") é legítima, cabendo ao executado demonstrar a existência de impedimento à medida.",
+      "url": "https://scon.stj.jus.br/SCON/pesquisa_pronta/toc.jsp?livre=@docn='8970'",
+      "published": "2026-12-15T00:00:00-03:00",
+      "category": "Não classificado",
+      "content_status": "metadata_only",
+      "verified_legal_summary": false
+    },
     {
       "id": "c3e421bc134e3aee2023",
       "source": "STJ",
@@ -1517,20 +1527,20 @@
     {
       "source": "STJ",
       "url": "https://processo.stj.jus.br/jurisprudencia/externo/InformativoFeed",
-      "status": "error",
-      "count": 0
+      "status": "ok",
+      "count": 60
     },
     {
       "source": "STJ",
       "url": "https://scon.stj.jus.br/SCON/JurisprudenciaEmTesesFeed",
-      "status": "error",
-      "count": 0
+      "status": "ok",
+      "count": 60
     },
     {
       "source": "STJ",
       "url": "https://scon.stj.jus.br/SCON/PesquisaProntaFeed",
-      "status": "error",
-      "count": 0
+      "status": "ok",
+      "count": 20
     },
     {
       "source": "STF",
@@ -1541,29 +1551,14 @@
   ],
   "errors": [
     {
-      "source": "STJ",
-      "url": "https://processo.stj.jus.br/jurisprudencia/externo/InformativoFeed",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "STJ",
-      "url": "https://scon.stj.jus.br/SCON/JurisprudenciaEmTesesFeed",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "STJ",
-      "url": "https://scon.stj.jus.br/SCON/PesquisaProntaFeed",
-      "message": "HTTP Error 403: Forbidden"
-    },
-    {
       "source": "STF",
       "url": "https://portal.stf.jus.br/textos/verTexto.asp?servico=informativoSTF",
       "message": "HTTP Error 403: Forbidden"
     }
   ],
   "stats": {
-    "fetched": 0,
-    "stored": 151,
-    "failed_sources": 4
+    "fetched": 140,
+    "stored": 152,
+    "failed_sources": 1
   }
 }
