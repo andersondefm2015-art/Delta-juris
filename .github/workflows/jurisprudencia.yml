@@ -1,0 +1,61 @@
+name: Delta Juris - Banco de Acordaos
+
+on:
+  workflow_dispatch:
+    inputs:
+      desde:
+        description: 'Data inicial dos arquivos mensais (AAAA-MM-DD)'
+        required: true
+        default: '2024-01-01'
+        type: string
+      arquivos_por_orgao:
+        description: 'Arquivos mensais pendentes por orgao'
+        type: choice
+        required: true
+        default: '1'
+        options:
+          - '1'
+          - '2'
+          - '3'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: delta-juris-banco-acordaos
+  cancel-in-progress: false
+
+jobs:
+  importacao:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Baixar repositorio
+        uses: actions/checkout@v6
+        with:
+          ref: main
+
+      - name: Configurar Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Importar acordaos oficiais do STJ
+        env:
+          DATA_INICIAL: ${{ inputs.desde }}
+          ARQUIVOS_POR_ORGAO: ${{ inputs.arquivos_por_orgao }}
+        run: |
+          python scripts/collect_jurisprudencia.py --desde "$DATA_INICIAL" --arquivos-por-orgao "$ARQUIVOS_POR_ORGAO"
+
+      - name: Salvar banco individualizado
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- data/jurisprudencia/
+          if git diff --cached --quiet; then
+            echo "Nenhuma mudanca a salvar"
+            exit 0
+          fi
+          git commit -m "Atualizar banco jurisprudencial individualizado"
+          git pull --rebase origin main
+          git push origin HEAD:main
