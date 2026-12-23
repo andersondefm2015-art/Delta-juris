@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Banco jurisprudencial | Delta Juris</title>
+<style>
+:root{color-scheme:dark;--bg:#0c1320;--panel:#131e2e;--line:#29374a;--ink:#edf2f8;--muted:#aab9cc;--accent:#e9bb70;--blue:#8dc7f6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}header{border-bottom:1px solid var(--line);background:#0b1523}.top{max-width:1200px;margin:auto;padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:750;letter-spacing:.035em;color:var(--accent)}.back{color:var(--muted)}
+main{max-width:1200px;margin:0 auto;padding:30px 24px 50px}h1{font-size:clamp(27px,4vw,38px);line-height:1.15;margin:0 0 10px;letter-spacing:-.035em}h2{font-size:16px;margin:0 0 10px}.intro{color:var(--muted);margin:0 0 24px;max-width:780px}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 24px}.metric{background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:14px 17px}.metric b{display:block;font-size:26px;color:var(--accent)}.metric span{color:var(--muted);font-size:13px}.layout{display:grid;grid-template-columns:255px 1fr;gap:20px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:17px}.filters{align-self:start;position:sticky;top:12px}.field{margin-bottom:14px}label{display:block;font-weight:650;font-size:13px;margin:0 0 6px}select,input,button{font:inherit}select,input{width:100%;border:1px solid var(--line);border-radius:8px;padding:10px 11px;background:#0d1725;color:var(--ink)}button{border:1px solid var(--line);background:#213147;color:var(--ink);border-radius:8px;padding:9px 14px;cursor:pointer}button:disabled{opacity:.4;cursor:not-allowed}button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.muted{color:var(--muted);font-size:13px}.note{padding:12px 14px;background:#1d2734;border:1px solid var(--line);border-radius:9px;margin:0 0 15px;color:#d4dfeb}.record{border:1px solid var(--line);border-radius:10px;padding:17px;margin:0 0 12px;background:var(--panel)}.record h3{font-size:17px;line-height:1.3;margin:9px 0 6px}.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.chip{border:1px solid var(--line);border-radius:6px;display:inline-block;padding:3px 7px;color:var(--muted);font-size:12px}.pending{color:#f0c986;border-color:#65502d}.checked{color:#9ae6b4;border-color:#345e43}.meta{color:var(--muted);font-size:13px;margin:8px 0}.actions{display:flex;flex-wrap:wrap;gap:15px;margin-top:12px}.pager{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:16px}.fail{color:#f3c58a;margin-bottom:16px;white-space:pre-wrap}.empty{padding:25px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:10px}footer{border-top:1px solid var(--line);margin-top:32px;padding-top:12px;color:var(--muted);font-size:12px}
+@media(max-width:740px){main{padding:20px 13px}.top{padding:14px}.layout{grid-template-columns:1fr}.filters{position:static}.metric{padding:12px 9px}.metric b{font-size:20px}.metric span{font-size:11px}}
+</style>
+</head>
+<body>
+<header><div class="top"><a class="brand" href="./">DELTA JURIS</a><a class="back" href="./">Voltar à plataforma</a></div></header>
+<main>
+<h1>Banco jurisprudencial</h1>
+<p class="intro">Acórdãos individualizados para pesquisa por matéria, assunto e processo. Consulte o documento oficial e a situação da revisão antes de utilizar o entendimento em provas.</p>
+<section class="metrics" aria-label="Totalizadores">
+ <div class="metric"><b id="total">—</b><span>Acórdãos indexados</span></div>
+ <div class="metric"><b id="subjects">—</b><span>Matérias com registros</span></div>
+ <div class="metric"><b id="verified">—</b><span>Revisados juridicamente</span></div>
+</section>
+<div id="fail" class="fail" role="status"></div>
+<div class="layout">
+ <aside class="panel filters" aria-label="Filtros">
+ <h2>Filtrar julgados</h2>
+ <div class="field"><label for="discipline">Matéria</label><select id="discipline" disabled><option>Aguardando base</option></select></div>
+ <div class="field"><label for="topic">Assunto</label><select id="topic" disabled><option>Todos os assuntos</option></select></div>
+ <div class="field"><label for="query">Pesquisar nesta matéria</label><input id="query" type="search" placeholder="Processo, tema, relator..." disabled></div>
+ <div class="field"><label for="status">Revisão</label><select id="status" disabled><option value="">Todos</option><option value="pendente_verificacao">Pendente de revisão</option><option value="verificado">Verificado</option></select></div>
+ <button id="reset" disabled>Limpar filtros</button>
+ <p class="muted" id="updated"></p>
+ </aside>
+ <section aria-label="Resultados">
+  <p class="note">A classificação inicial é automatizada. Os registros pendentes não representam teses atuais confirmadas; o inteiro teor permanece na fonte oficial.</p>
+  <h2 id="resultCount" aria-live="polite">Carregando banco...</h2>
+  <div id="results"></div>
+  <div class="pager"><button id="prev" disabled>Anterior</button><span class="muted" id="page"></span><button id="next" disabled>Próxima</button></div>
+ </section>
+</div>
+<footer>Fonte dos registros iniciais: <a href="https://dadosabertos.web.stj.jus.br/" target="_blank" rel="noopener noreferrer">Portal de Dados Abertos do Superior Tribunal de Justiça</a>. Índice educacional; o acórdão oficial prevalece.</footer>
+</main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const directory="./data/jurisprudencia/";
+let manifest=null, rows=[], visible=[], page=0, seq=0;
+const PAGE_SIZE=25;
+const format=n=>Number(n).toLocaleString("pt-BR");
+const fold=s=>String(s??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const date=s=>/^\d{4}-\d{2}-\d{2}$/.test(s??"")?s.split("-").reverse().join("/"):"Não informada";
+function el(tag,value,cls){const n=document.createElement(tag);if(value!=null)n.textContent=value;if(cls)n.className=cls;return n;}
+function safeLink(url,name){
+ try{const u=new URL(url);if(u.protocol==="https:"&&(u.hostname==="stj.jus.br"||u.hostname.endsWith(".stj.jus.br")||u.hostname==="stf.jus.br"||u.hostname.endsWith(".stf.jus.br")||u.hostname==="tst.jus.br"||u.hostname.endsWith(".tst.jus.br")||u.hostname==="tse.jus.br"||u.hostname.endsWith(".tse.jus.br")||u.hostname==="tcu.gov.br"||u.hostname.endsWith(".tcu.gov.br"))){
+ const a=el("a",name);a.href=u.href;a.target="_blank";a.rel="noopener noreferrer";return a;}
+ }catch(e){}return null;
+}
+function setOptions(node, options){node.replaceChildren();for(const [v,t] of options){let o=el("option",t);o.value=v;node.append(o);}}
+async function getJSON(path){
+ const res=await fetch(path,{cache:"no-cache"});
+ if(!res.ok)throw Error("HTTP "+res.status);
+ return res.json();
+}
+function card(r){
+ const item=el("article",null,"record"), tags=el("div",null,"row");
+ tags.append(el("span",r.tribunal,"chip"),el("span",r.assunto,"chip"));
+ tags.append(el("span",r.status==="verificado"?"Revisado":"Revisão pendente",r.status==="verificado"?"chip checked":"chip pending"));
+ item.append(tags,el("h3",r.titulo??r.processo));
+ item.append(el("div",(r.processo??"")+" · "+(r.orgao_julgador||"Órgão não informado"),"meta"));
+ item.append(el("div","Relatoria: "+(r.relator||"Não informada")+" · Julgamento: "+date(r.data_julgamento)+" · Publicação: "+date(r.data_publicacao),"meta"));
+ if(r.numero_registro)item.append(el("div","Registro STJ: "+r.numero_registro,"meta"));
+ if(r.status==="verificado"){
+ if(r.tese)item.append(el("p","Tese: "+r.tese));
+ if(r.resumo)item.append(el("p","Resumo: "+r.resumo));
+ if(r.exemplo)item.append(el("p","Exemplo: "+r.exemplo));
+ }
+ if(Array.isArray(r.assuntos_relacionados)&&r.assuntos_relacionados.length){
+ const related=r.assuntos_relacionados.map(x=>x.disciplina+" / "+x.assunto).join("; ");
+ item.append(el("div","Assuntos relacionados (automático): "+related,"muted"));
+ }
+ const links=el("div",null,"actions");
+ for(const a of [safeLink(r.inteiro_teor,"Consultar inteiro teor"),safeLink(r.consulta_oficial,"Pesquisar no tribunal"),safeLink(r.fonte?.url,"Fonte do acórdão"),safeLink(r.fonte?.arquivo_json,"Arquivo oficial")])if(a)links.append(a);
+ item.append(links);
+ return item;
+}
+function render(){
+ let q=fold($("query").value).trim(), topic=$("topic").value, s=$("status").value;
+ visible=rows.filter(r=>{
+ const related=(r.assuntos_relacionados||[]).map(x=>x.assunto+" "+x.disciplina).join(" ");
+ return (!topic||r.assunto===topic)&&(!s||r.status===s)&&(!q||fold([r.titulo,r.processo,r.numero_registro,r.relator,r.orgao_julgador,r.assunto,related,r.tese,r.resumo].join(" ")).includes(q));
+ });
+ const pages=Math.max(1,Math.ceil(visible.length/PAGE_SIZE));
+ page=Math.min(page,pages-1);
+ $("resultCount").textContent=format(visible.length)+" resultado(s)";
+ $("results").replaceChildren();
+ if(!visible.length)$("results").append(el("div","Nenhum julgado encontrado nesta seleção.","empty"));
+ else for(const item of visible.slice(page*PAGE_SIZE,(page+1)*PAGE_SIZE))$("results").append(card(item));
+ $("page").textContent="Página "+(page+1)+" de "+pages;
+ $("prev").disabled=page===0;$("next").disabled=page>=pages-1;
+}
+async function loadSubject(){
+ const token=++seq, d=manifest.disciplinas.find(x=>x.id===$("discipline").value);
+ rows=[];page=0;
+ $("results").replaceChildren();$("resultCount").textContent="Carregando matéria...";
+ $("topic").disabled=true;$("query").disabled=true;$("status").disabled=true;$("reset").disabled=true;
+ $("prev").disabled=true;$("next").disabled=true;
+ if(!d)return;
+ try{
+ if(!/^materia-[a-z0-9_]+\.json$/.test(d.arquivo))throw Error("Arquivo inválido");
+ const loaded=await getJSON(directory+d.arquivo);
+ if(token!==seq)return;
+ if(!Array.isArray(loaded)||loaded.length!==d.total)throw Error("Conteúdo e índice divergentes");
+ rows=loaded;
+ setOptions($("topic"),[["","Todos os assuntos"],...Object.entries(d.assuntos).sort().map(([a,n])=>[a,a+" ("+format(n)+")"])]);
+ for(const id of ["topic","query","status","reset"])$(id).disabled=false;
+ $("query").value="";$("status").value="";render();
+ }catch(e){if(token===seq){$("resultCount").textContent="Não foi possível carregar a matéria."; $("results").append(el("div","Atualize a página após a publicação do GitHub Pages. "+e.message,"empty"));}}
+}
+async function init(){
+ try{
+ manifest=await getJSON(directory+"manifest.json");
+ if(manifest.schema_version!==1||!Array.isArray(manifest.disciplinas))throw Error("Versão do banco incompatível");
+ $("total").textContent=format(manifest.total);$("subjects").textContent=format(manifest.disciplinas.length);$("verified").textContent=format(manifest.verificados);
+ $("updated").textContent="Última importação: "+new Date(manifest.atualizado_em).toLocaleString("pt-BR");
+ if(manifest.falhas?.length)$("fail").textContent="Coleta parcial: "+manifest.falhas.length+" fonte(s) ou arquivo(s) com falha. Registros anteriores preservados.";
+ if(!manifest.disciplinas.length){$("resultCount").textContent="Nenhum acórdão importado ainda.";return;}
+ setOptions($("discipline"),manifest.disciplinas.slice().sort((a,b)=>a.nome.localeCompare(b.nome,"pt-BR")).map(d=>[d.id,d.nome+" ("+format(d.total)+")"]));
+ $("discipline").disabled=false;await loadSubject();
+ }catch(e){$("resultCount").textContent="Banco ainda não disponível."; $("results").append(el("div","Execute o workflow “Delta Juris - Banco de Acordaos” e aguarde a publicação do site. "+e.message,"empty"));}
+}
+$("discipline").addEventListener("change",loadSubject);
+for(const id of ["topic","status"])$(id).addEventListener("change",()=>{page=0;render()});
+$("query").addEventListener("input",()=>{page=0;render()});
+$("reset").addEventListener("click",()=>{$("topic").value="";$("query").value="";$("status").value="";page=0;render()});
+$("prev").addEventListener("click",()=>{page--;render();$("resultCount").scrollIntoView({block:"start"})});
+$("next").addEventListener("click",()=>{page++;render();$("resultCount").scrollIntoView({block:"start"})});
+init();
+</script>
+</body>
+</html>
