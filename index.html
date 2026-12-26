@@ -250,6 +250,67 @@ body:not(.dj-approved) .layout {
         padding:20px;
     }
 }
+
+/* BANCO JURISPRUDENCIAL — identidade visual do painel */
+#banco-jurisprudencial { min-width:0; }
+#banco-jurisprudencial .bj-hero {
+    box-sizing:border-box; min-height:245px; display:flex; align-items:flex-end;
+    padding:27px; margin-bottom:20px; border:1px solid #76613c; border-radius:16px;
+    background:linear-gradient(90deg,#080808f5 0%,#080808bb 42%,#08080822 100%),
+               linear-gradient(0deg,#080808c5,transparent 80%),
+               url('./assets/justica.jpg') center 43%/cover no-repeat,#171717;
+}
+#banco-jurisprudencial .bj-hero h1 { color:#fff; margin:0 0 10px; font-size:clamp(27px,3.6vw,42px); line-height:1.15; }
+#banco-jurisprudencial .bj-hero p { color:#e5dfd3; max-width:500px; margin:0 0 18px; line-height:1.55; }
+#banco-jurisprudencial .bj-heading { color:#d5ad59; margin:23px 0 12px; font-size:17px; }
+#banco-jurisprudencial .bj-metrics { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+#banco-jurisprudencial .bj-metrics .card { min-width:0; }
+#banco-jurisprudencial .bj-shortcuts { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin-bottom:22px; }
+#banco-jurisprudencial .bj-shortcut {
+    display:flex; flex-direction:column; justify-content:flex-end; align-items:flex-start;
+    min-height:135px; min-width:0; padding:14px; border:1px solid #655538; border-radius:12px;
+    background-color:#171717; background-size:cover; background-repeat:no-repeat;
+    text-align:left; color:#fff; font:inherit; cursor:pointer; overflow-wrap:anywhere;
+}
+#banco-jurisprudencial .bj-shortcut strong { font-size:15px; line-height:1.3; }
+#banco-jurisprudencial .bj-shortcut small { margin-top:5px; color:#f4db9b; font-size:11px; }
+#banco-jurisprudencial .bj-shortcut[aria-pressed="true"] { border-color:#d5ad59; box-shadow:0 0 0 1px #d5ad59; }
+#banco-jurisprudencial .bj-shortcut:enabled:hover { border-color:#f4db9b; }
+#banco-jurisprudencial .bj-shortcut:disabled { opacity:.6; cursor:default; }
+#banco-jurisprudencial .bj-penal { background-image:linear-gradient(0deg,#080808f5,#08080828),url('./assets/hero-policial.jpg'); background-position:center; }
+#banco-jurisprudencial .bj-processo { background-image:linear-gradient(0deg,#080808f5,#08080828),url('./assets/equipamentos.jpg'); background-position:center; }
+#banco-jurisprudencial .bj-constitucional { background-image:linear-gradient(0deg,#080808f5,#08080828),url('./assets/justica.jpg'); background-position:right center; }
+#banco-jurisprudencial .bj-administrativo { background-image:linear-gradient(0deg,#080808f5,#08080828),url('./assets/justica.jpg'); background-position:left center; }
+#banco-jurisprudencial .bj-panel { min-width:0; }
+#banco-jurisprudencial .bj-toolbar { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin:14px 0; }
+#banco-jurisprudencial .bj-toolbar label { min-width:0; color:#e5dfd3; font-size:13px; font-weight:600; }
+#banco-jurisprudencial .bj-toolbar select,
+#banco-jurisprudencial .bj-toolbar input { display:block; box-sizing:border-box; width:100%; min-width:0; margin-top:6px; padding:11px; border:1px solid #49433a; border-radius:8px; background:#101010; color:#f3f3f3; font:inherit; }
+#banco-jurisprudencial .bj-toolbar input::placeholder { color:#a5a5a5; }
+#banco-jurisprudencial select:disabled, #banco-jurisprudencial input:disabled { opacity:.55; }
+#banco-jurisprudencial :is(button,input,select,a):focus-visible { outline:2px solid #d5ad59; outline-offset:3px; }
+#banco-jurisprudencial .bj-notice { font-size:13px; line-height:1.55; }
+#banco-jurisprudencial .bj-record { padding:17px 0; border-bottom:1px solid #38332a; overflow-wrap:anywhere; }
+#banco-jurisprudencial .bj-record:last-child { border-bottom:0; }
+#banco-jurisprudencial .bj-record h3 { color:#f4f1e9; font-size:17px; line-height:1.4; margin:10px 0 6px; }
+#banco-jurisprudencial .bj-row { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+#banco-jurisprudencial .bj-chip { border:1px solid #49433a; border-radius:20px; padding:4px 9px; font-size:12px; color:#d5ad59; }
+#banco-jurisprudencial .bj-pending { background:#30291d; color:#f4db9b; }
+#banco-jurisprudencial .bj-checked { color:#9ae6b4; border-color:#345e43; }
+#banco-jurisprudencial .bj-meta { color:#a5a5a5; font-size:13px; margin:6px 0; }
+#banco-jurisprudencial .bj-actions { display:flex; flex-wrap:wrap; gap:10px 16px; margin-top:13px; }
+#banco-jurisprudencial .bj-actions a, #banco-jurisprudencial .footer a { color:#79e0ce; text-decoration:underline; text-underline-offset:3px; }
+#banco-jurisprudencial .bj-pager { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; margin-top:18px; }
+#banco-jurisprudencial .bj-pager button:disabled, #banco-jurisprudencial #bj-reset:disabled { opacity:.4; cursor:default; }
+@media(max-width:1050px) {
+    #banco-jurisprudencial .bj-shortcuts { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:650px) {
+    #banco-jurisprudencial .bj-hero { padding:20px; min-height:205px; }
+    #banco-jurisprudencial .bj-toolbar { grid-template-columns:1fr; }
+    #banco-jurisprudencial .bj-metrics { grid-template-columns:1fr; }
+    #banco-jurisprudencial .bj-shortcut { min-height:120px; padding:11px; }
+}
 </style>
 </head>
 
@@ -287,7 +348,7 @@ body:not(.dj-approved) .layout {
             ▤ Biblioteca jurídica
         </button>
 
-        <button type="button" class="nav" id="navBancoJurisprudencial">
+        <button type="button" class="nav" data-page="banco-jurisprudencial">
             ▤ Banco Jurisprudencial
         </button>
 
@@ -814,6 +875,95 @@ body:not(.dj-approved) .layout {
 
 </section>
 
+<!-- BANCO JURISPRUDENCIAL -->
+<section id="banco-jurisprudencial" hidden>
+
+    <div class="bj-hero">
+        <div class="bj-hero-copy">
+            <h1>Banco jurisprudencial</h1>
+            <p>Acórdãos oficiais organizados por matéria, assunto e processo.</p>
+            <button type="button" class="btn secondary" id="bj-reload">↻ Recarregar dados</button>
+        </div>
+    </div>
+
+    <div class="cards bj-metrics" aria-label="Totalizadores do banco">
+        <div class="card">
+            <div class="muted">Acórdãos indexados</div>
+            <div class="metric" id="bj-total">—</div>
+        </div>
+        <div class="card">
+            <div class="muted">Matérias com registros</div>
+            <div class="metric" id="bj-subjects">—</div>
+        </div>
+        <div class="card">
+            <div class="muted">Revisados juridicamente</div>
+            <div class="metric" id="bj-verified">—</div>
+        </div>
+    </div>
+
+    <h2 class="bj-heading">Acesso rápido por matéria</h2>
+    <div class="bj-shortcuts" aria-label="Matérias em destaque">
+        <button type="button" class="bj-shortcut bj-penal" data-bj-disc="penal" disabled>
+            <strong>Direito Penal</strong><small>—</small>
+        </button>
+        <button type="button" class="bj-shortcut bj-processo" data-bj-disc="processo" disabled>
+            <strong>Direito Processual Penal</strong><small>—</small>
+        </button>
+        <button type="button" class="bj-shortcut bj-constitucional" data-bj-disc="constitucional" disabled>
+            <strong>Direito Constitucional</strong><small>—</small>
+        </button>
+        <button type="button" class="bj-shortcut bj-administrativo" data-bj-disc="administrativo" disabled>
+            <strong>Direito Administrativo</strong><small>—</small>
+        </button>
+    </div>
+
+    <div id="bj-fail" class="notice" role="status" hidden></div>
+
+    <div class="panel bj-panel">
+        <div class="section-top">
+            <div>
+                <h2>Pesquisar julgados</h2>
+                <p id="bj-updated" class="small muted">Aguardando carregamento...</p>
+            </div>
+            <button type="button" class="btn secondary" id="bj-reset" disabled>Limpar filtros</button>
+        </div>
+
+        <div class="bj-toolbar">
+            <label>Matéria
+                <select id="bj-discipline" disabled><option>Aguardando base</option></select>
+            </label>
+            <label>Assunto
+                <select id="bj-topic" disabled><option>Todos os assuntos</option></select>
+            </label>
+            <label>Pesquisar nesta matéria
+                <input id="bj-query" type="search" placeholder="Processo, tema, relator..." disabled>
+            </label>
+            <label>Revisão jurídica
+                <select id="bj-status" disabled>
+                    <option value="">Todos</option>
+                    <option value="pendente_verificacao">Pendente de revisão</option>
+                    <option value="verificado">Verificado</option>
+                </select>
+            </label>
+        </div>
+
+        <p class="notice bj-notice">A classificação inicial é automatizada. Os registros pendentes não representam teses jurídicas verificadas; consulte o inteiro teor na fonte oficial.</p>
+        <p class="small muted" id="bj-resultCount" aria-live="polite">Carregando banco...</p>
+        <div id="bj-results"></div>
+        <div class="bj-pager">
+            <button type="button" class="btn secondary" id="bj-prev" disabled>Anterior</button>
+            <span class="muted small" id="bj-page"></span>
+            <button type="button" class="btn secondary" id="bj-next" disabled>Próxima</button>
+        </div>
+    </div>
+
+    <p class="footer">
+        Fonte dos registros iniciais:
+        <a href="https://dadosabertos.web.stj.jus.br/" target="_blank" rel="noopener noreferrer">Portal de Dados Abertos do STJ</a>.
+        Índice educacional; o acórdão oficial prevalece.
+    </p>
+</section>
+
 <!-- CENTRAL DE SIMULADOS -->
 
 <section id="simulados" hidden>
@@ -944,6 +1094,7 @@ const paginas = [
     "inicio",
     "biblioteca",
     "atualizacoes",
+    "banco-jurisprudencial",
     "simulados",
     "erros",
     "desempenho"
@@ -2276,6 +2427,188 @@ function renderFeeds(){
 
 }
 
+/* BANCO JURISPRUDENCIAL — carregamento sob demanda */
+const bancoJuris = (()=>{
+const $=id=>document.getElementById("bj-"+id);
+const directory="./data/jurisprudencia/";
+let manifest=null, rows=[], visible=[], page=0, seq=0, loaded=false, loading=false;
+const PAGE_SIZE=25;
+const format=n=>Number(n).toLocaleString("pt-BR");
+const fold=s=>String(s??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const date=s=>/^\d{4}-\d{2}-\d{2}$/.test(s??"")?s.split("-").reverse().join("/"):"Não informada";
+function el(tag,value,cls){const n=document.createElement(tag);if(value!=null)n.textContent=value;if(cls)n.className=cls;return n;}
+function safeLink(url,name){
+ try{const u=new URL(url);if(u.protocol==="https:"&&(u.hostname==="stj.jus.br"||u.hostname.endsWith(".stj.jus.br")||u.hostname==="stf.jus.br"||u.hostname.endsWith(".stf.jus.br")||u.hostname==="tst.jus.br"||u.hostname.endsWith(".tst.jus.br")||u.hostname==="tse.jus.br"||u.hostname.endsWith(".tse.jus.br")||u.hostname==="tcu.gov.br"||u.hostname.endsWith(".tcu.gov.br"))){
+ const a=el("a",name);a.href=u.href;a.target="_blank";a.rel="noopener noreferrer";return a;}
+ }catch(e){}return null;
+}
+function setOptions(node, options){node.replaceChildren();for(const [v,t] of options){let o=el("option",t);o.value=v;node.append(o);}}
+async function getJSON(path){
+ const res=await fetch(path,{cache:"no-cache"});
+ if(!res.ok)throw Error("HTTP "+res.status);
+ return res.json();
+}
+function card(r){
+ const item=el("article",null,"bj-record"), tags=el("div",null,"bj-row");
+ tags.append(el("span",r.tribunal,"bj-chip"),el("span",r.assunto,"bj-chip"));
+ tags.append(el("span",r.status==="verificado"?"Revisado":"Revisão pendente",r.status==="verificado"?"bj-chip bj-checked":"bj-chip bj-pending"));
+ item.append(tags,el("h3",r.titulo??r.processo));
+ item.append(el("div",(r.processo??"")+" · "+(r.orgao_julgador||"Órgão não informado"),"bj-meta"));
+ item.append(el("div","Relatoria: "+(r.relator||"Não informada")+" · Julgamento: "+date(r.data_julgamento)+" · Publicação: "+date(r.data_publicacao),"bj-meta"));
+ if(r.numero_registro)item.append(el("div","Registro "+(r.tribunal||"") +": "+r.numero_registro,"bj-meta"));
+ if(r.status==="verificado"){
+ if(r.tese)item.append(el("p","Tese: "+r.tese));
+ if(r.resumo)item.append(el("p","Resumo: "+r.resumo));
+ if(r.exemplo)item.append(el("p","Exemplo: "+r.exemplo));
+ }
+ if(Array.isArray(r.assuntos_relacionados)&&r.assuntos_relacionados.length){
+ const related=r.assuntos_relacionados.map(x=>x.disciplina+" / "+x.assunto).join("; ");
+ item.append(el("div","Assuntos relacionados (automático): "+related,"muted"));
+ }
+ const links=el("div",null,"bj-actions");
+ for(const a of [safeLink(r.inteiro_teor,"Consultar inteiro teor"),safeLink(r.consulta_oficial,"Pesquisar no tribunal"),safeLink(r.fonte?.url,"Fonte do acórdão"),safeLink(r.fonte?.arquivo_json,"Arquivo oficial")])if(a)links.append(a);
+ item.append(links);
+ return item;
+}
+function render(){
+ if(!autorizado())return;
+ let q=fold($("query").value).trim(), topic=$("topic").value, s=$("status").value;
+ visible=rows.filter(r=>{
+ const related=(r.assuntos_relacionados||[]).map(x=>x.assunto+" "+x.disciplina).join(" ");
+ return (!topic||r.assunto===topic)&&(!s||r.status===s)&&(!q||fold([r.titulo,r.processo,r.numero_registro,r.relator,r.orgao_julgador,r.assunto,related,r.tese,r.resumo].join(" ")).includes(q));
+ });
+ const pages=Math.max(1,Math.ceil(visible.length/PAGE_SIZE));
+ page=Math.min(page,pages-1);
+ $("resultCount").textContent=format(visible.length)+" resultado(s)";
+ $("results").replaceChildren();
+ if(!visible.length)$("results").append(el("div","Nenhum julgado encontrado nesta seleção.","empty"));
+ else for(const item of visible.slice(page*PAGE_SIZE,(page+1)*PAGE_SIZE))$("results").append(card(item));
+ $("page").textContent="Página "+(page+1)+" de "+pages;
+ $("prev").disabled=page===0;$("next").disabled=page>=pages-1;
+}
+
+const shortcuts = [...document.querySelectorAll("#banco-jurisprudencial [data-bj-disc]")];
+const aliases = {
+ penal:["direito penal","penal"],
+ processo:["direito processual penal","processo penal"],
+ constitucional:["direito constitucional","constitucional"],
+ administrativo:["direito administrativo","administrativo"]
+};
+function subjectFor(button){
+ return manifest?.disciplinas.find(d=>aliases[button.dataset.bjDisc]?.includes(fold(d.nome).trim()));
+}
+function updateShortcuts(){
+ for(const btn of shortcuts){
+  const d=subjectFor(btn);
+  btn.disabled=!d||$("discipline").disabled;
+  btn.setAttribute("aria-pressed",String(!!d&&d.id===$("discipline").value));
+  btn.querySelector("small").textContent=d?format(d.total)+" acórdãos":"Sem dados";
+ }
+}
+function disableFilters(){
+ for(const id of ["topic","query","status","reset","prev","next"])$(id).disabled=true;
+}
+function message(text){
+ const node=$("fail");node.textContent=text;node.hidden=!text;
+}
+function clearResults(label){
+ rows=[];visible=[];page=0;
+ $("results").replaceChildren();$("resultCount").textContent=label;$("page").textContent="";
+ disableFilters();
+}
+async function loadSubject(){
+ if(!autorizado()||!manifest)return;
+ const token=++seq,d=manifest.disciplinas.find(x=>x.id===$("discipline").value);
+ clearResults("Carregando matéria...");
+ setOptions($("topic"),[["","Todos os assuntos"]]);
+ $("query").value="";$("status").value="";
+ updateShortcuts();
+ if(!d){$("resultCount").textContent="Selecione uma matéria.";return;}
+ try{
+  if(!/^materia-[a-z0-9_]+\.json$/.test(d.arquivo))throw Error("Arquivo inválido");
+  const data=await getJSON(directory+d.arquivo);
+  if(token!==seq||!autorizado())return;
+  if(!Array.isArray(data)||data.length!==d.total)throw Error("Conteúdo e índice divergentes");
+  rows=data;
+  setOptions($("topic"),[["","Todos os assuntos"],...Object.entries(d.assuntos||{}).sort((a,b)=>a[0].localeCompare(b[0],"pt-BR")).map(([a,n])=>[a,a+" ("+format(n)+")"])]);
+  for(const id of ["topic","query","status","reset"])$(id).disabled=false;
+  render();
+ }catch(e){
+  if(token===seq&&autorizado()){
+   $("resultCount").textContent="Não foi possível carregar a matéria.";
+   $("results").append(el("div","Use Recarregar dados e aguarde a publicação do GitHub Pages. "+e.message,"empty"));
+  }
+ }
+}
+async function init(force=false){
+ if(!autorizado()||loading||(!force&&loaded))return;
+ const token=++seq,previous=$("discipline").value;
+ loading=true;loaded=false;manifest=null;
+ $("reload").disabled=true;$("discipline").disabled=true;
+ clearResults("Carregando banco...");message("");
+ $("updated").textContent="Consultando índice de acórdãos...";
+ updateShortcuts();
+ try{
+  const data=await getJSON(directory+"manifest.json");
+  if(token!==seq||!autorizado())return;
+  if(data.schema_version!==1||!Array.isArray(data.disciplinas))throw Error("Versão do banco incompatível");
+  manifest=data;loaded=true;
+  $("total").textContent=format(manifest.total);
+  $("subjects").textContent=format(manifest.disciplinas.length);
+  $("verified").textContent=format(manifest.verificados);
+  const updated=new Date(manifest.atualizado_em);
+  $("updated").textContent="Última importação: "+(Number.isNaN(updated.getTime())?"Não informada":updated.toLocaleString("pt-BR"));
+  if(manifest.falhas?.length)message("Coleta parcial: "+manifest.falhas.length+" fonte(s) ou arquivo(s) com falha. Registros anteriores preservados.");
+  const subjects=manifest.disciplinas.slice().sort((a,b)=>a.nome.localeCompare(b.nome,"pt-BR"));
+  if(!subjects.length){
+   setOptions($("discipline"),[["","Nenhuma matéria disponível"]]);
+   $("resultCount").textContent="Nenhum acórdão importado ainda.";
+   return;
+  }
+  setOptions($("discipline"),subjects.map(d=>[d.id,d.nome+" ("+format(d.total)+")"]));
+  if(subjects.some(d=>d.id===previous))$("discipline").value=previous;
+  $("discipline").disabled=false;
+  updateShortcuts();
+  // The manifest request is complete; subject requests use their own sequence.
+  loading=false;$("reload").disabled=false;
+  await loadSubject();
+ }catch(e){
+  if(token===seq&&autorizado()){
+   loaded=false;
+   $("resultCount").textContent="Banco ainda não disponível.";
+   $("updated").textContent="Não foi possível consultar o índice.";
+   message("Confira a importação do banco no GitHub Actions e tente Recarregar dados. "+e.message);
+  }
+ }finally{
+  if(token===seq&&autorizado()){loading=false;$("reload").disabled=false;}
+ }
+}
+function reset(){
+ ++seq;manifest=null;loaded=false;loading=false;
+ $("discipline").disabled=true;setOptions($("discipline"),[["","Aguardando base"]]);
+ setOptions($("topic"),[["","Todos os assuntos"]]);
+ $("query").value="";$("status").value="";
+ for(const id of ["total","subjects","verified"])$(id).textContent="—";
+ $("updated").textContent="Aguardando carregamento...";
+ $("reload").disabled=false;clearResults("Carregando banco...");message("");updateShortcuts();
+}
+$("discipline").addEventListener("change",loadSubject);
+for(const id of ["topic","status"])$(id).addEventListener("change",()=>{page=0;render();});
+$("query").addEventListener("input",()=>{page=0;render();});
+$("reset").addEventListener("click",()=>{$("topic").value="";$("query").value="";$("status").value="";page=0;render();});
+$("prev").addEventListener("click",()=>{page=Math.max(0,page-1);render();$("resultCount").scrollIntoView({block:"nearest"});});
+$("next").addEventListener("click",()=>{page++;render();$("resultCount").scrollIntoView({block:"nearest"});});
+$("reload").addEventListener("click",()=>init(true));
+for(const btn of shortcuts)btn.addEventListener("click",()=>{
+ const d=subjectFor(btn);
+ if(!d||!autorizado())return;
+ if($("discipline").value!==d.id){$("discipline").value=d.id;loadSubject();}
+ $("discipline").scrollIntoView({block:"nearest",behavior:"smooth"});
+});
+return {open:()=>init(false),reset};
+
+})();
+
 /* NAVEGACAO */
 
 async function go(p){
@@ -2342,6 +2675,12 @@ async function go(p){
 
     }
 
+    if(p==="banco-jurisprudencial"){
+
+        bancoJuris.open();
+
+    }
+
     if(p==="simulados"&&simulados){
 
         await simulados.inicializar();
@@ -2383,12 +2722,6 @@ async function go(p){
 window.go=go;
 
 /* EVENTOS DA INTERFACE */
-
-$("navBancoJurisprudencial").addEventListener("click",()=>{
-    if(autorizado()){
-        window.location.assign("./banco-jurisprudencial.html");
-    }
-});
 
 document.querySelectorAll(".nav[data-page]")
 
@@ -2607,6 +2940,8 @@ document.addEventListener(
     ()=>{
 
         simulados?.encerrarSessao();
+
+        bancoJuris.reset();
 
         $("library").replaceChildren();
 
