@@ -301,6 +301,7 @@ body:not(.dj-approved) .layout {
 #banco-jurisprudencial .bj-row { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
 #banco-jurisprudencial .bj-chip { border:1px solid #49433a; border-radius:20px; padding:4px 9px; font-size:12px; color:#d5ad59; }
 #banco-jurisprudencial .bj-pending { background:#30291d; color:#f4db9b; }
+#banco-jurisprudencial .bj-historical { color:#ffb4ae; border-color:#83534e; background:#30201e; }
 #banco-jurisprudencial .bj-checked { color:#9ae6b4; border-color:#345e43; }
 #banco-jurisprudencial .bj-meta { color:#a5a5a5; font-size:13px; margin:6px 0; }
 #banco-jurisprudencial .bj-actions { display:flex; flex-wrap:wrap; gap:10px 16px; margin-top:13px; }
@@ -886,8 +887,9 @@ body:not(.dj-approved) .layout {
     <div class="bj-hero">
         <div class="bj-hero-copy">
             <h1>Banco jurisprudencial</h1>
-            <p>Acórdãos do STJ e julgados dos Informativos STF organizados por matéria, assunto e processo.</p>
+            <p>Acórdãos, informativos e súmulas organizados por matéria, assunto e processo.</p>
             <button type="button" class="btn secondary" id="bj-reload">↻ Recarregar dados</button>
+            <button type="button" class="btn secondary" id="bj-sumShortcut" disabled>Consultar súmulas STJ</button>
         </div>
     </div>
 
@@ -895,7 +897,7 @@ body:not(.dj-approved) .layout {
         <div class="card">
             <div class="muted">Registros indexados</div>
             <div class="metric" id="bj-total">—</div>
-            <div class="small muted" id="bj-breakdown">STJ: — · STF: —</div>
+            <div class="small muted" id="bj-breakdown">Acórdãos STJ: — · Informativos STF: — · Súmulas STJ: —</div>
         </div>
         <div class="card">
             <div class="muted">Matérias com registros</div>
@@ -928,7 +930,7 @@ body:not(.dj-approved) .layout {
     <div class="panel bj-panel">
         <div class="section-top">
             <div>
-                <h2>Pesquisar julgados</h2>
+                <h2>Pesquisar jurisprudência</h2>
                 <p id="bj-updated" class="small muted">Aguardando carregamento...</p>
             </div>
             <button type="button" class="btn secondary" id="bj-reset" disabled>Limpar filtros</button>
@@ -938,6 +940,9 @@ body:not(.dj-approved) .layout {
             <label>Tribunal
                 <select id="bj-tribunal" disabled><option value="">Todos os tribunais</option></select>
             </label>
+            <label>Tipo de conteúdo
+                <select id="bj-type" disabled><option value="">Todos os tipos</option></select>
+            </label>
             <label>Matéria
                 <select id="bj-discipline" disabled><option>Aguardando base</option></select>
             </label>
@@ -945,7 +950,16 @@ body:not(.dj-approved) .layout {
                 <select id="bj-topic" disabled><option>Todos os assuntos</option></select>
             </label>
             <label>Pesquisar nesta matéria
-                <input id="bj-query" type="search" placeholder="Processo, tema, relator..." disabled>
+                <input id="bj-query" type="search" placeholder="Processo, tema, súmula, relator..." disabled>
+            </label>
+            <label>Situação das súmulas
+                <select id="bj-sumSituation" disabled>
+                    <option value="estudo">Sem marcação de cancelamento/revogação</option>
+                    <option value="todas">Todas (inclusive históricas)</option>
+                    <option value="alterada">Redação alterada</option>
+                    <option value="cancelada">Canceladas</option>
+                    <option value="revogada">Revogadas</option>
+                </select>
             </label>
             <label>Revisão jurídica
                 <select id="bj-status" disabled>
@@ -956,7 +970,7 @@ body:not(.dj-approved) .layout {
             </label>
         </div>
 
-        <p class="notice bj-notice">O STJ contém acórdãos individualizados, com classificação automática. O STF contém referências e textos de julgamentos selecionados nos informativos, inclusive registros históricos e suspensos. Um registro não equivale a uma decisão única nem a uma tese vigente verificada. Registros do STF podem aparecer em mais de uma matéria; o total geral não os duplica.</p>
+        <p class="notice bj-notice">Acórdãos STJ têm classificação automática; informativos STF incluem registros históricos e suspensos. As súmulas STJ seguem o texto e a classificação dos PDFs oficiais importados. Canceladas e revogadas ficam ocultas por padrão, mas integram o total do acervo. Ausência de marcação não garante vigência. Registros em mais de uma matéria são contados uma única vez no total geral.</p>
         <p class="small muted" id="bj-resultCount" aria-live="polite">Carregando banco...</p>
         <div id="bj-results"></div>
         <div class="bj-pager">
@@ -969,7 +983,8 @@ body:not(.dj-approved) .layout {
     <p class="footer">
         Fontes oficiais:
         <a href="https://dadosabertos.web.stj.jus.br/" target="_blank" rel="noopener noreferrer">Dados Abertos do STJ</a> e
-        <a href="https://portal.stf.jus.br/textos/vertexto.asp?servico=informativostf" target="_blank" rel="noopener noreferrer">Informativo STF</a>.
+        <a href="https://portal.stf.jus.br/textos/vertexto.asp?servico=informativostf" target="_blank" rel="noopener noreferrer">Informativo STF</a> e
+        <a href="https://scon.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Verbetes/VerbetesSTJ.pdf" target="_blank" rel="noopener noreferrer">Súmulas STJ</a>.
         Índice educacional. Consulte o acórdão, a situação atual e eventuais mudanças de entendimento antes da prova.
     </p>
 </section>
@@ -2437,11 +2452,12 @@ function renderFeeds(){
 
 }
 
-/* BANCO JURISPRUDENCIAL — STJ e Informativos STF, fontes independentes */
+/* BANCO JURISPRUDENCIAL — Acórdãos STJ, Informativos STF e Súmulas STJ */
 const bancoJuris = (()=>{
 const $=id=>document.getElementById("bj-"+id);
 const directory="./data/jurisprudencia/";
 const stfPath="./data/informativos-stf.json";
+const sumPath="./data/sumulas-stj.json";
 const PAGE_SIZE=25;
 const format=n=>Number(n).toLocaleString("pt-BR");
 const fold=s=>String(s??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
@@ -2482,14 +2498,49 @@ function validSTF(data){
   throw Error("Índice de informativos STF incompatível");
  return data;
 }
-let stj=null,stf=null,subjects=[],rows=[],visible=[],page=0,seq=0,loaded=false,loading=false;
+function validSum(data){
+ const states=["sem_marcacao","alterada","cancelada","revogada"];
+ if(data?.schema_version!==1||data.tipo!=="sumulas"||data.tribunal!=="STJ"||
+    !Array.isArray(data.registros)||data.total!==data.registros.length||
+    new Set(data.registros.map(r=>r?.id)).size!==data.total||
+    new Set(data.registros.map(r=>r?.numero)).size!==data.total||
+    data.registros.some(r=>!r?.id||r.tribunal!=="STJ"||r.tipo!=="sumula"||
+     !Number.isInteger(r.numero)||r.numero<=0||!r.enunciado||!states.includes(r.situacao)||
+     !r.disciplinas||!Object.keys(r.disciplinas).length||Object.values(r.disciplinas).some(a=>!Array.isArray(a))))
+  throw Error("Índice de súmulas STJ incompatível");
+ return data;
+}
+let stj=null,stf=null,sum=null,subjects=[],rows=[],visible=[],page=0,seq=0,loaded=false,loading=false;
 let baseWarnings=[],subjectWarnings=[],searchCache=new WeakMap();
 const shortcuts=[...document.querySelectorAll("#banco-jurisprudencial [data-bj-disc]")];
 const aliases={penal:["direito penal","penal"],processo:["direito processual penal","processo penal"],
  constitucional:["direito constitucional","constitucional"],administrativo:["direito administrativo","administrativo"]};
 const tribunal=()=> $("tribunal").value;
-function availableTotal(d,t=tribunal()){
- return (t!=="STF"?(d.stj?.total||0):0)+(t!=="STJ"?d.stf.length:0);
+const contentType=()=> $("type").value;
+const sumSituation=()=> $("sumSituation").value;
+function isSum(r){return r.tribunal==="STJ"&&r.tipo==="sumula";}
+const historical=r=>r.situacao==="cancelada"||r.situacao==="revogada";
+function sumAllowed(r){
+ const s=sumSituation();
+ return s==="todas"|| (s==="estudo"?!historical(r):r.situacao===s);
+}
+function includeSTJ(t=tribunal(),k=contentType()){return t!=="STF"&&(!k||k==="acordao");}
+function includeSTF(t=tribunal(),k=contentType()){return t!=="STJ"&&(!k||k==="informativo");}
+function includeSum(t=tribunal(),k=contentType()){return t!=="STF"&&(!k||k==="sumula");}
+function availableTotal(d){
+ return (includeSTJ()?(d.stj?.total||0):0)+(includeSTF()?d.stf.length:0)+
+ (includeSum()?d.sum.filter(sumAllowed).length:0);
+}
+function fillTypes(previous=contentType()){
+ const t=tribunal(),options=[["","Todos os tipos"]];
+ if(stj&&t!=="STF")options.push(["acordao","Acórdãos"]);
+ if(stf&&t!=="STJ")options.push(["informativo","Informativos"]);
+ if(sum&&t!=="STF")options.push(["sumula","Súmulas"]);
+ setOptions($("type"),options);
+ if(options.some(([v])=>v===previous))$("type").value=previous;
+ $("type").disabled=!loaded;
+ $("sumSituation").disabled=!loaded||!sum||!includeSum();
+ $("sumShortcut").disabled=!loaded||!sum;
 }
 function selectedSubject(){return subjects.find(d=>d.id===$("discipline").value);}
 function subjectFor(btn){return subjects.find(d=>aliases[btn.dataset.bjDisc]?.includes(fold(d.nome)));}
@@ -2509,7 +2560,7 @@ function buildSubjects(){
  const map=new Map();
  const ensure=name=>{
   const id=fold(name);
-  if(!map.has(id))map.set(id,{id,nome:name,stj:null,stf:[]});
+  if(!map.has(id))map.set(id,{id,nome:name,stj:null,stf:[],sum:[]});
   return map.get(id);
  };
  for(const d of stj?.disciplinas||[])ensure(d.nome).stj=d;
@@ -2518,6 +2569,13 @@ function buildSubjects(){
   for(const name of Object.keys(r.disciplinas)){
    const d=ensure(name);
    if(!seen.has(d.id)){d.stf.push(r);seen.add(d.id);}
+  }
+ }
+ for(const r of sum?.registros||[]){
+  const seen=new Set();
+  for(const name of Object.keys(r.disciplinas)){
+   const d=ensure(name);
+   if(!seen.has(d.id)){d.sum.push(r);seen.add(d.id);}
   }
  }
  subjects=[...map.values()].sort((a,b)=>a.nome.localeCompare(b.nome,"pt-BR"));
@@ -2538,19 +2596,34 @@ function clearResults(label){
 }
 function isSTF(r){return r.tribunal==="STF"&&r.tipo==="informativo";}
 function topicsFor(r,d){
- if(!isSTF(r))return r.assunto?[r.assunto]:[];
+ if(!isSTF(r)&&!isSum(r))return r.assunto?[r.assunto]:[];
  const name=Object.keys(r.disciplinas).find(n=>fold(n)===d?.id);
  return name?r.disciplinas[name]:[];
 }
 function card(r){
- const d=selectedSubject(),informativo=isSTF(r);
+ const d=selectedSubject(),informativo=isSTF(r),sumula=isSum(r);
  const item=el("article",null,"bj-record"),tags=el("div",null,"bj-row");
  tags.append(el("span",r.tribunal||"STJ","bj-chip"));
- tags.append(el("span",informativo?"Informativo nº "+r.informativo:"Acórdão","bj-chip"));
+ tags.append(el("span",sumula?"Súmula nº "+r.numero:informativo?"Informativo nº "+r.informativo:"Acórdão","bj-chip"));
  const topics=topicsFor(r,d);
  if(topics.length)tags.append(el("span",topics[0],"bj-chip"));
  tags.append(el("span",r.status==="verificado"?"Revisado":"Revisão pendente",r.status==="verificado"?"bj-chip bj-checked":"bj-chip bj-pending"));
  if(informativo)tags.append(el("span","Julgamento: "+(r.situacao_julgamento||"Não informado"),r.situacao_julgamento==="Suspenso"?"bj-chip bj-pending":"bj-chip"));
+ if(sumula){
+  tags.append(el("span",r.situacao_label||r.situacao,historical(r)?"bj-chip bj-historical":"bj-chip bj-pending"));
+  item.append(tags,el("h3",r.titulo||"Súmula "+r.numero+" do STJ"));
+  if(historical(r))item.append(el("p","Registro histórico: não utilizar como enunciado vigente.","notice bj-historical"));
+  item.append(el("p",r.enunciado,"bj-source-text"));
+  if(r.referencia_publicacao)item.append(el("div",r.referencia_publicacao,"bj-meta"));
+  if(r.nota_oficial){
+   const details=el("details",null,"bj-details");
+   details.append(el("summary","Notas oficiais da súmula"),el("p",r.nota_oficial,"bj-source-text"));
+   item.append(details);
+  }
+  const links=el("div",null,"bj-actions");
+  for(const a of [safeLink(r.fonte?.url,"Consultar súmula no STJ"),safeLink(r.fonte?.pdf_enunciados,"PDF oficial de verbetes"),safeLink(r.fonte?.pdf_classificacao,"Classificação oficial por matéria")])if(a)links.append(a);
+  item.append(links);return item;
+ }
  item.append(tags,el("h3",r.titulo||r.processo));
  item.append(el("div",(r.processo||"")+" · "+(r.orgao_julgador||"Órgão não informado"),"bj-meta"));
  item.append(el("div","Relatoria: "+(r.relator||"Não informada")+" · Julgamento: "+date(r.data_julgamento)+(informativo?"":" · Publicação: "+date(r.data_publicacao)),"bj-meta"));
@@ -2599,6 +2672,7 @@ function textFor(r,d){
  const text=fold([r.titulo,r.processo,r.numero_registro,r.relator,r.orgao_julgador,
   ...topicsFor(r,d),related,r.tese,r.resumo,r.tese_informativo,r.resumo_informativo,r.legislacao,
   r.informativo?"Informativo "+r.informativo:"",r.tema_rg?"Tema "+r.tema_rg:"",r.situacao_julgamento,
+  r.numero,r.enunciado,r.nota_oficial,r.referencia_publicacao,r.situacao_label,
   ...(r.materias_oficiais||[])].join(" "));
  searchCache.set(r,text);return text;
 }
@@ -2619,8 +2693,8 @@ function render(){
  const d=selectedSubject(),q=fold($("query").value),topic=$("topic").value,status=$("status").value;
  visible=rows.filter(r=>(!topic||topicsFor(r,d).some(x=>fold(x)===topic))&&(!status||r.status===status)&&(!q||textFor(r,d).includes(q)));
  const pages=Math.max(1,Math.ceil(visible.length/PAGE_SIZE));page=Math.min(page,pages-1);
- const nSTF=visible.filter(isSTF).length;
- $("resultCount").textContent=format(visible.length)+" resultado(s) · STJ: "+format(visible.length-nSTF)+" · STF: "+format(nSTF);
+ const nSTF=visible.filter(isSTF).length,nSum=visible.filter(isSum).length;
+ $("resultCount").textContent=format(visible.length)+" resultado(s) · Acórdãos STJ: "+format(visible.length-nSTF-nSum)+" · Informativos STF: "+format(nSTF)+" · Súmulas STJ: "+format(nSum);
  $("results").replaceChildren();
  if(!visible.length)$("results").append(el("div","Nenhum julgado encontrado nesta seleção.","empty"));
  else for(const r of visible.slice(page*PAGE_SIZE,(page+1)*PAGE_SIZE))$("results").append(card(r));
@@ -2639,9 +2713,10 @@ async function loadSubject({preserveSearch=false}={}){
  if(!preserveSearch){$("query").value="";$("status").value="";}
  updateShortcuts();
  if(!d){$("resultCount").textContent="Selecione uma matéria.";return;}
- const stfRows=t!=="STJ"?d.stf:[];
+ const stfRows=includeSTF(t)?d.stf:[];
+ const sumRows=includeSum(t)?d.sum.filter(sumAllowed):[];
  let stjRows=[];
- if(t!=="STF"&&d.stj){
+ if(includeSTJ(t)&&d.stj){
   try{
    const data=await getJSON(directory+d.stj.arquivo);
    if(!Array.isArray(data)||data.length!==d.stj.total)throw Error("Conteúdo e índice divergentes");
@@ -2653,7 +2728,7 @@ async function loadSubject({preserveSearch=false}={}){
  }
  if(token!==seq||!autorizado())return;
  warning();
- rows=[...stjRows,...stfRows].sort(dateSort);
+ rows=[...stjRows,...stfRows,...sumRows].sort(contentType()==="sumula"?(a,b)=>b.numero-a.numero:dateSort);
  if(subjectWarnings.length&&!rows.length){
   $("resultCount").textContent="Não foi possível carregar a matéria.";return;
  }
@@ -2662,39 +2737,43 @@ async function loadSubject({preserveSearch=false}={}){
  render();
 }
 function showMetrics(){
- const countSTJ=stj?.total,countSTF=stf?.total;
- $("total").textContent=stj||stf?format((countSTJ||0)+(countSTF||0)):"—";
- $("breakdown").textContent="STJ: "+(stj?format(countSTJ):"indisponível")+" · STF: "+(stf?format(countSTF):"indisponível");
- $("subjects").textContent=stj||stf?format(subjects.length):"—";
- $("verified").textContent=stj||stf?format((stj?.verificados||0)+(stf?.verificados||0)):"—";
+ const countSTJ=stj?.total,countSTF=stf?.total,countSum=sum?.total;
+ $("total").textContent=stj||stf||sum?format((countSTJ||0)+(countSTF||0)+(countSum||0)):"—";
+ $("breakdown").textContent="Acórdãos STJ: "+(stj?format(countSTJ):"indisponível")+" · Informativos STF: "+(stf?format(countSTF):"indisponível")+" · Súmulas STJ: "+(sum?format(countSum)+" ("+format(sum.registros.filter(historical).length)+" históricas)":"indisponível");
+ $("subjects").textContent=stj||stf||sum?format(subjects.length):"—";
+ $("verified").textContent=stj||stf||sum?format((stj?.verificados||0)+(stf?.verificados||0)+(sum?.verificados||0)):"—";
 }
 async function init(force=false){
  if(!autorizado()||loading||(!force&&loaded))return;
- const token=++seq,previous=$("discipline").value,previousTribunal=tribunal();
- loading=true;loaded=false;stj=null;stf=null;subjects=[];
+ const token=++seq,previous=$("discipline").value,previousTribunal=tribunal(),previousType=contentType();
+ loading=true;loaded=false;stj=null;stf=null;sum=null;subjects=[];
  $("reload").disabled=true;$("discipline").disabled=true;$("tribunal").disabled=true;
+ $("type").disabled=true;$("sumSituation").disabled=true;$("sumShortcut").disabled=true;
  clearResults("Carregando banco...");baseWarnings=[];subjectWarnings=[];warning();showMetrics();
  $("updated").textContent="Consultando índices de jurisprudência...";updateShortcuts();
  try{
-  const result=await Promise.allSettled([getJSON(directory+"manifest.json").then(validSTJ),getJSON(stfPath).then(validSTF)]);
+  const result=await Promise.allSettled([getJSON(directory+"manifest.json").then(validSTJ),getJSON(stfPath).then(validSTF),getJSON(sumPath).then(validSum)]);
   if(token!==seq||!autorizado())return;
   if(result[0].status==="fulfilled"){stj=result[0].value;if(stj.falhas?.length)baseWarnings.push("Coleta STJ parcial: "+stj.falhas.length+" fonte(s) com falha.");}
   else baseWarnings.push("Índice STJ indisponível: "+result[0].reason.message+".");
   if(result[1].status==="fulfilled")stf=result[1].value;
   else baseWarnings.push("Informativos STF indisponíveis: "+result[1].reason.message+".");
+  if(result[2].status==="fulfilled")sum=result[2].value;
+  else baseWarnings.push("Súmulas STJ indisponíveis: "+result[2].reason.message+".");
   warning();
   buildSubjects();showMetrics();
-  if(!stj&&!stf){$("resultCount").textContent="Banco ainda não disponível."; $("updated").textContent="Nenhuma base carregada.";return;}
+  if(!stj&&!stf&&!sum){$("resultCount").textContent="Banco ainda não disponível."; $("updated").textContent="Nenhuma base carregada.";return;}
   loaded=true;
   const options=[["","Todos os tribunais"]];
-  if(stj)options.push(["STJ","STJ — acórdãos"]);
-  if(stf)options.push(["STF","STF — informativos"]);
+  if(stj||sum)options.push(["STJ","STJ"]);
+  if(stf)options.push(["STF","STF"]);
   setOptions($("tribunal"),options);$("tribunal").disabled=false;
   if(options.some(([v])=>v===previousTribunal))$("tribunal").value=previousTribunal;
-  fillSubjects(previous);
+  fillTypes(previousType);fillSubjects(previous);
   const labels=[];
   if(stj){const d=new Date(stj.atualizado_em);labels.push("STJ: "+(Number.isNaN(d.getTime())?"data não informada":d.toLocaleString("pt-BR")));}
   if(stf)labels.push("STF: até Informativo "+stf.ultimo_informativo);
+  if(sum)labels.push("Súmulas STJ: até nº "+sum.maior_numero+" (PDF de "+date(sum.data_arquivo_pdf)+")");
   $("updated").textContent=labels.join(" · ");
   loading=false;$("reload").disabled=false;
   await loadSubject();
@@ -2708,24 +2787,36 @@ async function init(force=false){
  }
 }
 function reset(){
- ++seq;loaded=false;loading=false;stj=null;stf=null;subjects=[];
+ ++seq;loaded=false;loading=false;stj=null;stf=null;sum=null;subjects=[];
  $("discipline").disabled=true;$("tribunal").disabled=true;
  setOptions($("discipline"),[["","Aguardando base"]]);setOptions($("tribunal"),[["","Todos os tribunais"]]);
  setOptions($("topic"),[["","Todos os assuntos"]]);
+ setOptions($("type"),[["","Todos os tipos"]]);$("type").disabled=true;
+ $("sumSituation").value="estudo";$("sumSituation").disabled=true;$("sumShortcut").disabled=true;
  $("query").value="";$("status").value="";
  $("updated").textContent="Aguardando carregamento...";$("reload").disabled=false;
  baseWarnings=[];subjectWarnings=[];warning();clearResults("Carregando banco...");showMetrics();updateShortcuts();
 }
 $("discipline").addEventListener("change",()=>loadSubject());
 $("tribunal").addEventListener("change",()=>{
- const previous=$("discipline").value;fillSubjects(previous);
+ const previous=$("discipline").value;fillTypes();fillSubjects(previous);
  return loadSubject({preserveSearch:true});
+});
+for(const id of ["type","sumSituation"])$(id).addEventListener("change",()=>{
+ const previous=$("discipline").value;fillTypes();fillSubjects(previous);
+ return loadSubject({preserveSearch:true});
+});
+$("sumShortcut").addEventListener("click",()=>{
+ if(!sum||!autorizado())return;
+ $("tribunal").value="STJ";fillTypes("sumula");$("sumSituation").value="estudo";
+ fillSubjects($("discipline").value);$("discipline").scrollIntoView({block:"nearest",behavior:"smooth"});
+ return loadSubject();
 });
 for(const id of ["topic","status"])$(id).addEventListener("change",()=>{page=0;render();});
 $("query").addEventListener("input",()=>{page=0;render();});
 $("reset").addEventListener("click",()=>{
  const previous=$("discipline").value;
- $("tribunal").value="";fillSubjects(previous);return loadSubject();
+ $("tribunal").value="";$("sumSituation").value="estudo";fillTypes("");fillSubjects(previous);return loadSubject();
 });
 $("prev").addEventListener("click",()=>{page=Math.max(0,page-1);render();$("resultCount").scrollIntoView({block:"nearest"});});
 $("next").addEventListener("click",()=>{page++;render();$("resultCount").scrollIntoView({block:"nearest"});});
