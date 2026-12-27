@@ -1,17 +1,28 @@
-name: Delta Juris - Teste de atualizacao STF
+name: Delta Juris - Importar informativos STF
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/Dados_InformativosSTF.xlsx'
   workflow_dispatch:
+    inputs:
+      republicar:
+        description: 'Solicitar nova publicacao no Pages, mesmo sem alteracao na base'
+        type: boolean
+        default: false
 
 permissions:
-  contents: read
+  contents: write
+  pages: write
 
 concurrency:
   group: delta-juris-stf
   cancel-in-progress: false
 
 jobs:
-  testar:
+  importar:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -19,7 +30,6 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: main
-          persist-credentials: false
 
       - name: Configurar Python
         uses: actions/setup-python@v5
@@ -29,47 +39,98 @@ jobs:
       - name: Instalar dependencia
         run: python -m pip install openpyxl==3.1.5
 
-      - name: Baixar planilha oficial do STF
-        shell: bash
-        run: |
-          set -euo pipefail
-          curl --fail --show-error --silent --location \
-            --proto '=https' --proto-redir '=https' \
-            --connect-timeout 25 --max-time 180 --retry 2 \
-            --output "$RUNNER_TEMP/Dados_InformativosSTF.xlsx" \
-            'https://www.stf.jus.br/arquivo/cms/informativoSTF/anexo/Informativo_Dados/Dados_InformativosSTF.xlsx'
-          python -c 'import sys,zipfile; assert zipfile.is_zipfile(sys.argv[1]), "O STF não retornou uma planilha XLSX válida"' "$RUNNER_TEMP/Dados_InformativosSTF.xlsx"
-
-      - name: Converter e conferir em copia temporaria
+      - name: Converter planilha em copia temporaria
         shell: bash
         run: |
           set -euo pipefail
           test -s data/informativos-stf.json
-          test -f scripts/importar_informativos_stf.py
-          cp data/informativos-stf.json "$RUNNER_TEMP/stf-teste.json"
-          python scripts/importar_informativos_stf.py "$RUNNER_TEMP/Dados_InformativosSTF.xlsx" --output "$RUNNER_TEMP/stf-teste.json"
-          python - "$RUNNER_TEMP/stf-teste.json" <<'PY'
-          import json, sys
+          if [ ! -s data/Dados_InformativosSTF.xlsx ]; then
+            echo "::error::Envie a planilha oficial com o nome data/Dados_InformativosSTF.xlsx"
+            exit 1
+          fi
+          python -c 'import sys,zipfile; assert zipfile.is_zipfile(sys.argv[1]), "Planilha XLSX invalida"' data/Dados_InformativosSTF.xlsx
+          cp data/informativos-stf.json "$RUNNER_TEMP/stf-candidato.json"
+          python scripts/importar_informativos_stf.py data/Dados_InformativosSTF.xlsx --output "$RUNNER_TEMP/stf-candidato.json"
+
+      - name: Validar e proteger o acervo atual
+        id: validar
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - "$RUNNER_TEMP/stf-candidato.json" <<'PY'
+          import json, os, sys
           from pathlib import Path
-          previous = json.loads(Path("data/informativos-stf.json").read_text(encoding="utf-8"))
-          candidate = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
-          assert candidate["schema_version"] == 1
-          assert candidate["tipo"] == "informativos_stf"
-          ids = {r["id"] for r in candidate["registros"]}
-          assert len(ids) == len(candidate["registros"]) == candidate["total"]
-          assert all(r["tribunal"] == "STF" for r in candidate["registros"])
-          old_ids = {r["id"] for r in previous["registros"]}
-          missing = old_ids - ids
-          print("Base publicada:", previous["total"], "| Informativo:", previous["ultimo_informativo"])
-          print("Base da fonte:", candidate["total"], "| Informativo:", candidate["ultimo_informativo"])
-          print("Novos IDs:", len(ids-old_ids), "| IDs anteriores ausentes:", len(missing))
-          if missing:
-              print("ATENCAO: existem registros anteriores ausentes ou modificados; revisar antes de publicar.")
-          if previous.get("verificados", 0) or any(r.get("status") == "verificado" for r in previous["registros"]):
-              print("ATENCAO: revisoes existentes precisam ser preservadas na futura atualizacao.")
-          a = {k:v for k,v in previous.items() if k != "atualizado_em"}
-          b = {k:v for k,v in candidate.items() if k != "atualizado_em"}
-          print("Alteracoes na base:", "sim" if a != b else "nao")
-          print("TESTE CONCLUIDO: nenhum arquivo do repositorio foi alterado.")
+          target = Path("data/informativos-stf.json")
+          proposed = Path(sys.argv[1])
+          old = json.loads(target.read_text(encoding="utf-8"))
+          new = json.loads(proposed.read_text(encoding="utf-8"))
+          def require(ok, msg):
+              if not ok:
+                  raise ValueError(msg)
+          def check(data):
+              require(data.get("schema_version") == 1 and data.get("tipo") == "informativos_stf", "Esquema invalido.")
+              rows = data["registros"]
+              ids = {r["id"] for r in rows}
+              require(len(ids) == len(rows) == data["total"], "Total ou identificadores invalidos.")
+              require(all(r["tribunal"] == "STF" and r["tipo"] == "informativo" and r.get("disciplinas") for r in rows), "Registros invalidos.")
+              require(max(r["informativo"] for r in rows) == data["ultimo_informativo"], "Ultima edicao inconsistente.")
+              return ids
+          before_ids, after_ids = check(old), check(new)
+          require(new["total"] >= old["total"] and new["ultimo_informativo"] >= old["ultimo_informativo"], "Planilha anterior ou incompleta; acervo preservado.")
+          require(before_ids <= after_ids, "Registros anteriores ausentes ou identificadores alterados: revisar manualmente. Acervo preservado.")
+          comparable = lambda d: {k: v for k, v in d.items() if k != "atualizado_em"}
+          changed = comparable(old) != comparable(new)
+          if changed:
+              require(not old.get("verificados") and all(r.get("status") == "pendente_verificacao" and not r.get("reviewedAt") and not r.get("revisado_em") for r in old["registros"]), "Ha revisoes juridicas que precisam ser preservadas manualmente.")
+              target.write_bytes(proposed.read_bytes())
+          print("Registros anteriores:", old["total"])
+          print("Registros da planilha:", new["total"])
+          print("Novos IDs:", len(after_ids-before_ids))
+          print("Ultimo informativo:", new["ultimo_informativo"])
+          print("Alteracoes:", "sim" if changed else "nao; indice mantido sem novo commit")
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as f:
+              f.write("alterado=" + ("true" if changed else "false") + "\n")
           PY
-          test -z "$(git status --porcelain)"
+
+      - name: Salvar exclusivamente a base STF
+        if: steps.validar.outputs.alterado == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=$(git rev-parse HEAD)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- data/informativos-stf.json
+          test "$(git diff --cached --name-only)" = "data/informativos-stf.json"
+          git commit -m "Atualizar informativos do STF"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              echo "Base STF atualizada no repositorio."
+              exit 0
+            fi
+            git fetch origin main
+            if ! git diff --quiet "$base" origin/main -- data/informativos-stf.json data/Dados_InformativosSTF.xlsx scripts/importar_informativos_stf.py .github/workflows/stf-informativos.yml; then
+              echo "::error::Arquivos do STF foram alterados durante a importacao. Execute novamente; nenhuma sobrescrita forcada foi feita."
+              exit 1
+            fi
+            git rebase origin/main
+            sleep 3
+          done
+          echo "::error::Nao foi possivel salvar a nova base. Execute novamente."
+          exit 1
+
+      - name: Solicitar publicacao do GitHub Pages
+        if: steps.validar.outputs.alterado == 'true' || (github.event_name == 'workflow_dispatch' && inputs.republicar)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --jq '.status'
+          echo "Publicacao solicitada. Confira pages build and deployment na aba Actions."
+
+      - name: Resumo da importacao
+        shell: bash
+        run: |
+          echo "Processamento concluido. Somente o indice STF pode ter sido atualizado."
+          echo "O coletor STJ e a interface permanecem inalterados."
