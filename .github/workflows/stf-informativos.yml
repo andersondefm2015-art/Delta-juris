@@ -1,0 +1,75 @@
+name: Delta Juris - Teste de atualizacao STF
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: delta-juris-stf
+  cancel-in-progress: false
+
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Baixar repositorio
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalar dependencia
+        run: python -m pip install openpyxl==3.1.5
+
+      - name: Baixar planilha oficial do STF
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --show-error --silent --location \
+            --proto '=https' --proto-redir '=https' \
+            --connect-timeout 25 --max-time 180 --retry 2 \
+            --output "$RUNNER_TEMP/Dados_InformativosSTF.xlsx" \
+            'https://www.stf.jus.br/arquivo/cms/informativoSTF/anexo/Informativo_Dados/Dados_InformativosSTF.xlsx'
+          python -c 'import sys,zipfile; assert zipfile.is_zipfile(sys.argv[1]), "O STF não retornou uma planilha XLSX válida"' "$RUNNER_TEMP/Dados_InformativosSTF.xlsx"
+
+      - name: Converter e conferir em copia temporaria
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s data/informativos-stf.json
+          test -f scripts/importar_informativos_stf.py
+          cp data/informativos-stf.json "$RUNNER_TEMP/stf-teste.json"
+          python scripts/importar_informativos_stf.py "$RUNNER_TEMP/Dados_InformativosSTF.xlsx" --output "$RUNNER_TEMP/stf-teste.json"
+          python - "$RUNNER_TEMP/stf-teste.json" <<'PY'
+          import json, sys
+          from pathlib import Path
+          previous = json.loads(Path("data/informativos-stf.json").read_text(encoding="utf-8"))
+          candidate = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+          assert candidate["schema_version"] == 1
+          assert candidate["tipo"] == "informativos_stf"
+          ids = {r["id"] for r in candidate["registros"]}
+          assert len(ids) == len(candidate["registros"]) == candidate["total"]
+          assert all(r["tribunal"] == "STF" for r in candidate["registros"])
+          old_ids = {r["id"] for r in previous["registros"]}
+          missing = old_ids - ids
+          print("Base publicada:", previous["total"], "| Informativo:", previous["ultimo_informativo"])
+          print("Base da fonte:", candidate["total"], "| Informativo:", candidate["ultimo_informativo"])
+          print("Novos IDs:", len(ids-old_ids), "| IDs anteriores ausentes:", len(missing))
+          if missing:
+              print("ATENCAO: existem registros anteriores ausentes ou modificados; revisar antes de publicar.")
+          if previous.get("verificados", 0) or any(r.get("status") == "verificado" for r in previous["registros"]):
+              print("ATENCAO: revisoes existentes precisam ser preservadas na futura atualizacao.")
+          a = {k:v for k,v in previous.items() if k != "atualizado_em"}
+          b = {k:v for k,v in candidate.items() if k != "atualizado_em"}
+          print("Alteracoes na base:", "sim" if a != b else "nao")
+          print("TESTE CONCLUIDO: nenhum arquivo do repositorio foi alterado.")
+          PY
+          test -z "$(git status --porcelain)"
