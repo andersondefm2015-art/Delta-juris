@@ -1,897 +1,3247 @@
-<!DOCTYPE html>
-<html lang="pt-BR" data-ds-page="study">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#101722">
-    <title>Delta Study | Inteligência aplicada à aprovação</title>
-    <link rel="stylesheet" href="style.css">
-    <style>
-      [hidden]{display:none!important}
-      html:not([data-ds-access="ready"]) .app-container,html:not([data-ds-access="ready"]) #notification{display:none!important}
-      html[data-ds-access="ready"] #ds-access-gate{display:none!important}
-      #ds-access-gate{min-height:100vh;display:grid;place-items:center;background:#101722;color:#f2f5fa;padding:24px}
-      #ds-access-gate>section{max-width:430px;width:100%;background:#172231;border:1px solid #314156;border-radius:18px;padding:28px;text-align:center}
-      #ds-access-gate h1{font-size:23px;color:#e6c472;margin:0 0 16px}#ds-access-gate p{line-height:1.6;color:#b8c5d6}
-      #ds-access-gate a{color:#e6c472;text-decoration:underline}
-      #ds-portal-actions{border-top:1px solid #293544;padding:12px;display:grid;gap:8px}
-      #ds-portal-actions a,#ds-portal-actions button{display:block;text-align:left;padding:10px 12px;border:1px solid #2e3e51;border-radius:8px;background:#1a2736;color:#e6c472;font:inherit;text-decoration:none;cursor:pointer}
-      #ds-sync-summary{display:block;width:fit-content;max-width:100%;margin:0 0 16px auto;padding:7px 12px;border:1px solid #40516a;border-radius:8px;background:#192536;color:#c2d0e4;font:inherit;font-size:12px;cursor:pointer}
-      #ds-sync-summary[data-state="synced"]{color:#76d4a7;border-color:#387b64}
-      #ds-sync-summary[data-state="conflict"],#ds-sync-summary[data-state="offline"],#ds-sync-summary[data-state="error"]{color:#f5ca7c;border-color:#8f754a}
-      .ds-juris-mission{margin:12px 0;padding:12px 14px;border:1px solid #37495c;border-radius:10px;background:rgba(12,20,31,.35)}
-      .ds-juris-mission h4{margin:0 0 8px;color:#e2ba6b}
-      .ds-juris-mission [data-juris-mission-results] p{margin:9px 0;line-height:1.5}
-      .ds-juris-mission .primary-button,.ds-juris-mission .secondary-button{display:inline-block;text-decoration:none}
-    </style>
-    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
-    <script src="supabase.js?v=1.6" defer></script>
-    <script src="study-access-17.9.26.js" defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
-    <script src="study-core-17.9.26.js" defer></script>
-    <script src="planner.js?v=1.7.0" defer></script>
-    <script src="mission-juris-17.9.28.js" defer></script>
-    <script src="study-daily-17.9.28.js" defer></script>
-    <script src="materials.js?v=1.3.0" defer></script>
-    <script src="contents.js?v=1.0" defer></script>
-    <script src="legislation.js?v=1.4.1" defer></script>
-    <script src="law-reviews.js?v=1.3.0" defer></script>
-    <script src="content-progress.js?v=1.0.2" defer></script>
-    <script src="questions.js?v=1.0" defer></script>
-    <script src="reviews.js?v=1.0" defer></script>
-    <script src="study-sync-17.9.26.js" defer></script>
-    <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js" defer></script>
-    <script src="reports.js?v=1.0" defer></script>
-    <script src="integration.js?v=1.0" defer></script>
-    <script src="quiz.js?v=1.0" defer></script>
-    <script src="smart-simulations.js?v=1.1" defer></script>
-    <script src="error-book.js?v=1.0" defer></script>
-    <script src="error-book-page.js?v=1.0" defer></script>
-    <script src="smart-reviews.js?v=1.0" defer></script>
-    <script src="mentor.js?v=1.1" defer></script>
-    <script src="mentor-diagnostics.js?v=1.2" defer></script>
-    <script src="mentor-adaptive.js?v=1.3.0" defer></script>
-    <script src="mentor-daily.js?v=1.3.0" defer></script>
-    <script src="mentor-goals.js?v=1.3.0" defer></script>
-    <script src="localization.js?v=1.0" defer></script>
-    <script src="pdf-library.js?v=1.1.0" defer></script>
-    <script src="pdf-reader.js?v=1.0" defer></script>
-    <script src="pdf-summary.js?v=1.0" defer></script>
-    <script src="pdf-structure.js?v=1.0" defer></script>
-    <script src="pdf-editor.js?v=1.3.0" defer></script>
-    <script src="material-manager.js?v=1.1" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080808">
+
+<title>Delta Juris 4.0 | Tactical Edition</title>
+
+<link rel="stylesheet" href="./style.css?v=4.0.1">
+
+<style>
+body:not(.dj-approved) .layout {
+    display:none!important;
+}
+
+[hidden] {
+    display:none!important;
+}
+
+#inicio {
+    padding:0;
+    background:none;
+}
+
+.dj-hero {
+    min-height:365px;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-end;
+    padding:30px;
+    border:1px solid #76613c;
+    border-radius:18px;
+    background:
+        linear-gradient(90deg,#080808ed,#08080833),
+        linear-gradient(0deg,#080808,transparent 85%),
+        url('./assets/hero-policial.jpg') center/cover no-repeat;
+}
+
+.dj-hero h1 {
+    color:#fff;
+    font-size:clamp(29px,4vw,46px);
+    line-height:1.15;
+}
+
+.dj-hero h1 span {
+    color:#d5ad59;
+}
+
+.dj-edition,.dj-heading,.dj-motto {
+    color:#d5ad59;
+    font-weight:800;
+    letter-spacing:1px;
+}
+
+.dj-edition {
+    font-size:11px;
+    margin-bottom:14px;
+}
+
+.dj-heading {
+    margin:28px 0 15px;
+    font-size:17px;
+}
+
+.dj-bancas {
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:12px;
+}
+
+.dj-banca {
+    background:#171717;
+    border:1px solid #655538;
+    border-radius:10px;
+    color:#f4db9b;
+    padding:18px 8px;
+    font-weight:800;
+}
+
+.dj-banca small {
+    display:block;
+    margin-top:6px;
+    color:#a5a5a5;
+    font-weight:400;
+    font-size:11px;
+}
+
+.dj-modules {
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:15px;
+}
+
+.dj-module {
+    min-height:220px;
+    display:flex;
+    flex-direction:column;
+    justify-content:flex-end;
+    padding:20px;
+    border:1px solid #655538;
+    border-radius:14px;
+    color:#fff;
+    text-align:left;
+}
+
+.dj-module strong {
+    font-size:19px;
+    margin-bottom:8px;
+}
+
+.dj-module small {
+    line-height:1.5;
+    color:#ddd;
+}
+
+.dj-justice {
+    background:
+        linear-gradient(0deg,#080808,transparent 150%),
+        url('./assets/justica.jpg') center/cover no-repeat;
+}
+
+.dj-equipment {
+    background:
+        linear-gradient(0deg,#080808,transparent 150%),
+        url('./assets/equipamentos.jpg') center/cover no-repeat;
+}
+
+.dj-fire {
+    background:
+        linear-gradient(0deg,#080808,transparent 150%),
+        url('./assets/bombeiros.jpg') center/cover no-repeat;
+}
+
+.dj-motivation {
+    margin:24px 0;
+    padding:28px;
+    min-height:210px;
+    border:1px solid #76613c;
+    border-radius:14px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    background:
+        linear-gradient(90deg,#080808ed,#08080855),
+        url('./assets/motivacional.jpg') center/cover no-repeat;
+}
+
+.dj-motivation h2 {
+    color:#f4db9b;
+    line-height:1.4;
+    max-width:650px;
+}
+
+.dj-motivation small {
+    color:#d5ad59;
+    letter-spacing:2px;
+}
+
+.item {
+    padding:18px 0;
+    border-bottom:1px solid #38332a;
+    overflow-wrap:anywhere;
+}
+
+.item:last-child {
+    border-bottom:0;
+}
+
+.item p {
+    line-height:1.65;
+}
+
+.notice {
+    padding:14px;
+    border:1px solid #49433a;
+    border-radius:9px;
+    background:#171717;
+    margin:14px 0;
+}
+
+.empty {
+    padding:24px;
+    text-align:center;
+    color:#a5a5a5;
+}
+
+.pending {
+    background:#30291d;
+    color:#f4db9b;
+}
+
+.links a,.feed-actions a {
+    color:#79e0ce;
+}
+
+.feedmeta {
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    align-items:center;
+}
+
+.section-top {
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    align-items:flex-start;
+    gap:14px;
+}
+
+.pill {
+    display:inline-block;
+    border:1px solid #49433a;
+    border-radius:20px;
+    padding:5px 9px;
+    font-size:12px;
+    color:#d5ad59;
+}
+
+.dj-system-warning {
+    max-width:600px;
+    margin:30px auto;
+    padding:22px;
+    color:#f4db9b;
+    background:#171717;
+    border:1px solid #76613c;
+    border-radius:12px;
+}
+
+@media(max-width:800px) {
+    .dj-hero {
+        min-height:320px;
+        padding:22px;
+    }
+
+    .dj-bancas {
+        grid-template-columns:repeat(2,minmax(0,1fr));
+    }
+
+    .dj-modules {
+        grid-template-columns:1fr;
+    }
+
+    .dj-module {
+        min-height:190px;
+    }
+
+    .dj-motivation {
+        padding:20px;
+    }
+}
+
+/* BANCO JURISPRUDENCIAL — identidade visual do painel */
+#banco-jurisprudencial { min-width:0; }
+#banco-jurisprudencial .bj-hero {
+    box-sizing:border-box; min-height:245px; display:flex; align-items:flex-end;
+    padding:27px; margin-bottom:20px; border:1px solid #76613c; border-radius:16px;
+    background:linear-gradient(90deg,#080808f5 0%,#080808bb 42%,#08080822 100%),
+               linear-gradient(0deg,#080808c5,transparent 80%),
+               url('./assets/justica.jpg') center 43%/cover no-repeat,#171717;
+}
+#banco-jurisprudencial .bj-hero h1 { color:#fff; margin:0 0 10px; font-size:clamp(27px,3.6vw,42px); line-height:1.15; }
+#banco-jurisprudencial .bj-hero p { color:#e5dfd3; max-width:500px; margin:0 0 18px; line-height:1.55; }
+#banco-jurisprudencial .bj-heading { color:#d5ad59; margin:23px 0 12px; font-size:17px; }
+#banco-jurisprudencial .bj-metrics { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+#banco-jurisprudencial .bj-metrics .card { min-width:0; }
+#banco-jurisprudencial .bj-shortcuts { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; margin-bottom:22px; }
+#banco-jurisprudencial .bj-shortcut {
+    display:flex; flex-direction:column; justify-content:flex-end; align-items:flex-start;
+    min-height:135px; min-width:0; padding:14px; border:1px solid #655538; border-radius:12px;
+    background-color:#171717; background-size:cover; background-repeat:no-repeat;
+    text-align:left; color:#fff; font:inherit; cursor:pointer; overflow-wrap:anywhere;
+}
+#banco-jurisprudencial .bj-shortcut strong { font-size:15px; line-height:1.3; }
+#banco-jurisprudencial .bj-shortcut small { margin-top:5px; color:#f4db9b; font-size:11px; }
+#banco-jurisprudencial .bj-shortcut[aria-pressed="true"] { border-color:#d5ad59; box-shadow:0 0 0 1px #d5ad59; }
+#banco-jurisprudencial .bj-shortcut:enabled:hover { border-color:#f4db9b; }
+#banco-jurisprudencial .bj-shortcut:disabled { opacity:.6; cursor:default; }
+#banco-jurisprudencial .bj-penal { background-image:linear-gradient(0deg,#080808f5,#08080828),url('./assets/hero-policial.jpg'); background-position:center; }
+#banco-jurisprudencial .bj-processo { background-image:linear-gradient(0deg,#080808f5,#08080828),url('./assets/equipamentos.jpg'); background-position:center; }
+#banco-jurisprudencial .bj-constitucional { background-image:linear-gradient(0deg,#080808f5,#08080828),url('./assets/justica.jpg'); background-position:right center; }
+#banco-jurisprudencial .bj-administrativo { background-image:linear-gradient(0deg,#080808f5,#08080828),url('./assets/justica.jpg'); background-position:left center; }
+#banco-jurisprudencial .bj-panel { min-width:0; }
+#banco-jurisprudencial .bj-toolbar { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin:14px 0; }
+#banco-jurisprudencial .bj-toolbar label { min-width:0; color:#e5dfd3; font-size:13px; font-weight:600; }
+#banco-jurisprudencial .bj-toolbar select,
+#banco-jurisprudencial .bj-toolbar input { display:block; box-sizing:border-box; width:100%; min-width:0; margin-top:6px; padding:11px; border:1px solid #49433a; border-radius:8px; background:#101010; color:#f3f3f3; font:inherit; }
+#banco-jurisprudencial .bj-toolbar input::placeholder { color:#a5a5a5; }
+#banco-jurisprudencial select:disabled, #banco-jurisprudencial input:disabled { opacity:.55; }
+#banco-jurisprudencial :is(button,input,select,a):focus-visible { outline:2px solid #d5ad59; outline-offset:3px; }
+#banco-jurisprudencial .bj-notice { font-size:13px; line-height:1.55; }
+#banco-jurisprudencial .bj-record { padding:17px 0; border-bottom:1px solid #38332a; overflow-wrap:anywhere; }
+#banco-jurisprudencial .bj-record:last-child { border-bottom:0; }
+#banco-jurisprudencial .bj-details { border:1px solid #49433a; border-radius:9px; padding:12px; margin:12px 0; background:#141414; }
+#banco-jurisprudencial .bj-details summary { cursor:pointer; color:#f4db9b; font-weight:700; }
+#banco-jurisprudencial .bj-details h4 { color:#d5ad59; margin:14px 0 6px; }
+#banco-jurisprudencial .bj-source-text { color:#dedbd4; line-height:1.65; white-space:pre-wrap; overflow-wrap:anywhere; }
+#banco-jurisprudencial #bj-breakdown { margin-top:5px; font-size:12px; }
+#banco-jurisprudencial .bj-record h3 { color:#f4f1e9; font-size:17px; line-height:1.4; margin:10px 0 6px; }
+#banco-jurisprudencial .bj-row { display:flex; flex-wrap:wrap; align-items:center; gap:8px; }
+#banco-jurisprudencial .bj-chip { border:1px solid #49433a; border-radius:20px; padding:4px 9px; font-size:12px; color:#d5ad59; }
+#banco-jurisprudencial .bj-pending { background:#30291d; color:#f4db9b; }
+#banco-jurisprudencial .bj-historical { color:#ffb4ae; border-color:#83534e; background:#30201e; }
+#banco-jurisprudencial .bj-checked { color:#9ae6b4; border-color:#345e43; }
+#banco-jurisprudencial .bj-meta { color:#a5a5a5; font-size:13px; margin:6px 0; }
+#banco-jurisprudencial .bj-actions { display:flex; flex-wrap:wrap; gap:10px 16px; margin-top:13px; }
+#banco-jurisprudencial .bj-actions a, #banco-jurisprudencial .footer a { color:#79e0ce; text-decoration:underline; text-underline-offset:3px; }
+#banco-jurisprudencial .bj-pager { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; margin-top:18px; }
+#banco-jurisprudencial .bj-pager button:disabled, #banco-jurisprudencial #bj-reset:disabled { opacity:.4; cursor:default; }
+@media(max-width:1050px) {
+    #banco-jurisprudencial .bj-shortcuts { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:650px) {
+    #banco-jurisprudencial .bj-hero { padding:20px; min-height:205px; }
+    #banco-jurisprudencial .bj-toolbar { grid-template-columns:1fr; }
+    #banco-jurisprudencial .bj-metrics { grid-template-columns:1fr; }
+    #banco-jurisprudencial .bj-shortcut { min-height:120px; padding:11px; }
+}
+</style>
 </head>
 
 <body>
-<div id="ds-access-gate" role="status" aria-live="polite">
-    <section><h1>Δ DELTA STUDY</h1><p id="ds-gate-message">Validando sua sessão e autorização…</p>
-    <a href="login.html">Ir à página de login</a> · <a href="index.html?retry=17.9.26" id="ds-retry-access">Tentar novamente</a>
-    <noscript><p>Ative o JavaScript para entrar na plataforma.</p></noscript></section>
+
+<div id="systemWarning"
+     class="dj-system-warning"
+     role="status">
+
+    Inicializando Delta Juris 4.0...
+
 </div>
 
-<div class="app-container" hidden>
+<div class="layout">
 
-    <!-- MENU LATERAL -->
+<aside>
 
-    <aside class="sidebar" id="sidebar">
+    <div class="logo">
+        DELTA<span>JURIS</span>
+    </div>
 
-        <div class="brand">
-            <div class="brand-logo">Δ</div>
-            <h1>DELTA STUDY</h1>
-            <p>Inteligência aplicada à aprovação</p>
+    <div class="sub">
+        4.0 • Tactical Edition
+        <br>
+        Carreiras policiais e jurídicas
+    </div>
+
+    <nav class="navbox" aria-label="Menu principal">
+
+        <button class="nav active" data-page="inicio">
+            ◈ Visão geral
+        </button>
+
+        <button class="nav" data-page="biblioteca">
+            ▤ Biblioteca jurídica
+        </button>
+
+        <button type="button" class="nav" data-page="banco-jurisprudencial">
+            ▤ Banco Jurisprudencial
+        </button>
+
+        <button class="nav" data-page="atualizacoes">
+            ↻ Radar STF e STJ
+        </button>
+
+        <button class="nav" data-page="simulados">
+            ✎ Simulados
+        </button>
+
+        <button class="nav" data-page="erros">
+            ▧ Caderno de erros
+        </button>
+
+        <button class="nav" data-page="desempenho">
+            ▥ Desempenho
+        </button>
+
+    </nav>
+
+</aside>
+
+<main>
+
+<!-- PAGINA INICIAL -->
+
+<section id="inicio">
+
+    <div class="dj-hero">
+
+        <div class="dj-edition">
+            DELTA JURIS 4.0 • TACTICAL EDITION
         </div>
 
-        <nav class="navigation" aria-label="Menu principal">
-
-            <p class="menu-title">PRINCIPAL</p>
-
-            <button class="nav-item active" data-page="dashboard">
-                ▦ Visão geral
-            </button>
-
-            <button class="nav-item" data-page="planning">
-                ▣ Meu planejamento
-            </button>
-
-            <button class="nav-item" data-page="daily">
-                ✓ Missão do dia
-            </button>
-
-            <p class="menu-title">ESTUDOS</p>
-
-            <button class="nav-item" data-page="subjects">
-                ◈ Disciplinas
-            </button>
-
-            <button class="nav-item" data-page="materials">
-                ▤ Materiais de estudo
-            </button>
-
-            <button class="nav-item" data-page="material-manager">
-                ＋ Cadastro de materiais
-            </button>
-
-            <button class="nav-item" data-page="legislation">
-                § Lei seca
-            </button>
-
-            <button class="nav-item" data-page="jurisprudence">
-                ⚖ Delta Juris
-            </button>
-
-            <button class="nav-item" data-page="questions">
-                ? Questões
-            </button>
-
-            <button class="nav-item" data-page="simulations">
-                ▧ Simulados
-            </button>
-
-            <button class="nav-item" data-page="reviews">
-                ↻ Revisões
-            </button>
-
-            <p class="menu-title">ACOMPANHAMENTO</p>
-
-            <button class="nav-item" data-page="performance">
-                ▥ Desempenho
-            </button>
-
-            <button class="nav-item" data-page="reports">
-                ▤ Relatórios
-            </button>
-
-            <button class="nav-item" data-page="mentor">
-                ✦ Mentor inteligente
-            </button>
-
-            <button class="nav-item" data-page="settings">
-                ⚙ Configurações
-            </button>
-
-        </nav>
-
-        <div id="ds-portal-actions">
-            <a id="ds-admin-link" href="admin.html" hidden>Área administrativa</a>
-            <button id="ds-portal-logout" type="button">Sair da plataforma</button>
-        </div>
-
-        <div class="sidebar-footer">
-            <p>DELTA STUDY</p>
-            <small>Versão 1.0</small>
-        </div>
-
-    </aside>
-
-    <!-- CONTEÚDO PRINCIPAL -->
-
-    <main class="main-content">
-
-        <header class="topbar">
-
-            <button id="menu-toggle" aria-label="Abrir menu">
-                ☰
-            </button>
-
-            <div>
-                <h2 id="page-title">Visão geral</h2>
-                <span id="current-date"></span>
-            </div>
-
-            <div class="user-profile">
-                <span class="user-avatar" id="ds-profile-avatar">Δ</span>
-                <span id="ds-profile-name">Estudante</span>
-            </div>
-
-        </header>
-        <button type="button" id="ds-sync-summary" data-page="settings" aria-live="polite" title="Abrir opções de sincronização">Consultando nuvem…</button>
-
-        <!-- DASHBOARD -->
-
-        <section id="dashboard" class="page active">
-
-            <div class="welcome-banner">
-
-                <div>
-                    <span class="eyebrow">PROJETO APROVAÇÃO</span>
-                    <h2 id="ds-welcome-name">Bem-vindo!</h2>
-                    <p id="motivational-quote">
-                        A obsessão vence o talento.
-                    </p>
-                </div>
-
-                <button class="primary-button" data-page="daily">
-                    Iniciar estudo
-                </button>
-
-            </div>
-
-            <div class="stats-grid">
-
-                <article class="stat-card">
-                    <span>Horas estudadas</span>
-                    <h3 id="total-hours">0h 00min</h3>
-                    <small>Tempo efetivamente registrado</small>
-                </article>
-
-                <article class="stat-card">
-                    <span>Meta semanal</span>
-                    <h3 id="weekly-goal">27h</h3>
-                    <small>Carga horária planejada</small>
-                </article>
-
-                <article class="stat-card">
-                    <span>Questões resolvidas</span>
-                    <h3 id="total-questions">0</h3>
-                    <small>Total acumulado</small>
-                </article>
-
-                <article class="stat-card">
-                    <span>Aproveitamento</span>
-                    <h3 id="accuracy">—</h3>
-                    <small>Percentual de acertos</small>
-                </article>
-
-                <article class="stat-card">
-                    <span>Conteúdos finalizados</span>
-                    <h3 id="completed-contents">0</h3>
-                    <small>Confirmados manualmente</small>
-                </article>
-
-                <article class="stat-card">
-                    <span>Progresso geral</span>
-                    <h3 id="overall-progress">—</h3>
-                    <small>Conteúdos cadastrados</small>
-                </article>
-
-                <article class="stat-card">
-                    <span>Dias estudados</span>
-                    <h3 id="study-days">0</h3>
-                    <small>Histórico de preparação</small>
-                </article>
-
-                <article class="stat-card">
-                    <span>Próximo simulado</span>
-                    <h3 id="next-simulation">—</h3>
-                    <small>Intervalo de 20 dias</small>
-                </article>
-
-            </div>
-
-            <div class="dashboard-grid">
-
-                <article class="panel">
-                    <h3>Desempenho semanal</h3>
-                    <canvas id="weekly-chart"></canvas>
-                </article>
-
-                <article class="panel">
-                    <h3>Distribuição dos estudos</h3>
-                    <canvas id="distribution-chart"></canvas>
-                </article>
-
-            </div>
-
-            <article class="panel">
-                <h3>Progresso por disciplina</h3>
-                <div id="subject-progress">
-                    <p>Nenhuma disciplina cadastrada.</p>
-                </div>
-            </article>
-
-            <article class="panel">
-                <h3>Próximas atividades</h3>
-                <div id="upcoming-activities">
-                    <p>Planejamento ainda não gerado.</p>
-                </div>
-            </article>
-
-            <article class="panel mentor-panel">
-                <h3>✦ Mentor inteligente</h3>
-                <p id="mentor-message">
-                    Configure sua disponibilidade e cadastre os
-                    materiais para iniciar o planejamento.
-                </p>
-            </article>
-
-        </section>
-
-        <!-- PLANEJAMENTO -->
-
-        <section id="planning" class="page">
-
-            <article class="panel">
-                <h2>Meu planejamento</h2>
-                <p>
-                    Planejamento automático de uma disciplina
-                    por dia, conforme sua disponibilidade.
-                </p>
-
-                <button id="generate-plan" class="primary-button">
-                    Gerar planejamento inteligente
-                </button>
-
-                <button id="reschedule-plan" class="secondary-button">
-                    Reprogramar pendências
-                </button>
-
-                <div id="weekly-planning"></div>
-            </article>
-
-        </section>
-
-        <!-- MISSÃO DO DIA -->
-
-        <section id="daily" class="page">
-
-            <article class="panel">
-
-                <h2>Missão do dia</h2>
-
-                <p id="daily-date"></p>
-
-                <h3 id="daily-subject">
-                    Nenhuma disciplina programada
-                </h3>
-
-                <div class="daily-progress">
-                    <span id="daily-progress-text">0%</span>
-
-                    <div class="progress-track">
-                        <div id="daily-progress-bar"
-                             class="progress-fill"></div>
-                    </div>
-                </div>
-
-                <div id="daily-tasks">
-                    <p>Gere seu planejamento para começar.</p>
-                </div>
-
-            </article>
-
-            <article class="panel">
-
-                <h3>Cronômetro de estudos</h3>
-
-                <div id="study-timer">00:00:00</div>
-
-                <button id="timer-start" class="primary-button">
-                    Iniciar
-                </button>
-
-                <button id="timer-pause" class="secondary-button">
-                    Pausar
-                </button>
-
-                <button id="timer-reset" class="secondary-button">
-                    Zerar
-                </button>
-
-                <p>
-                    O cronômetro não finaliza tarefas automaticamente.
-                </p>
-
-            </article>
-
-        </section>
-
-        <!-- DISCIPLINAS -->
-
-        <section id="subjects" class="page">
-
-            <article class="panel">
-
-                <h2>Minhas disciplinas</h2>
-
-                <p>
-                    Selecione as disciplinas disponíveis para que
-                    o planejamento inteligente organize o ciclo.
-                </p>
-
-                <form id="subject-form">
-
-                    <label for="subject-name">Nome da disciplina</label>
-
-                    <input id="subject-name"
-                           type="text"
-                           placeholder="Ex.: Direito Penal"
-                           required>
-
-                    <label for="subject-priority">Prioridade</label>
-
-                    <select id="subject-priority">
-                        <option value="1">Baixa</option>
-                        <option value="2" selected>Normal</option>
-                        <option value="3">Alta</option>
-                        <option value="4">Muito alta</option>
-                    </select>
-
-                    <button type="submit" class="primary-button">
-                        Adicionar disciplina
-                    </button>
-
-                </form>
-
-                <div id="subjects-list"></div>
-
-            </article>
-
-        </section>
-
-        <!-- MATERIAIS -->
-
-        <section id="materials" class="page">
-
-            <article class="panel">
-
-                <h2>Materiais de estudo</h2>
-
-                <p>
-                    Biblioteca de PDFs, títulos, subtítulos,
-                    capítulos e páginas.
-                </p>
-
-                <div id="materials-list">
-                    <p>Nenhum material cadastrado.</p>
-                </div>
-
-            </article>
-
-        </section>
-
-        <!-- CADASTRO DE MATERIAIS -->
-
-<section id="material-manager" class="page">
-
-    <article class="panel">
-
-        <h2>Cadastro de materiais</h2>
+        <h1>
+            Sua missão começa <span>agora.</span>
+        </h1>
 
         <p>
-            Cadastre, importe e organize seus próprios
-            materiais de estudo.
+            Preparação estratégica para carreiras
+            policiais e jurídicas.
         </p>
 
-    </article>
+        <p class="dj-motto">
+            DISCIPLINA • ESTRATÉGIA • CONSTÂNCIA
+        </p>
 
-    <div id="material-manager-intelligent"></div>
+        <div class="toolbar">
 
-    <div id="material-manager-manual"></div>
+            <button class="btn"
+                    data-go="biblioteca">
+                Iniciar missão
+            </button>
 
-    <div id="material-manager-library"></div>
+            <button class="btn secondary"
+                    data-go="simulados">
+                Realizar simulado
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="dj-heading">
+        BANCAS EXAMINADORAS
+    </div>
+
+    <div class="dj-bancas">
+
+        <button class="dj-banca"
+                data-bank="CEBRASPE">
+
+            CEBRASPE
+
+            <small>CESPE • Certo ou Errado</small>
+
+        </button>
+
+        <button class="dj-banca"
+                data-bank="FGV">
+
+            FGV
+
+            <small>Múltipla escolha</small>
+
+        </button>
+
+        <button class="dj-banca"
+                data-bank="FUNDATEC">
+
+            FUNDATEC
+
+            <small>Múltipla escolha</small>
+
+        </button>
+
+        <button class="dj-banca"
+                data-bank="FCC">
+
+            FCC
+
+            <small>Múltipla escolha</small>
+
+        </button>
+
+    </div>
+
+    <div class="dj-heading">
+        SEU DESEMPENHO OPERACIONAL
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <div class="muted">
+                Teses cadastradas
+            </div>
+            <div class="metric" id="nTeses">0</div>
+        </div>
+
+        <div class="card">
+            <div class="muted">
+                Questões validadas
+            </div>
+            <div class="metric" id="nQuestions">0</div>
+        </div>
+
+        <div class="card">
+            <div class="muted">
+                Simulados concluídos
+            </div>
+            <div class="metric" id="nSim">0</div>
+        </div>
+
+        <div class="card">
+            <div class="muted">
+                Aproveitamento geral
+            </div>
+            <div class="metric" id="media">—</div>
+        </div>
+
+        <div class="card">
+            <div class="muted">
+                Teses revisadas
+            </div>
+            <div class="metric" id="nReview">0</div>
+        </div>
+
+        <div class="card">
+            <div class="muted">
+                Questões para revisar
+            </div>
+            <div class="metric" id="nErrors">0</div>
+        </div>
+
+    </div>
+
+    <div class="dj-heading">
+        CENTRAL DE TREINAMENTO
+    </div>
+
+    <div class="dj-modules">
+
+        <button class="dj-module dj-justice"
+                data-go="biblioteca">
+
+            <strong>Biblioteca jurídica</strong>
+
+            <small>
+                Súmulas, jurisprudências,
+                fundamentos e exemplos.
+            </small>
+
+        </button>
+
+        <button class="dj-module dj-equipment"
+                data-go="simulados">
+
+            <strong>Treinamento estratégico</strong>
+
+            <small>
+                Questões autorais e simulados
+                personalizados por carreira.
+            </small>
+
+        </button>
+
+        <button class="dj-module dj-fire"
+                data-go="desempenho">
+
+            <strong>Evolução e desempenho</strong>
+
+            <small>
+                Acompanhe seus resultados
+                e supere seus limites.
+            </small>
+
+        </button>
+
+    </div>
+
+    <div class="dj-motivation">
+
+        <small>MENTALIDADE DE MISSÃO</small>
+
+        <h2 id="motivationalQuote">
+            A disciplina de hoje constrói
+            a conquista de amanhã.
+        </h2>
+
+        <p>
+            O objetivo permanece.
+            A missão continua.
+        </p>
+
+    </div>
+
+    <div class="panel">
+
+        <h2>Banco de questões autorais</h2>
+
+        <p class="muted">
+            Meta inicial: 1.100 questões,
+            distribuídas em 11 disciplinas.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="muted">Cadastradas</div>
+                <div class="metric" id="bankTotal">0</div>
+            </div>
+
+            <div class="card">
+                <div class="muted">Validadas</div>
+                <div class="metric" id="bankValidated">0</div>
+            </div>
+
+            <div class="card">
+                <div class="muted">Aguardando revisão</div>
+                <div class="metric" id="bankPending">0</div>
+            </div>
+
+        </div>
+
+        <progress id="bankProgress"
+                  max="1100"
+                  value="0"
+                  style="width:100%;accent-color:#d5ad59">
+        </progress>
+
+        <p id="bankStatus" class="small muted">
+            Aguardando carregamento...
+        </p>
+
+    </div>
+
+    <div class="panel" style="margin-top:24px">
+
+        <div class="section-top">
+
+            <div>
+
+                <h2>Radar de jurisprudências</h2>
+
+                <p id="homeFeedStatus"
+                   class="small muted">
+
+                    Consultando publicações...
+
+                </p>
+
+            </div>
+
+            <button class="btn secondary"
+                    data-go="atualizacoes">
+
+                Ver publicações
+
+            </button>
+
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <div class="muted">Publicações</div>
+                <div class="metric" id="homeTotal">—</div>
+            </div>
+
+            <div class="card">
+                <div class="muted">Últimos 7 dias</div>
+                <div class="metric" id="homeWeek">—</div>
+            </div>
+
+            <div class="card">
+                <div class="muted">Fontes com erro</div>
+                <div class="metric" id="homeErrors">—</div>
+            </div>
+
+        </div>
+
+        <div id="homeRecent"></div>
+
+    </div>
+
+    <p class="footer">
+
+        DELTA JURIS 4.0 • TACTICAL EDITION
+
+        <br>
+
+        Preparação estratégica para carreiras
+        policiais e jurídicas.
+
+        <br>
+
+        Consulte sempre a legislação vigente
+        e as fontes oficiais.
+
+    </p>
 
 </section>
-        
-        <!-- LEI SECA -->
 
-        <section id="legislation" class="page">
+<!-- BIBLIOTECA JURIDICA -->
 
-            <article class="panel">
+<section id="biblioteca" hidden>
 
-                <h2>Lei seca</h2>
+    <h1>Biblioteca jurídica</h1>
 
-                <p>
-                    Legislação e artigos vinculados aos conteúdos
-                    programados para cada disciplina.
-                </p>
+    <p class="muted">
 
-                <div id="legislation-list"></div>
+        Jurisprudências, súmulas,
+        fundamentos e exemplos práticos.
 
-            </article>
+    </p>
 
-        </section>
+    <div class="notice" id="libraryStatus">
 
-        <!-- DELTA JURIS -->
+        Carregando biblioteca...
 
-        <section id="jurisprudence" class="page">
+    </div>
 
-            <article class="panel">
+    <div class="toolbar">
 
-                <h2>Delta Juris</h2>
+        <input type="search"
+               id="search"
+               placeholder="Buscar artigo, assunto ou súmula"
+               aria-label="Pesquisar biblioteca">
 
-                <p>Meta diária: 1 hora de jurisprudência.</p>
+        <select id="filterDisc"
+                aria-label="Disciplina">
 
-                <p>
-                    Estude jurisprudências e súmulas relacionadas
-                    à disciplina programada para o dia.
-                </p>
+            <option value="">
+                Todas as disciplinas
+            </option>
 
-                <div id="jurisprudence-topics"></div>
+        </select>
 
-                <a id="delta-juris-link"
-                   class="primary-button"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   hidden>
-                    Acessar Delta Juris
-                </a>
+        <select id="filterTrib"
+                aria-label="Tribunal">
 
-            </article>
+            <option value="">Todos os tribunais</option>
+            <option value="STF">STF</option>
+            <option value="STJ">STJ</option>
 
-        </section>
+        </select>
 
-        <!-- QUESTÕES -->
+        <select id="filterType"
+                aria-label="Tipo de conteúdo">
 
-        <section id="questions" class="page">
+            <option value="">Todos os tipos</option>
 
-            <article class="panel">
+        </select>
 
-                <h2>Controle de questões</h2>
+        <select id="filterReview"
+                aria-label="Revisão pessoal">
 
-                <p>
-                    Meta diária: 1 hora de resolução e correção.
-                    Questões de qualquer banca examinadora.
-                </p>
+            <option value="">Todas as teses</option>
+            <option value="reviewed">Revisadas</option>
+            <option value="pending">Não revisadas</option>
 
-                <form id="questions-form">
+        </select>
 
-                    <label for="question-date">Data</label>
-                    <input type="date" id="question-date" required>
+    </div>
 
-                    <label for="question-subject">Disciplina</label>
-                    <select id="question-subject" required></select>
+    <p id="libraryCount" class="small muted"></p>
 
-                    <label for="question-topic">Assunto</label>
-                    <input type="text" id="question-topic" required>
+    <div class="panel" id="library"></div>
 
-                    <label for="question-bank">Banca (opcional)</label>
-                    <input type="text" id="question-bank">
+</section>
 
-                    <label for="correct-questions">Acertos</label>
-                    <input type="number"
-                           id="correct-questions"
-                           min="0" value="0" required>
+<!-- RADAR STF E STJ -->
 
-                    <label for="wrong-questions">Erros</label>
-                    <input type="number"
-                           id="wrong-questions"
-                           min="0" value="0" required>
+<section id="atualizacoes" hidden>
 
-                    <label for="question-minutes">Tempo estudado (min)</label>
-                    <input type="number"
-                           id="question-minutes"
-                           min="0" required>
+    <div class="section-top">
 
-                    <button type="submit" class="primary-button">
-                        Registrar desempenho
-                    </button>
+        <div>
 
-                </form>
+            <h1>Radar de jurisprudências</h1>
 
-                <div id="questions-history"></div>
+            <p class="muted">
+                STF • STJ | Coleta automática
+            </p>
 
-            </article>
+        </div>
 
-        </section>
+        <button class="btn secondary"
+                id="reloadFeeds">
 
-        <!-- SIMULADOS -->
+            ↻ Recarregar dados
 
-        <section id="simulations" class="page">
+        </button>
 
-            <article class="panel">
+    </div>
 
-                <h2>Simulados de desempenho</h2>
+    <div class="cards">
 
-                <p>
-                    Avaliação programada a cada 20 dias.
-                </p>
+        <div class="card">
+            <div class="muted">Última coleta</div>
+            <div class="metric"
+                 id="feedDate"
+                 style="font-size:19px">—</div>
+        </div>
 
-                <div id="simulation-calendar"></div>
+        <div class="card">
+            <div class="muted">Publicações</div>
+            <div class="metric" id="feedCount">—</div>
+        </div>
 
-                <form id="simulation-form">
+        <div class="card">
+            <div class="muted">Últimos 7 dias</div>
+            <div class="metric" id="feedWeek">—</div>
+        </div>
 
-                    <label for="simulation-date">Data</label>
-                    <input type="date" id="simulation-date" required>
+    </div>
 
-                    <label for="simulation-name">Nome do simulado</label>
-                    <input type="text" id="simulation-name" required>
+    <div id="feedStatus"
+         class="notice"
+         role="status">
 
-                    <label for="simulation-correct">Acertos</label>
-                    <input type="number"
-                           id="simulation-correct"
-                           min="0" required>
+        Carregando situação das fontes...
 
-                    <label for="simulation-wrong">Erros</label>
-                    <input type="number"
-                           id="simulation-wrong"
-                           min="0" required>
+    </div>
 
-                    <label for="simulation-blank">Em branco</label>
-                    <input type="number"
-                           id="simulation-blank"
-                           min="0" value="0">
+    <div class="panel">
 
-                    <label for="simulation-minutes">Tempo utilizado (min)</label>
-                    <input type="number"
-                           id="simulation-minutes"
-                           min="0" required>
+        <h2>Pesquisar publicações</h2>
 
-                    <label for="simulation-notes">Observações</label>
-                    <textarea id="simulation-notes"></textarea>
+        <div class="toolbar">
 
-                    <button type="submit" class="primary-button">
-                        Registrar simulado
-                    </button>
+            <input type="search"
+                   id="feedSearch"
+                   placeholder="Título, assunto ou informativo"
+                   aria-label="Pesquisar publicações">
 
-                </form>
+            <select id="feedSource"
+                    aria-label="Fonte">
 
-                <canvas id="simulation-chart"></canvas>
+                <option value="">Todas as fontes</option>
 
-                <div id="simulation-history"></div>
+            </select>
 
-            </article>
+            <select id="feedDisc"
+                    aria-label="Disciplina">
 
-        </section>
+                <option value="">Todas as disciplinas</option>
 
-        <!-- REVISÕES -->
+            </select>
 
-        <section id="reviews" class="page">
+            <select id="feedPeriod"
+                    aria-label="Período">
 
-            <article class="panel">
-                <h2>Revisões programadas</h2>
-                <div id="reviews-list">
-                    <p>Nenhuma revisão programada.</p>
-                </div>
-            </article>
+                <option value="">Todo o histórico</option>
+                <option value="1">Últimas 24 horas</option>
+                <option value="7">Últimos 7 dias</option>
+                <option value="30">Últimos 30 dias</option>
 
-        </section>
+            </select>
 
-        <!-- DESEMPENHO -->
+            <select id="feedSort"
+                    aria-label="Ordenação">
 
-        <section id="performance" class="page">
+                <option value="recent">Mais recentes</option>
+                <option value="oldest">Mais antigos</option>
+                <option value="title">Título A–Z</option>
 
-            <article class="panel">
+            </select>
 
-                <h2>Desempenho geral</h2>
+        </div>
 
-                <canvas id="performance-chart"></canvas>
+        <p id="feedResultCount"
+           class="small muted"></p>
 
-                <div id="performance-details"></div>
+        <div id="feedItems">
 
-            </article>
+            Carregando publicações...
 
-        </section>
+        </div>
+
+        <button class="btn secondary"
+                id="feedMore"
+                hidden>
+
+            Mostrar mais publicações
+
+        </button>
+
+    </div>
+
+    <p class="footer">
+
+        O radar apresenta registros de publicações
+        e links para as fontes oficiais.
+
+        A classificação por disciplina é preliminar.
+
+        Uma publicação não equivale a uma tese
+        jurídica validada para simulados.
+
+    </p>
+
+</section>
+
+<!-- BANCO JURISPRUDENCIAL -->
+<section id="banco-jurisprudencial" hidden>
+
+    <div class="bj-hero">
+        <div class="bj-hero-copy">
+            <h1>Banco jurisprudencial</h1>
+            <p>Acórdãos, informativos e súmulas organizados por matéria, assunto e processo.</p>
+            <button type="button" class="btn secondary" id="bj-reload">↻ Recarregar dados</button>
+            <button type="button" class="btn secondary" id="bj-sumShortcut" disabled>Consultar súmulas STJ</button>
+        </div>
+    </div>
+
+    <div class="cards bj-metrics" aria-label="Totalizadores do banco">
+        <div class="card">
+            <div class="muted">Registros indexados</div>
+            <div class="metric" id="bj-total">—</div>
+            <div class="small muted" id="bj-breakdown">Acórdãos STJ: — · Informativos STF: — · Súmulas STJ: —</div>
+        </div>
+        <div class="card">
+            <div class="muted">Matérias com registros</div>
+            <div class="metric" id="bj-subjects">—</div>
+        </div>
+        <div class="card">
+            <div class="muted">Revisados juridicamente</div>
+            <div class="metric" id="bj-verified">—</div>
+        </div>
+    </div>
+
+    <h2 class="bj-heading">Acesso rápido por matéria</h2>
+    <div class="bj-shortcuts" aria-label="Matérias em destaque">
+        <button type="button" class="bj-shortcut bj-penal" data-bj-disc="penal" disabled>
+            <strong>Direito Penal</strong><small>—</small>
+        </button>
+        <button type="button" class="bj-shortcut bj-processo" data-bj-disc="processo" disabled>
+            <strong>Direito Processual Penal</strong><small>—</small>
+        </button>
+        <button type="button" class="bj-shortcut bj-constitucional" data-bj-disc="constitucional" disabled>
+            <strong>Direito Constitucional</strong><small>—</small>
+        </button>
+        <button type="button" class="bj-shortcut bj-administrativo" data-bj-disc="administrativo" disabled>
+            <strong>Direito Administrativo</strong><small>—</small>
+        </button>
+    </div>
 
-        <!-- RELATÓRIOS -->
+    <div id="bj-fail" class="notice" role="status" hidden></div>
 
-        <section id="reports" class="page">
+    <div class="panel bj-panel">
+        <div class="section-top">
+            <div>
+                <h2>Pesquisar jurisprudência</h2>
+                <p id="bj-updated" class="small muted">Aguardando carregamento...</p>
+            </div>
+            <button type="button" class="btn secondary" id="bj-reset" disabled>Limpar filtros</button>
+        </div>
 
-            <article class="panel">
+        <div class="bj-toolbar">
+            <label>Tribunal
+                <select id="bj-tribunal" disabled><option value="">Todos os tribunais</option></select>
+            </label>
+            <label>Tipo de conteúdo
+                <select id="bj-type" disabled><option value="">Todos os tipos</option></select>
+            </label>
+            <label>Matéria
+                <select id="bj-discipline" disabled><option>Aguardando base</option></select>
+            </label>
+            <label>Assunto
+                <select id="bj-topic" disabled><option>Todos os assuntos</option></select>
+            </label>
+            <label>Pesquisar nesta matéria
+                <input id="bj-query" type="search" placeholder="Processo, tema, súmula, relator..." disabled>
+            </label>
+            <label>Situação das súmulas
+                <select id="bj-sumSituation" disabled>
+                    <option value="estudo">Sem marcação de cancelamento/revogação</option>
+                    <option value="todas">Todas (inclusive históricas)</option>
+                    <option value="alterada">Redação alterada</option>
+                    <option value="cancelada">Canceladas</option>
+                    <option value="revogada">Revogadas</option>
+                </select>
+            </label>
+            <label>Revisão jurídica
+                <select id="bj-status" disabled>
+                    <option value="">Todos</option>
+                    <option value="pendente_verificacao">Pendente de revisão</option>
+                    <option value="verificado">Verificado</option>
+                </select>
+            </label>
+        </div>
 
-                <h2>Relatórios de estudos</h2>
+        <p class="notice bj-notice">Acórdãos STJ têm classificação automática; informativos STF incluem registros históricos e suspensos. As súmulas STJ seguem o texto e a classificação dos PDFs oficiais importados. Canceladas e revogadas ficam ocultas por padrão, mas integram o total do acervo. Ausência de marcação não garante vigência. Registros em mais de uma matéria são contados uma única vez no total geral.</p>
+        <p class="small muted" id="bj-resultCount" aria-live="polite">Carregando banco...</p>
+        <div id="bj-results"></div>
+        <div class="bj-pager">
+            <button type="button" class="btn secondary" id="bj-prev" disabled>Anterior</button>
+            <span class="muted small" id="bj-page"></span>
+            <button type="button" class="btn secondary" id="bj-next" disabled>Próxima</button>
+        </div>
+    </div>
 
-                <p>
-                    Histórico baseado nas atividades efetivamente
-                    realizadas e registradas.
-                </p>
+    <p class="footer">
+        Fontes oficiais:
+        <a href="https://dadosabertos.web.stj.jus.br/" target="_blank" rel="noopener noreferrer">Dados Abertos do STJ</a> e
+        <a href="https://portal.stf.jus.br/textos/vertexto.asp?servico=informativostf" target="_blank" rel="noopener noreferrer">Informativo STF</a> e
+        <a href="https://scon.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Verbetes/VerbetesSTJ.pdf" target="_blank" rel="noopener noreferrer">Súmulas STJ</a>.
+        Índice educacional. Consulte o acórdão, a situação atual e eventuais mudanças de entendimento antes da prova.
+    </p>
+</section>
 
-                <form id="report-form">
+<!-- CENTRAL DE SIMULADOS -->
 
-                    <label for="report-period">Período</label>
+<section id="simulados" hidden>
 
-                    <select id="report-period">
-                        <option value="weekly">Semanal</option>
-                        <option value="monthly" selected>Mensal</option>
-                        <option value="annual">Anual</option>
-                        <option value="custom">Personalizado</option>
-                    </select>
+    <div class="panel">
 
-                    <label for="report-start">Data inicial</label>
-                    <input type="date" id="report-start">
+        <h1>Central de treinamento</h1>
 
-                    <label for="report-end">Data final</label>
-                    <input type="date" id="report-end">
+        <p id="simLoading">
 
-                    <button type="submit" class="primary-button">
-                        Gerar relatório
-                    </button>
+            Carregando motor de questões...
 
-                </form>
+        </p>
 
-                <div class="report-actions">
+    </div>
 
-                    <button id="export-pdf" class="secondary-button">
-                        Exportar PDF
-                    </button>
+</section>
 
-                    <button id="export-excel" class="secondary-button">
-                        Exportar Excel
-                    </button>
+<!-- CADERNO DE ERROS -->
 
-                    <button id="export-csv" class="secondary-button">
-                        Exportar CSV
-                    </button>
+<section id="erros" hidden>
 
-                </div>
+    <h1>Caderno de erros</h1>
 
-                <div id="report-result"></div>
+    <p class="muted">
 
-            </article>
+        Revise questões erradas ou não respondidas.
 
-        </section>
+    </p>
 
-        <!-- MENTOR INTELIGENTE -->
+    <div class="panel">
 
-        <section id="mentor" class="page">
+        <p id="errorCount">
 
-            <article class="panel">
+            Carregando questões...
 
-                <h2>✦ Mentor inteligente</h2>
+        </p>
 
-                <p>
-                    Análise da evolução, dificuldades, pendências
-                    e distribuição da carga horária.
-                </p>
+        <div class="toolbar">
 
-                <button id="analyze-performance" class="primary-button">
-                    Analisar minha preparação
-                </button>
+            <button class="btn" id="trainErrors">
 
-                <div id="mentor-analysis"></div>
+                Treinar meus erros
 
-            </article>
+            </button>
 
-        </section>
+            <button class="btn secondary"
+                    id="clearErrors">
 
-        <!-- CONFIGURAÇÕES -->
+                Limpar caderno
 
-        <section id="settings" class="page">
+            </button>
 
-            <article class="panel">
+        </div>
 
-                <h2>Configurações de estudo</h2>
+    </div>
 
-                <form id="settings-form">
+    <div id="errorList"></div>
 
-                    <label for="start-date">Início do planejamento</label>
-                    <input type="date" id="start-date" required>
+</section>
 
-                    <h3>Disponibilidade semanal</h3>
+<!-- DESEMPENHO -->
 
-                    <div class="settings-grid">
+<section id="desempenho" hidden>
 
-                        <label>
-                            Segunda-feira
-                            <input type="number" id="monday"
-                                   min="0" max="24" step="0.5" value="4">
-                        </label>
+    <h1>Seu desempenho</h1>
 
-                        <label>
-                            Terça-feira
-                            <input type="number" id="tuesday"
-                                   min="0" max="24" step="0.5" value="4">
-                        </label>
+    <p class="muted">
 
-                        <label>
-                            Quarta-feira
-                            <input type="number" id="wednesday"
-                                   min="0" max="24" step="0.5" value="4">
-                        </label>
+        Acompanhe sua evolução operacional.
 
-                        <label>
-                            Quinta-feira
-                            <input type="number" id="thursday"
-                                   min="0" max="24" step="0.5" value="4">
-                        </label>
+        Nesta versão, os resultados são armazenados
+        localmente neste navegador e ainda não
+        são separados por conta de usuário.
 
-                        <label>
-                            Sexta-feira
-                            <input type="number" id="friday"
-                                   min="0" max="24" step="0.5" value="4">
-                        </label>
+    </p>
 
-                        <label>
-                            Sábado
-                            <input type="number" id="saturday"
-                                   min="0" max="24" step="0.5" value="4">
-                        </label>
+    <div id="stats"></div>
 
-                        <label>
-                            Domingo
-                            <input type="number" id="sunday"
-                                   min="0" max="24" step="0.5" value="3">
-                        </label>
+    <button class="btn secondary"
+            id="clearHistory">
 
-                    </div>
+        Limpar histórico
 
-                    <h3>Metodologia de estudo</h3>
+    </button>
 
-                    <label for="subjects-per-day">Disciplinas por dia</label>
-                    <input id="subjects-per-day"
-                           type="number" value="1" readonly>
+</section>
 
-                    <label for="jurisprudence-minutes">
-                        Jurisprudência diária (minutos)
-                    </label>
-
-                    <input id="jurisprudence-minutes"
-                           type="number" value="60" readonly>
-
-                    <label for="questions-minutes">
-                        Questões diárias (minutos)
-                    </label>
-
-                    <input id="questions-minutes"
-                           type="number" value="60" readonly>
-
-                    <label for="simulation-interval">
-                        Intervalo entre simulados (dias)
-                    </label>
-
-                    <input id="simulation-interval"
-                           type="number" min="1" value="20" required>
-
-                    <label for="reading-speed">
-                        Velocidade estimada de leitura (páginas/hora)
-                    </label>
-
-                    <input id="reading-speed"
-                           type="number" min="1" value="10" required>
-
-                    <label for="theory-percentage">
-                        Percentual do tempo restante para doutrina
-                    </label>
-
-                    <input id="theory-percentage"
-                           type="number" min="0" max="100" value="67">
-
-                    <label for="delta-juris-url">
-                        Endereço da plataforma Delta Juris
-                    </label>
-
-                    <input type="url"
-                           id="delta-juris-url"
-                           placeholder="https://...">
-
-                    <button type="submit" class="primary-button">
-                        Salvar configurações
-                    </button>
-
-                </form>
-
-            </article>
-
-        </section>
-
-        <footer class="main-footer">
-            <p>DELTA STUDY © 2026</p>
-            <small>Disciplina, estratégia e constância.</small>
-        </footer>
-
-    </main>
+</main>
 
 </div>
 
-<div id="notification" role="status" aria-live="polite"></div>
+<!-- DEPENDENCIAS E MODULOS -->
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+
+<script src="./supabase-config.js"></script>
+<script src="./auth.js?v=4.0.1"></script>
+
+<script src="./questoes.js?v=4.0.1"></script>
+<script src="./simulados.js?v=4.0.1"></script>
+
+<script src="./login.js?v=4.0.1"></script>
+<script src="./admin.js?v=4.0.1"></script>
 
 <script>
+
 (function(){
-    "use strict";
-    const status = () => document.getElementById("ds-gate-message");
-    document.getElementById("ds-retry-access")?.addEventListener("click",event=>{event.preventDefault();location.reload();});
-    const ready = () => document.documentElement.getAttribute("data-ds-access")==="ready";
-    const timer = setTimeout(function() {
-        if(!ready()) {
-            const el=status();
-            if(el && !el.dataset.kind) el.textContent="O carregamento está demorando. Clique em Tentar novamente ou volte ao login.";
-            else if(el && el.dataset.kind==="info") el.textContent="O carregamento está demorando. Clique em Tentar novamente ou volte ao login.";
-        }
-    }, 45000);
-    async function start() {
-        try {
-            if (window.DeltaAccess?.version !== "1.0.2" || typeof window.DeltaAccess.bootStudy !== "function")
-                throw new Error("Controlador de acesso incompatível ou não carregado.");
-            const opened=await window.DeltaAccess.bootStudy();
-            if(opened!==true && !ready() && status()?.dataset.kind!=="error" && status()?.dataset.kind!=="warning")
-                status().textContent="A sessão não foi liberada. Volte ao login ou tente novamente.";
-        } catch (error) {
-            console.error("Delta Study — inicialização do portal:",error.message);
-            const el=status(); if(el){el.textContent="Falha ao carregar o portal. Clique em Tentar novamente.";el.dataset.kind="error";}
-        } finally { clearTimeout(timer); }
+
+"use strict";
+
+/* CONFIGURACOES */
+
+const $ = id => document.getElementById(id);
+
+const STF = "https://jurisprudencia.stf.jus.br/";
+
+const STJ = "https://scon.stj.jus.br/SCON/";
+
+const libraryFiles = [
+
+    "./data/biblioteca/penal.json"
+
+];
+
+const paginas = [
+
+    "inicio",
+    "biblioteca",
+    "atualizacoes",
+    "banco-jurisprudencial",
+    "simulados",
+    "erros",
+    "desempenho"
+
+];
+
+const motor = window.DeltaQuestoes;
+
+const simulados = window.DeltaSimulados;
+
+/* TESES EDITORIAIS ORIGINAIS */
+
+const baseData = [
+
+{
+    id:"STJ-444",
+    title:"Súmula 444/STJ",
+    disc:"Direito Penal",
+    trib:"STJ",
+    type:"Súmula",
+    topic:"Dosimetria da pena",
+    thesis:"É vedada a utilização de inquéritos policiais e ações penais em curso para agravar a pena-base.",
+    example:"Investigação em andamento não autoriza aumento da pena-base.",
+    trap:"Inquérito em andamento não equivale a condenação definitiva."
+},
+
+{
+    id:"STJ-231",
+    title:"Súmula 231/STJ",
+    disc:"Direito Penal",
+    trib:"STJ",
+    type:"Súmula",
+    topic:"Atenuantes",
+    thesis:"A incidência da circunstância atenuante não pode conduzir à redução da pena abaixo do mínimo legal.",
+    example:"Pena-base no mínimo legal: a confissão não permite reduzir abaixo do mínimo na segunda fase.",
+    trap:"Não confundir atenuante com causa de diminuição da terceira fase."
+},
+
+{
+    id:"STJ-522",
+    title:"Súmula 522/STJ",
+    disc:"Direito Penal",
+    trib:"STJ",
+    type:"Súmula",
+    topic:"Falsa identidade",
+    thesis:"A conduta de atribuir-se falsa identidade perante autoridade policial é típica, ainda que em situação de alegada autodefesa.",
+    example:"Suspeito informa nome falso durante abordagem.",
+    trap:"O direito ao silêncio não autoriza fornecer identidade falsa."
+},
+
+{
+    id:"STF-SV11",
+    title:"Súmula Vinculante 11/STF",
+    disc:"Direito Processual Penal",
+    trib:"STF",
+    type:"Súmula",
+    topic:"Uso de algemas",
+    thesis:"Algemas somente são lícitas em caso de resistência, fundado receio de fuga ou perigo à integridade física própria ou alheia, com justificativa escrita da excepcionalidade.",
+    example:"Preso colaborativo, sem risco concreto, não deve ser algemado automaticamente.",
+    trap:"Prisão em flagrante, por si só, não justifica algemas."
+},
+
+{
+    id:"STF-SV14",
+    title:"Súmula Vinculante 14/STF",
+    disc:"Direito Processual Penal",
+    trib:"STF",
+    type:"Súmula",
+    topic:"Acesso do defensor ao inquérito",
+    thesis:"É direito do defensor acessar os elementos de prova já documentados em procedimento investigatório que digam respeito ao exercício do direito de defesa.",
+    example:"Defensor consulta depoimentos já juntados.",
+    trap:"Distinguir prova documentada de diligência em andamento."
+},
+
+{
+    id:"STF-145",
+    title:"Súmula 145/STF",
+    disc:"Direito Penal",
+    trib:"STF",
+    type:"Súmula",
+    topic:"Flagrante preparado",
+    thesis:"Não há crime quando a preparação do flagrante pela polícia torna impossível a sua consumação.",
+    example:"Policiais induzem o comportamento e controlam a situação de modo a impedir a consumação.",
+    trap:"Flagrante preparado não se confunde com flagrante esperado."
+},
+
+{
+    id:"STF-SV25",
+    title:"Súmula Vinculante 25/STF",
+    disc:"Direito Constitucional",
+    trib:"STF",
+    type:"Súmula",
+    topic:"Prisão civil",
+    thesis:"É ilícita a prisão civil de depositário infiel, qualquer que seja a modalidade do depósito.",
+    example:"Não se admite prisão civil por descumprimento de dever de depositário infiel.",
+    trap:"Não confundir com prisão civil por dívida alimentar."
+},
+
+{
+    id:"STF-SV13",
+    title:"Súmula Vinculante 13/STF",
+    disc:"Direito Administrativo",
+    trib:"STF",
+    type:"Súmula",
+    topic:"Nepotismo",
+    thesis:"A nomeação de parentes nas hipóteses descritas no enunciado viola a Constituição, inclusive por designações recíprocas.",
+    example:"Duas autoridades nomeiam parentes uma da outra para funções de confiança.",
+    trap:"O nepotismo cruzado também é abrangido; cargos políticos têm particularidades jurisprudenciais."
+},
+
+{
+    id:"STJ-672",
+    title:"Súmula 672/STJ",
+    disc:"Direito Administrativo",
+    trib:"STJ",
+    type:"Súmula",
+    topic:"Processo administrativo disciplinar",
+    thesis:"A alteração da capitulação legal da conduta do servidor, por si só, não enseja a nulidade do processo administrativo disciplinar.",
+    example:"Os fatos imputados permanecem os mesmos, mas a autoridade altera seu enquadramento legal.",
+    trap:"Mudança de capitulação não é automaticamente nulidade."
+},
+
+{
+    id:"STF-524",
+    title:"Súmula 524/STF",
+    disc:"Direito Processual Penal",
+    trib:"STF",
+    type:"Súmula",
+    topic:"Arquivamento do inquérito",
+    thesis:"Arquivado o inquérito a requerimento do Ministério Público, a ação penal não pode ser iniciada sem novas provas, conforme o enunciado.",
+    example:"Após arquivamento por insuficiência probatória, surge prova nova relevante.",
+    trap:"O fundamento do arquivamento e o regime atual do CPP exigem atenção."
+},
+
+{
+    id:"STJ-INV-SOC",
+    title:"Investigação social em concurso policial",
+    disc:"Direito Administrativo",
+    trib:"STJ",
+    type:"Jurisprudência",
+    topic:"Concurso público",
+    thesis:"A análise de condutas graves e reiteradas na investigação social exige fundamentação individualizada; a mera existência isolada de inquérito não autoriza exclusão automática.",
+    example:"Candidato é avaliado por histórico de condutas e pela motivação específica do ato administrativo.",
+    trap:"Evitar afirmar que toda investigação em curso elimina o candidato ou que nunca pode ser considerada."
+}
+
+].map(x=>({
+
+    ...x,
+
+    status:"pendente_verificacao"
+
+}));
+
+/* ESTADO DA PLATAFORMA */
+
+let data = [...baseData];
+
+let bibliotecaCarregada = false;
+
+let bibliotecaPromise = null;
+
+let inicializacao = null;
+
+let paginaAtual = "inicio";
+
+let feedLimit = 20;
+
+let feedLoaded = false;
+
+let feedPromise = null;
+
+let feedData = {
+
+    updated_at:null,
+
+    items:[],
+
+    errors:[],
+
+    stats:{}
+
+};
+
+/* FUNCOES AUXILIARES */
+
+function esc(s){
+
+    return String(s??"").replace(
+
+        /[&<>"']/g,
+
+        c=>({
+
+            "&":"&amp;",
+
+            "<":"&lt;",
+
+            ">":"&gt;",
+
+            '"':"&quot;",
+
+            "'":"&#39;"
+
+        }[c])
+
+    );
+
+}
+
+function normalize(s){
+
+    return String(s??"")
+
+        .normalize("NFD")
+
+        .replace(/[\u0300-\u036f]/g,"")
+
+        .toLowerCase()
+
+        .trim();
+
+}
+
+function autorizado(){
+
+    return document.body.classList.contains(
+
+        "dj-approved"
+
+    );
+
+}
+
+function get(k){
+
+    try{
+
+        const v = JSON.parse(
+
+            localStorage.getItem(k)||"[]"
+
+        );
+
+        return Array.isArray(v)?v:[];
+
+    }catch{
+
+        return [];
+
     }
-    if(document.readyState==="loading") document.addEventListener("DOMContentLoaded",start,{once:true});
-    else start();
+
+}
+
+function save(k,v){
+
+    try{
+
+        localStorage.setItem(
+
+            k,
+
+            JSON.stringify(v)
+
+        );
+
+        return true;
+
+    }catch(e){
+
+        console.error(e);
+
+        alert("Não foi possível salvar o progresso.");
+
+        return false;
+
+    }
+
+}
+
+function officialHost(u){
+
+    try{
+
+        const url = new URL(u);
+
+        const h = url.hostname.toLowerCase();
+
+        return ["https:","http:"].includes(url.protocol)
+
+            && !url.username
+
+            && !url.password
+
+            && (
+
+                h==="stf.jus.br" ||
+
+                h.endsWith(".stf.jus.br") ||
+
+                h==="stj.jus.br" ||
+
+                h.endsWith(".stj.jus.br")
+
+            );
+
+    }catch{
+
+        return false;
+
+    }
+
+}
+
+function sourceLink(x){
+
+    return officialHost(x.source)
+
+        ? x.source
+
+        : x.trib==="STF"?STF:STJ;
+
+}
+
+function field(label,value){
+
+    return value
+
+        ? `<p><strong>${esc(label)}:</strong> ${esc(value)}</p>`
+
+        : "";
+
+}
+
+function fillSelect(id,values){
+
+    const el = $(id);
+
+    if(!el)return;
+
+    const previous = el.value;
+
+    const first = el.options[0];
+
+    el.replaceChildren(first);
+
+    [...new Set(values)]
+
+        .filter(v=>typeof v==="string"&&v.trim())
+
+        .sort((a,b)=>a.localeCompare(b,"pt-BR"))
+
+        .forEach(v=>el.add(new Option(v,v)));
+
+    if([...el.options].some(o=>o.value===previous)){
+
+        el.value=previous;
+
+    }
+
+}
+
+/* BIBLIOTECA JURIDICA */
+
+function validThesis(x){
+
+    return x
+
+        && typeof x.id==="string"
+
+        && /^[A-Za-z0-9_-]+$/.test(x.id)
+
+        && typeof x.title==="string"
+
+        && typeof x.disc==="string"
+
+        && typeof x.thesis==="string";
+
+}
+
+async function loadLibrary(){
+
+    if(bibliotecaPromise)return bibliotecaPromise;
+
+    bibliotecaPromise=(async()=>{
+
+        const merged=new Map(
+
+            baseData.map(x=>[x.id,x])
+
+        );
+
+        const failures=[];
+
+        let invalid=0;
+
+        let loadedFiles=0;
+
+        const results=await Promise.allSettled(
+
+            libraryFiles.map(async path=>{
+
+                const response=await fetch(
+
+                    path+"?cache="+Date.now(),
+
+                    {cache:"no-store"}
+
+                );
+
+                if(!response.ok){
+
+                    throw Error("HTTP "+response.status);
+
+                }
+
+                const payload=await response.json();
+
+                if(!Array.isArray(payload)){
+
+                    throw Error("Formato inválido");
+
+                }
+
+                return payload;
+
+            })
+
+        );
+
+        results.forEach((result,i)=>{
+
+            if(result.status==="rejected"){
+
+                failures.push(libraryFiles[i]);
+
+                console.warn(result.reason);
+
+                return;
+
+            }
+
+            loadedFiles++;
+
+            result.value.forEach(x=>{
+
+                if(!validThesis(x)){
+
+                    invalid++;
+
+                    return;
+
+                }
+
+                const previous=merged.get(x.id)||{};
+
+                merged.set(x.id,{
+
+                    ...previous,
+
+                    ...x
+
+                });
+
+            });
+
+        });
+
+        data=[...merged.values()];
+
+        bibliotecaCarregada=true;
+
+        fillSelect(
+
+            "filterDisc",
+
+            data.map(x=>x.disc)
+
+        );
+
+        fillSelect(
+
+            "filterType",
+
+            data.map(x=>x.type)
+
+        );
+
+        $("libraryStatus").textContent=
+
+            data.length+" teses cadastradas • "+
+
+            loadedFiles+" arquivo(s) carregado(s)."+
+
+            (failures.length
+
+                ?" Falha: "+failures.join(", ")+"."
+
+                :"")+
+
+            (invalid
+
+                ?" "+invalid+" registro(s) inválido(s)."
+
+                :"");
+
+        if(autorizado()){
+
+            renderLibrary();
+
+            refresh();
+
+        }
+
+        return true;
+
+    })();
+
+    try{
+
+        return await bibliotecaPromise;
+
+    }finally{
+
+        bibliotecaPromise=null;
+
+    }
+
+}
+
+function renderLibrary(){
+
+    if(!autorizado())return;
+
+    const s=normalize($("search").value);
+
+    const d=$("filterDisc").value;
+
+    const t=$("filterTrib").value;
+
+    const y=$("filterType").value;
+
+    const review=$("filterReview").value;
+
+    const rev=get("dj_review");
+
+    const arr=data.filter(x=>
+
+        (!d||x.disc===d)&&
+
+        (!t||x.trib===t)&&
+
+        (!y||x.type===y)&&
+
+        (!s||normalize([
+
+            x.title,
+
+            x.topic,
+
+            x.subtopic,
+
+            x.thesis,
+
+            x.fundamento,
+
+            x.example,
+
+            x.trap,
+
+            x.exceptions
+
+        ].join(" ")).includes(s))&&
+
+        (!review||
+
+            (review==="reviewed"
+
+                ?rev.includes(x.id)
+
+                :!rev.includes(x.id)))
+
+    );
+
+    $("libraryCount").textContent=
+
+        arr.length+" tese(s) encontrada(s).";
+
+    $("library").innerHTML=arr.length
+
+        ?arr.map(x=>`
+
+            <article class="item">
+
+                <span class="tag">
+
+                    ${esc(x.trib)}
+
+                </span>
+
+                <span class="tag">
+
+                    ${esc(x.disc)}
+
+                </span>
+
+                <span class="tag">
+
+                    ${esc(x.type)}
+
+                </span>
+
+                ${x.status==="verificado"||
+
+                  x.status==="validada"
+
+                    ?'<span class="tag fresh">Verificado</span>'
+
+                    :'<span class="tag pending">Pendente de verificação</span>'}
+
+                <h3>
+
+                    ${esc(x.title)}
+
+                    — ${esc(x.topic)}
+
+                </h3>
+
+                ${field("Órgão julgador",x.orgao)}
+
+                ${field("Subtema",x.subtopic)}
+
+                ${field("Tese",x.thesis)}
+
+                ${field("Fundamentação",x.fundamento)}
+
+                ${field("Exemplo prático",x.example)}
+
+                ${field("Exceções e observações",x.exceptions)}
+
+                ${field("Pegadinha de prova",x.trap)}
+
+                <p class="links small">
+
+                    <a href="${esc(sourceLink(x))}"
+
+                       target="_blank"
+
+                       rel="noopener noreferrer">
+
+                        Consultar portal oficial ↗
+
+                    </a>
+
+                </p>
+
+                <button
+
+                    class="btn ${rev.includes(x.id)
+
+                        ?"secondary"
+
+                        :""}"
+
+                    data-review="${esc(x.id)}">
+
+                    ${rev.includes(x.id)
+
+                        ?"✓ Revisado"
+
+                        :"Marcar revisado"}
+
+                </button>
+
+            </article>
+
+        `).join("")
+
+        :'<div class="empty">Nenhum conteúdo encontrado.</div>';
+
+    $("library").querySelectorAll("[data-review]")
+
+        .forEach(btn=>{
+
+            btn.addEventListener("click",()=>{
+
+                toggleReview(btn.dataset.review);
+
+            });
+
+        });
+
+}
+
+function toggleReview(id){
+
+    if(!autorizado())return;
+
+    const r=get("dj_review");
+
+    if(save(
+
+        "dj_review",
+
+        r.includes(id)
+
+            ?r.filter(x=>x!==id)
+
+            :[...r,id]
+
+    )){
+
+        renderLibrary();
+
+        refresh();
+
+    }
+
+}
+
+/* INDICADORES */
+
+function refresh(){
+
+    if(!autorizado())return;
+
+    $("nTeses").textContent=data.length;
+
+    const reviewed=new Set(get("dj_review"));
+
+    $("nReview").textContent=
+
+        data.filter(x=>reviewed.has(x.id)).length;
+
+    if(simulados?.pronto()){
+
+        simulados.atualizarIndicadores();
+
+    }
+
+    if(!motor)return;
+
+    const r=motor.resumo();
+
+    $("bankTotal").textContent=r.total;
+
+    $("bankValidated").textContent=r.validadas;
+
+    $("bankPending").textContent=r.pendentes;
+
+    $("bankProgress").value=
+
+        Math.min(1100,r.validadas);
+
+    $("bankStatus").textContent=
+
+        r.carregado
+
+            ?r.validadas+" de 1.100 questões validadas."+
+
+                (r.erros.length
+
+                    ?" "+r.erros.length+" aviso(s) de carregamento."
+
+                    :"")
+
+            :"Banco ainda não carregado.";
+
+}
+
+/* FRASES MOTIVACIONAIS */
+
+const motivationalQuotes=[
+
+    "A disciplina de hoje constrói a conquista de amanhã.",
+
+    "O distintivo começa a ser conquistado muito antes da posse.",
+
+    "Enquanto muitos desistem, você continua.",
+
+    "Não espere motivação. Construa disciplina.",
+
+    "Cada questão resolvida é um passo em direção à aprovação.",
+
+    "O cansaço é temporário. O propósito permanece.",
+
+    "A missão não termina quando fica difícil.",
+
+    "Não negocie com seus objetivos.",
+
+    "A constância transforma esforço em conquista.",
+
+    "A preparação é diária. A conquista é consequência.",
+
+    "Seu futuro exige a disciplina do presente."
+
+];
+
+let quoteIndex=Math.floor(
+
+    Math.random()*motivationalQuotes.length
+
+);
+
+function rotateQuote(){
+
+    $("motivationalQuote").textContent=
+
+        motivationalQuotes[quoteIndex];
+
+    quoteIndex=(quoteIndex+1)%
+
+        motivationalQuotes.length;
+
+}
+
+rotateQuote();
+
+setInterval(rotateQuote,20000);
+
+/* RADAR DE JURISPRUDENCIAS */
+
+function dateOf(x){
+
+    const raw=x.published||
+
+        x.date||
+
+        x.published_at||
+
+        "";
+
+    if(!raw)return null;
+
+    const d=new Date(raw);
+
+    return Number.isNaN(d.getTime())?null:d;
+
+}
+
+function recent(x,days){
+
+    const d=dateOf(x);
+
+    if(!d)return false;
+
+    const age=Date.now()-d.getTime();
+
+    return age>=0&&age<=days*86400000;
+
+}
+
+function sourceOf(x){
+
+    return String(
+
+        x.source||
+
+        x.tribunal||
+
+        "Fonte não informada"
+
+    );
+
+}
+
+function discOf(x){
+
+    const v=x.discipline||
+
+        x.disc||
+
+        x.subject||
+
+        x.category||
+
+        x.area||
+
+        "";
+
+    return Array.isArray(v)
+
+        ?v.join(", ")
+
+        :String(v);
+
+}
+
+function textOf(x){
+
+    return normalize([
+
+        x.title,
+
+        x.source,
+
+        x.summary,
+
+        x.description,
+
+        discOf(x)
+
+    ].filter(Boolean).join(" "));
+
+}
+
+function dateLabel(x){
+
+    const d=dateOf(x);
+
+    return d
+
+        ?d.toLocaleDateString("pt-BR")
+
+        :"Data não informada";
+
+}
+
+function collectionDate(){
+
+    const d=new Date(feedData.updated_at||"");
+
+    return Number.isNaN(d.getTime())
+
+        ?"Não informada"
+
+        :d.toLocaleString("pt-BR");
+
+}
+
+function updateHome(){
+
+    if(!autorizado())return;
+
+    const items=feedData.items;
+
+    $("homeTotal").textContent=
+
+        feedLoaded?items.length:"—";
+
+    $("homeWeek").textContent=
+
+        feedLoaded
+
+            ?items.filter(x=>recent(x,7)).length
+
+            :"—";
+
+    $("homeErrors").textContent=
+
+        feedLoaded?feedData.errors.length:"—";
+
+    $("homeFeedStatus").textContent=
+
+        feedLoaded
+
+            ?"Última coleta: "+collectionDate()
+
+            :"Base de publicações indisponível.";
+
+    const top=items.slice().sort((a,b)=>
+
+        (dateOf(b)?.getTime()||0)-
+
+        (dateOf(a)?.getTime()||0)
+
+    ).slice(0,3);
+
+    $("homeRecent").innerHTML=
+
+        feedLoaded
+
+            ?top.map(x=>`
+
+                <div class="item">
+
+                    <span class="tag">
+
+                        ${esc(sourceOf(x))}
+
+                    </span>
+
+                    <span class="small muted">
+
+                        ${esc(dateLabel(x))}
+
+                    </span>
+
+                    <p>
+
+                        <strong>
+
+                            ${esc(x.title||"Publicação sem título")}
+
+                        </strong>
+
+                    </p>
+
+                    <p class="links">
+
+                        <a href="${esc(x.url)}"
+
+                           target="_blank"
+
+                           rel="noopener noreferrer">
+
+                            Consultar fonte original ↗
+
+                        </a>
+
+                    </p>
+
+                </div>
+
+            `).join("")||
+
+            "Nenhuma publicação disponível."
+
+            :"Aguardando coleta.";
+
+}
+
+async function loadFeeds(){
+
+    if(!autorizado())return false;
+
+    if(feedPromise)return feedPromise;
+
+    feedPromise=(async()=>{
+
+        $("feedStatus").textContent=
+
+            "Consultando base de publicações...";
+
+        try{
+
+            const response=await fetch(
+
+                "./data/updates.json?cache="+Date.now(),
+
+                {cache:"no-store"}
+
+            );
+
+            if(!response.ok){
+
+                throw Error("HTTP "+response.status);
+
+            }
+
+            const payload=await response.json();
+
+            if(!Array.isArray(payload.items)){
+
+                throw Error("Formato inesperado");
+
+            }
+
+            feedData={
+
+                updated_at:payload.updated_at||null,
+
+                items:payload.items.filter(
+
+                    x=>x&&officialHost(x.url)
+
+                ),
+
+                errors:Array.isArray(payload.errors)
+
+                    ?payload.errors.filter(x=>
+
+                        x&&
+
+                        !String(x.source||"")
+
+                            .toLowerCase()
+
+                            .includes("dizer")
+
+                    )
+
+                    :[],
+
+                stats:payload.stats||{}
+
+            };
+
+            feedLoaded=true;
+
+            feedLimit=20;
+
+            fillSelect(
+
+                "feedSource",
+
+                feedData.items.map(sourceOf)
+
+            );
+
+            fillSelect(
+
+                "feedDisc",
+
+                feedData.items.map(discOf)
+
+            );
+
+            if(autorizado()){
+
+                renderFeeds();
+
+                updateHome();
+
+            }
+
+            return true;
+
+        }catch(e){
+
+            feedLoaded=false;
+
+            $("feedStatus").textContent=
+
+                "Não foi possível consultar a base.";
+
+            $("feedItems").textContent=
+
+                "Falha ao carregar data/updates.json: "+
+
+                e.message;
+
+            $("feedDate").textContent="—";
+
+            $("feedCount").textContent="—";
+
+            $("feedWeek").textContent="—";
+
+            $("feedResultCount").textContent="";
+
+            $("feedMore").hidden=true;
+
+            updateHome();
+
+            return false;
+
+        }
+
+    })();
+
+    try{
+
+        return await feedPromise;
+
+    }finally{
+
+        feedPromise=null;
+
+    }
+
+}
+
+function renderFeeds(){
+
+    if(!feedLoaded||!autorizado())return;
+
+    const items=feedData.items;
+
+    $("feedDate").textContent=collectionDate();
+
+    $("feedCount").textContent=items.length;
+
+    $("feedWeek").textContent=
+
+        items.filter(x=>recent(x,7)).length;
+
+    const errors=feedData.errors;
+
+    $("feedStatus").textContent=
+
+        errors.length
+
+            ?"Coleta com "+errors.length+
+
+                " fonte(s) com falha: "+
+
+                [...new Set(errors.map(
+
+                    x=>x.source||"Fonte desconhecida"
+
+                ))].join(", ")+"."
+
+            :"Nenhum erro de fonte registrado na última coleta.";
+
+    const source=$("feedSource").value;
+
+    const disc=$("feedDisc").value;
+
+    const q=normalize($("feedSearch").value);
+
+    const period=Number($("feedPeriod").value);
+
+    const sort=$("feedSort").value;
+
+    const arr=items.filter(x=>
+
+        (!source||sourceOf(x)===source)&&
+
+        (!disc||discOf(x)===disc)&&
+
+        (!q||textOf(x).includes(q))&&
+
+        (!period||recent(x,period))
+
+    );
+
+    arr.sort((a,b)=>{
+
+        if(sort==="title"){
+
+            return String(a.title||"")
+
+                .localeCompare(
+
+                    String(b.title||""),
+
+                    "pt-BR"
+
+                );
+
+        }
+
+        const da=dateOf(a);
+
+        const db=dateOf(b);
+
+        if(!da&&!db)return 0;
+
+        if(!da)return 1;
+
+        if(!db)return -1;
+
+        return (sort==="oldest"?1:-1)*
+
+            (da.getTime()-db.getTime());
+
+    });
+
+    $("feedResultCount").textContent=
+
+        arr.length+" publicação(ões) encontrada(s).";
+
+    $("feedItems").innerHTML=arr.length
+
+        ?arr.slice(0,feedLimit).map(x=>`
+
+            <article class="item feeditem">
+
+                <div class="feedmeta">
+
+                    <span class="tag">
+
+                        ${esc(sourceOf(x))}
+
+                    </span>
+
+                    ${discOf(x)
+
+                        ?`<span class="pill">
+
+                            ${esc(discOf(x))}
+
+                          </span>`
+
+                        :""}
+
+                    ${recent(x,7)
+
+                        ?'<span class="tag fresh">Últimos 7 dias</span>'
+
+                        :""}
+
+                    <span class="small muted">
+
+                        ${esc(dateLabel(x))}
+
+                    </span>
+
+                </div>
+
+                <h3>
+
+                    ${esc(x.title||"Publicação sem título")}
+
+                </h3>
+
+                <p class="feed-actions">
+
+                    <a href="${esc(x.url)}"
+
+                       target="_blank"
+
+                       rel="noopener noreferrer">
+
+                        Ler na fonte original ↗
+
+                    </a>
+
+                </p>
+
+                <p class="small muted">
+
+                    Registro de publicação.
+
+                    Conteúdo ainda não validado
+
+                    para simulados.
+
+                </p>
+
+            </article>
+
+        `).join("")
+
+        :'<div class="empty">Nenhuma publicação encontrada.</div>';
+
+    $("feedMore").hidden=
+
+        arr.length<=feedLimit;
+
+}
+
+/* BANCO JURISPRUDENCIAL — Acórdãos STJ, Informativos STF e Súmulas STJ */
+const bancoJuris = (()=>{
+const $=id=>document.getElementById("bj-"+id);
+const directory="./data/jurisprudencia/";
+const stfPath="./data/informativos-stf.json";
+const sumPath="./data/sumulas-stj.json";
+const PAGE_SIZE=25;
+const format=n=>Number(n).toLocaleString("pt-BR");
+const fold=s=>String(s??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
+const date=s=>/^\d{4}-\d{2}-\d{2}$/.test(s??"")?s.split("-").reverse().join("/"):"Não informada";
+function el(tag,value,cls){const n=document.createElement(tag);if(value!=null)n.textContent=value;if(cls)n.className=cls;return n;}
+function safeLink(url,name){
+ try{
+  const u=new URL(url);
+  if(u.protocol==="https:"&&["stj.jus.br","stf.jus.br","tst.jus.br","tse.jus.br","tcu.gov.br"].some(domain=>u.hostname===domain||u.hostname.endsWith("."+domain))){
+   const a=el("a",name);a.href=u.href;a.target="_blank";a.rel="noopener noreferrer";return a;
+  }
+ }catch(e){}
+ return null;
+}
+function setOptions(node,options){
+ node.replaceChildren();
+ for(const [v,t] of options){const o=el("option",t);o.value=v;node.append(o);}
+}
+async function getJSON(path){
+ const res=await fetch(path,{cache:"no-cache"});
+ if(!res.ok)throw Error("HTTP "+res.status);
+ return res.json();
+}
+function validSTJ(data){
+ if(data?.schema_version!==1||!Array.isArray(data.disciplinas)||!Number.isInteger(data.total)||
+    data.disciplinas.some(d=>!d.nome||!Number.isInteger(d.total)||!/^materia-[a-z0-9_]+\.json$/.test(d.arquivo)) ||
+    data.disciplinas.reduce((n,d)=>n+d.total,0)!==data.total)
+  throw Error("Índice STJ incompatível");
+ return data;
+}
+function validSTF(data){
+ if(data?.schema_version!==1||data.tipo!=="informativos_stf"||
+    !Array.isArray(data.registros)||data.total!==data.registros.length||
+    new Set(data.registros.map(r=>r?.id)).size!==data.total||
+    data.registros.some(r=>!r?.id||r.tribunal!=="STF"||r.tipo!=="informativo"||
+      !Number.isInteger(r.informativo)||r.informativo<=0||!r.disciplinas||
+      Object.keys(r.disciplinas).length===0||Object.values(r.disciplinas).some(a=>!Array.isArray(a))))
+  throw Error("Índice de informativos STF incompatível");
+ return data;
+}
+function validSum(data){
+ const states=["sem_marcacao","alterada","cancelada","revogada"];
+ if(data?.schema_version!==1||data.tipo!=="sumulas"||data.tribunal!=="STJ"||
+    !Array.isArray(data.registros)||data.total!==data.registros.length||
+    new Set(data.registros.map(r=>r?.id)).size!==data.total||
+    new Set(data.registros.map(r=>r?.numero)).size!==data.total||
+    data.registros.some(r=>!r?.id||r.tribunal!=="STJ"||r.tipo!=="sumula"||
+     !Number.isInteger(r.numero)||r.numero<=0||!r.enunciado||!states.includes(r.situacao)||
+     !r.disciplinas||!Object.keys(r.disciplinas).length||Object.values(r.disciplinas).some(a=>!Array.isArray(a))))
+  throw Error("Índice de súmulas STJ incompatível");
+ return data;
+}
+let stj=null,stf=null,sum=null,subjects=[],rows=[],visible=[],page=0,seq=0,loaded=false,loading=false;
+let baseWarnings=[],subjectWarnings=[],searchCache=new WeakMap();
+const shortcuts=[...document.querySelectorAll("#banco-jurisprudencial [data-bj-disc]")];
+const aliases={penal:["direito penal","penal"],processo:["direito processual penal","processo penal"],
+ constitucional:["direito constitucional","constitucional"],administrativo:["direito administrativo","administrativo"]};
+const tribunal=()=> $("tribunal").value;
+const contentType=()=> $("type").value;
+const sumSituation=()=> $("sumSituation").value;
+function isSum(r){return r.tribunal==="STJ"&&r.tipo==="sumula";}
+const historical=r=>r.situacao==="cancelada"||r.situacao==="revogada";
+function sumAllowed(r){
+ const s=sumSituation();
+ return s==="todas"|| (s==="estudo"?!historical(r):r.situacao===s);
+}
+function includeSTJ(t=tribunal(),k=contentType()){return t!=="STF"&&(!k||k==="acordao");}
+function includeSTF(t=tribunal(),k=contentType()){return t!=="STJ"&&(!k||k==="informativo");}
+function includeSum(t=tribunal(),k=contentType()){return t!=="STF"&&(!k||k==="sumula");}
+function availableTotal(d){
+ return (includeSTJ()?(d.stj?.total||0):0)+(includeSTF()?d.stf.length:0)+
+ (includeSum()?d.sum.filter(sumAllowed).length:0);
+}
+function fillTypes(previous=contentType()){
+ const t=tribunal(),options=[["","Todos os tipos"]];
+ if(stj&&t!=="STF")options.push(["acordao","Acórdãos"]);
+ if(stf&&t!=="STJ")options.push(["informativo","Informativos"]);
+ if(sum&&t!=="STF")options.push(["sumula","Súmulas"]);
+ setOptions($("type"),options);
+ if(options.some(([v])=>v===previous))$("type").value=previous;
+ $("type").disabled=!loaded;
+ $("sumSituation").disabled=!loaded||!sum||!includeSum();
+ $("sumShortcut").disabled=!loaded||!sum;
+}
+function selectedSubject(){return subjects.find(d=>d.id===$("discipline").value);}
+function subjectFor(btn){return subjects.find(d=>aliases[btn.dataset.bjDisc]?.includes(fold(d.nome)));}
+function updateShortcuts(){
+ for(const btn of shortcuts){
+  const d=subjectFor(btn),total=d?availableTotal(d):0;
+  btn.disabled=!total||$("discipline").disabled;
+  btn.setAttribute("aria-pressed",String(!!d&&d.id===$("discipline").value));
+  btn.querySelector("small").textContent=total?format(total)+" registros":"Sem dados";
+ }
+}
+function warning(){
+ const text=[...baseWarnings,...subjectWarnings].join(" ");
+ const node=$("fail");node.textContent=text;node.hidden=!text;
+}
+function buildSubjects(){
+ const map=new Map();
+ const ensure=name=>{
+  const id=fold(name);
+  if(!map.has(id))map.set(id,{id,nome:name,stj:null,stf:[],sum:[]});
+  return map.get(id);
+ };
+ for(const d of stj?.disciplinas||[])ensure(d.nome).stj=d;
+ for(const r of stf?.registros||[]){
+  const seen=new Set();
+  for(const name of Object.keys(r.disciplinas)){
+   const d=ensure(name);
+   if(!seen.has(d.id)){d.stf.push(r);seen.add(d.id);}
+  }
+ }
+ for(const r of sum?.registros||[]){
+  const seen=new Set();
+  for(const name of Object.keys(r.disciplinas)){
+   const d=ensure(name);
+   if(!seen.has(d.id)){d.sum.push(r);seen.add(d.id);}
+  }
+ }
+ subjects=[...map.values()].sort((a,b)=>a.nome.localeCompare(b.nome,"pt-BR"));
+}
+function fillSubjects(previous){
+ const items=subjects.filter(d=>availableTotal(d)>0);
+ setOptions($("discipline"),items.length?items.map(d=>[d.id,d.nome+" ("+format(availableTotal(d))+")"]):[["","Nenhuma matéria disponível"]]);
+ if(items.some(d=>d.id===previous))$("discipline").value=previous;
+ $("discipline").disabled=!items.length;updateShortcuts();
+}
+function disableFilters(){
+ for(const id of ["topic","query","status","reset","prev","next"])$(id).disabled=true;
+}
+function clearResults(label){
+ rows=[];visible=[];page=0;searchCache=new WeakMap();
+ $("results").replaceChildren();$("resultCount").textContent=label;$("page").textContent="";
+ disableFilters();
+}
+function isSTF(r){return r.tribunal==="STF"&&r.tipo==="informativo";}
+function topicsFor(r,d){
+ if(!isSTF(r)&&!isSum(r))return r.assunto?[r.assunto]:[];
+ const name=Object.keys(r.disciplinas).find(n=>fold(n)===d?.id);
+ return name?r.disciplinas[name]:[];
+}
+function card(r){
+ const d=selectedSubject(),informativo=isSTF(r),sumula=isSum(r);
+ const item=el("article",null,"bj-record"),tags=el("div",null,"bj-row");
+ tags.append(el("span",r.tribunal||"STJ","bj-chip"));
+ tags.append(el("span",sumula?"Súmula nº "+r.numero:informativo?"Informativo nº "+r.informativo:"Acórdão","bj-chip"));
+ const topics=topicsFor(r,d);
+ if(topics.length)tags.append(el("span",topics[0],"bj-chip"));
+ tags.append(el("span",r.status==="verificado"?"Revisado":"Revisão pendente",r.status==="verificado"?"bj-chip bj-checked":"bj-chip bj-pending"));
+ if(informativo)tags.append(el("span","Julgamento: "+(r.situacao_julgamento||"Não informado"),r.situacao_julgamento==="Suspenso"?"bj-chip bj-pending":"bj-chip"));
+ if(sumula){
+  tags.append(el("span",r.situacao_label||r.situacao,historical(r)?"bj-chip bj-historical":"bj-chip bj-pending"));
+  item.append(tags,el("h3",r.titulo||"Súmula "+r.numero+" do STJ"));
+  if(historical(r))item.append(el("p","Registro histórico: não utilizar como enunciado vigente.","notice bj-historical"));
+  item.append(el("p",r.enunciado,"bj-source-text"));
+  if(r.referencia_publicacao)item.append(el("div",r.referencia_publicacao,"bj-meta"));
+  if(r.nota_oficial){
+   const details=el("details",null,"bj-details");
+   details.append(el("summary","Notas oficiais da súmula"),el("p",r.nota_oficial,"bj-source-text"));
+   item.append(details);
+  }
+  const links=el("div",null,"bj-actions");
+  for(const a of [safeLink(r.fonte?.url,"Consultar súmula no STJ"),safeLink(r.fonte?.pdf_enunciados,"PDF oficial de verbetes"),safeLink(r.fonte?.pdf_classificacao,"Classificação oficial por matéria")])if(a)links.append(a);
+  item.append(links);return item;
+ }
+ item.append(tags,el("h3",r.titulo||r.processo));
+ item.append(el("div",(r.processo||"")+" · "+(r.orgao_julgador||"Órgão não informado"),"bj-meta"));
+ item.append(el("div","Relatoria: "+(r.relator||"Não informada")+" · Julgamento: "+date(r.data_julgamento)+(informativo?"":" · Publicação: "+date(r.data_publicacao)),"bj-meta"));
+ if(informativo){
+  if(topics.length>1)item.append(el("div","Assuntos: "+topics.join("; "),"bj-meta"));
+  const branches=Object.keys(r.disciplinas);
+  if(branches.length>1)item.append(el("div","Matérias relacionadas: "+branches.join("; "),"bj-meta"));
+  if(r.tema_rg)item.append(el("div","Tema de repercussão geral informado: "+r.tema_rg,"bj-meta"));
+  if(r.situacao_julgamento==="Suspenso"){
+   item.append(el("p","Julgamento registrado como suspenso na edição original. Consulte a situação atual na fonte oficial.","notice"));
+  }else if(r.tese_informativo||r.resumo_informativo||r.legislacao){
+   const details=el("details",null,"bj-details");
+   details.append(el("summary","Ler conteúdo do Informativo STF"));
+   details.append(el("p","Texto publicado no informativo. Vigência e eventual superação não verificadas.","small muted"));
+   if(r.tese_informativo){details.append(el("h4","Tese registrada no informativo"));details.append(el("p",r.tese_informativo,"bj-source-text"));}
+   if(r.resumo_informativo){details.append(el("h4","Resumo publicado"));details.append(el("p",r.resumo_informativo,"bj-source-text"));}
+   if(r.legislacao){details.append(el("h4","Legislação indicada na fonte"));details.append(el("p",r.legislacao,"bj-source-text"));}
+   item.append(details);
+  }
+ }else{
+  if(r.numero_registro)item.append(el("div","Registro "+(r.tribunal||"STJ")+": "+r.numero_registro,"bj-meta"));
+  if(r.status==="verificado"){
+   if(r.tese)item.append(el("p","Tese: "+r.tese));
+   if(r.resumo)item.append(el("p","Resumo: "+r.resumo));
+   if(r.exemplo)item.append(el("p","Exemplo: "+r.exemplo));
+  }
+  if(Array.isArray(r.assuntos_relacionados)&&r.assuntos_relacionados.length){
+   const related=r.assuntos_relacionados.map(x=>x.disciplina+" / "+x.assunto).join("; ");
+   item.append(el("div","Assuntos relacionados (automático): "+related,"muted"));
+  }
+ }
+ const links=el("div",null,"bj-actions");
+ const sourceLinks=informativo?[
+  safeLink("https://www.stf.jus.br/arquivo/informativo/documento/informativo"+r.informativo+".htm","Abrir Informativo STF nº "+r.informativo),
+  safeLink("https://jurisprudencia.stf.jus.br/pages/search","Pesquisar processo no STF")
+ ]:[
+  safeLink(r.inteiro_teor,"Consultar inteiro teor"),safeLink(r.consulta_oficial,"Pesquisar no tribunal"),
+  safeLink(r.fonte?.url,"Fonte do acórdão"),safeLink(r.fonte?.arquivo_json,"Arquivo oficial")
+ ];
+ for(const a of sourceLinks)if(a)links.append(a);
+ item.append(links);return item;
+}
+function textFor(r,d){
+ if(searchCache.has(r))return searchCache.get(r);
+ const related=(r.assuntos_relacionados||[]).map(x=>x.assunto+" "+x.disciplina).join(" ");
+ const text=fold([r.titulo,r.processo,r.numero_registro,r.relator,r.orgao_julgador,
+  ...topicsFor(r,d),related,r.tese,r.resumo,r.tese_informativo,r.resumo_informativo,r.legislacao,
+  r.informativo?"Informativo "+r.informativo:"",r.tema_rg?"Tema "+r.tema_rg:"",r.situacao_julgamento,
+  r.numero,r.enunciado,r.nota_oficial,r.referencia_publicacao,r.situacao_label,
+  ...(r.materias_oficiais||[])].join(" "));
+ searchCache.set(r,text);return text;
+}
+function updateTopics(){
+ const d=selectedSubject(),counts=new Map();
+ for(const r of rows){
+  const seen=new Set();
+  for(const value of topicsFor(r,d)){
+   const k=fold(value);if(!k||seen.has(k))continue;
+   seen.add(k);const old=counts.get(k);
+   counts.set(k,{label:old?.label||value,total:(old?.total||0)+1});
+  }
+ }
+ setOptions($("topic"),[["","Todos os assuntos"],...[...counts].sort((a,b)=>a[1].label.localeCompare(b[1].label,"pt-BR")).map(([k,v])=>[k,v.label+" ("+format(v.total)+")"])]);
+}
+function render(){
+ if(!autorizado())return;
+ const d=selectedSubject(),q=fold($("query").value),topic=$("topic").value,status=$("status").value;
+ visible=rows.filter(r=>(!topic||topicsFor(r,d).some(x=>fold(x)===topic))&&(!status||r.status===status)&&(!q||textFor(r,d).includes(q)));
+ const pages=Math.max(1,Math.ceil(visible.length/PAGE_SIZE));page=Math.min(page,pages-1);
+ const nSTF=visible.filter(isSTF).length,nSum=visible.filter(isSum).length;
+ $("resultCount").textContent=format(visible.length)+" resultado(s) · Acórdãos STJ: "+format(visible.length-nSTF-nSum)+" · Informativos STF: "+format(nSTF)+" · Súmulas STJ: "+format(nSum);
+ $("results").replaceChildren();
+ if(!visible.length)$("results").append(el("div","Nenhum julgado encontrado nesta seleção.","empty"));
+ else for(const r of visible.slice(page*PAGE_SIZE,(page+1)*PAGE_SIZE))$("results").append(card(r));
+ $("page").textContent="Página "+(page+1)+" de "+pages;
+ $("prev").disabled=page===0;$("next").disabled=page>=pages-1;
+}
+function dateSort(a,b){
+ const da=a.data_julgamento||a.data_publicacao||"",db=b.data_julgamento||b.data_publicacao||"";
+ return db.localeCompare(da)||String(b.id||b.processo).localeCompare(String(a.id||a.processo));
+}
+async function loadSubject({preserveSearch=false}={}){
+ if(!autorizado()||!loaded)return;
+ const token=++seq,d=selectedSubject(),t=tribunal();
+ clearResults("Carregando matéria...");subjectWarnings=[];warning();
+ setOptions($("topic"),[["","Todos os assuntos"]]);
+ if(!preserveSearch){$("query").value="";$("status").value="";}
+ updateShortcuts();
+ if(!d){$("resultCount").textContent="Selecione uma matéria.";return;}
+ const stfRows=includeSTF(t)?d.stf:[];
+ const sumRows=includeSum(t)?d.sum.filter(sumAllowed):[];
+ let stjRows=[];
+ if(includeSTJ(t)&&d.stj){
+  try{
+   const data=await getJSON(directory+d.stj.arquivo);
+   if(!Array.isArray(data)||data.length!==d.stj.total)throw Error("Conteúdo e índice divergentes");
+   stjRows=data;
+  }catch(e){
+   if(token!==seq||!autorizado())return;
+   subjectWarnings=["Não foi possível carregar os acórdãos STJ desta matéria. "+e.message];
+  }
+ }
+ if(token!==seq||!autorizado())return;
+ warning();
+ rows=[...stjRows,...stfRows,...sumRows].sort(contentType()==="sumula"?(a,b)=>b.numero-a.numero:dateSort);
+ if(subjectWarnings.length&&!rows.length){
+  $("resultCount").textContent="Não foi possível carregar a matéria.";return;
+ }
+ updateTopics();
+ for(const id of ["topic","query","status","reset"])$(id).disabled=false;
+ render();
+}
+function showMetrics(){
+ const countSTJ=stj?.total,countSTF=stf?.total,countSum=sum?.total;
+ $("total").textContent=stj||stf||sum?format((countSTJ||0)+(countSTF||0)+(countSum||0)):"—";
+ $("breakdown").textContent="Acórdãos STJ: "+(stj?format(countSTJ):"indisponível")+" · Informativos STF: "+(stf?format(countSTF):"indisponível")+" · Súmulas STJ: "+(sum?format(countSum)+" ("+format(sum.registros.filter(historical).length)+" históricas)":"indisponível");
+ $("subjects").textContent=stj||stf||sum?format(subjects.length):"—";
+ $("verified").textContent=stj||stf||sum?format((stj?.verificados||0)+(stf?.verificados||0)+(sum?.verificados||0)):"—";
+}
+async function init(force=false){
+ if(!autorizado()||loading||(!force&&loaded))return;
+ const token=++seq,previous=$("discipline").value,previousTribunal=tribunal(),previousType=contentType();
+ loading=true;loaded=false;stj=null;stf=null;sum=null;subjects=[];
+ $("reload").disabled=true;$("discipline").disabled=true;$("tribunal").disabled=true;
+ $("type").disabled=true;$("sumSituation").disabled=true;$("sumShortcut").disabled=true;
+ clearResults("Carregando banco...");baseWarnings=[];subjectWarnings=[];warning();showMetrics();
+ $("updated").textContent="Consultando índices de jurisprudência...";updateShortcuts();
+ try{
+  const result=await Promise.allSettled([getJSON(directory+"manifest.json").then(validSTJ),getJSON(stfPath).then(validSTF),getJSON(sumPath).then(validSum)]);
+  if(token!==seq||!autorizado())return;
+  if(result[0].status==="fulfilled"){stj=result[0].value;if(stj.falhas?.length)baseWarnings.push("Coleta STJ parcial: "+stj.falhas.length+" fonte(s) com falha.");}
+  else baseWarnings.push("Índice STJ indisponível: "+result[0].reason.message+".");
+  if(result[1].status==="fulfilled")stf=result[1].value;
+  else baseWarnings.push("Informativos STF indisponíveis: "+result[1].reason.message+".");
+  if(result[2].status==="fulfilled")sum=result[2].value;
+  else baseWarnings.push("Súmulas STJ indisponíveis: "+result[2].reason.message+".");
+  warning();
+  buildSubjects();showMetrics();
+  if(!stj&&!stf&&!sum){$("resultCount").textContent="Banco ainda não disponível."; $("updated").textContent="Nenhuma base carregada.";return;}
+  loaded=true;
+  const options=[["","Todos os tribunais"]];
+  if(stj||sum)options.push(["STJ","STJ"]);
+  if(stf)options.push(["STF","STF"]);
+  setOptions($("tribunal"),options);$("tribunal").disabled=false;
+  if(options.some(([v])=>v===previousTribunal))$("tribunal").value=previousTribunal;
+  fillTypes(previousType);fillSubjects(previous);
+  const labels=[];
+  if(stj){const d=new Date(stj.atualizado_em);labels.push("STJ: "+(Number.isNaN(d.getTime())?"data não informada":d.toLocaleString("pt-BR")));}
+  if(stf)labels.push("STF: até Informativo "+stf.ultimo_informativo);
+  if(sum)labels.push("Súmulas STJ: até nº "+sum.maior_numero+" (PDF de "+date(sum.data_arquivo_pdf)+")");
+  $("updated").textContent=labels.join(" · ");
+  loading=false;$("reload").disabled=false;
+  await loadSubject();
+ }catch(e){
+  if(token===seq&&autorizado()){
+   loaded=false;baseWarnings.push("Não foi possível preparar os índices. "+e.message);warning();
+   $("resultCount").textContent="Banco ainda não disponível.";
+  }
+ }finally{
+  if(token===seq&&autorizado()){loading=false;$("reload").disabled=false;}
+ }
+}
+function reset(){
+ ++seq;loaded=false;loading=false;stj=null;stf=null;sum=null;subjects=[];
+ $("discipline").disabled=true;$("tribunal").disabled=true;
+ setOptions($("discipline"),[["","Aguardando base"]]);setOptions($("tribunal"),[["","Todos os tribunais"]]);
+ setOptions($("topic"),[["","Todos os assuntos"]]);
+ setOptions($("type"),[["","Todos os tipos"]]);$("type").disabled=true;
+ $("sumSituation").value="estudo";$("sumSituation").disabled=true;$("sumShortcut").disabled=true;
+ $("query").value="";$("status").value="";
+ $("updated").textContent="Aguardando carregamento...";$("reload").disabled=false;
+ baseWarnings=[];subjectWarnings=[];warning();clearResults("Carregando banco...");showMetrics();updateShortcuts();
+}
+$("discipline").addEventListener("change",()=>loadSubject());
+$("tribunal").addEventListener("change",()=>{
+ const previous=$("discipline").value;fillTypes();fillSubjects(previous);
+ return loadSubject({preserveSearch:true});
+});
+for(const id of ["type","sumSituation"])$(id).addEventListener("change",()=>{
+ const previous=$("discipline").value;fillTypes();fillSubjects(previous);
+ return loadSubject({preserveSearch:true});
+});
+$("sumShortcut").addEventListener("click",()=>{
+ if(!sum||!autorizado())return;
+ $("tribunal").value="STJ";fillTypes("sumula");$("sumSituation").value="estudo";
+ fillSubjects($("discipline").value);$("discipline").scrollIntoView({block:"nearest",behavior:"smooth"});
+ return loadSubject();
+});
+for(const id of ["topic","status"])$(id).addEventListener("change",()=>{page=0;render();});
+$("query").addEventListener("input",()=>{page=0;render();});
+$("reset").addEventListener("click",()=>{
+ const previous=$("discipline").value;
+ $("tribunal").value="";$("sumSituation").value="estudo";fillTypes("");fillSubjects(previous);return loadSubject();
+});
+$("prev").addEventListener("click",()=>{page=Math.max(0,page-1);render();$("resultCount").scrollIntoView({block:"nearest"});});
+$("next").addEventListener("click",()=>{page++;render();$("resultCount").scrollIntoView({block:"nearest"});});
+$("reload").addEventListener("click",()=>init(true));
+for(const btn of shortcuts)btn.addEventListener("click",()=>{
+ const d=subjectFor(btn);if(!d||!autorizado())return;
+ if($("discipline").value!==d.id){$("discipline").value=d.id;loadSubject();}
+ $("discipline").scrollIntoView({block:"nearest",behavior:"smooth"});
+});
+return {open:()=>init(false),reset};
 })();
+
+/* NAVEGACAO */
+
+async function go(p){
+
+    if(!autorizado()||!paginas.includes(p)){
+
+        return false;
+
+    }
+
+    paginaAtual=p;
+
+    document.querySelectorAll("main > section")
+
+        .forEach(section=>{
+
+            section.hidden=section.id!==p;
+
+        });
+
+    document.querySelectorAll(".nav[data-page]")
+
+        .forEach(nav=>{
+
+            const ativo=nav.dataset.page===p;
+
+            nav.classList.toggle("active",ativo);
+
+            if(ativo){
+
+                nav.setAttribute("aria-current","page");
+
+            }else{
+
+                nav.removeAttribute("aria-current");
+
+            }
+
+        });
+
+    if(p==="biblioteca"){
+
+        if(!bibliotecaCarregada){
+
+            await loadLibrary();
+
+        }
+
+        renderLibrary();
+
+    }
+
+    if(p==="atualizacoes"){
+
+        if(!feedLoaded){
+
+            await loadFeeds();
+
+        }else{
+
+            renderFeeds();
+
+        }
+
+    }
+
+    if(p==="banco-jurisprudencial"){
+
+        bancoJuris.open();
+
+    }
+
+    if(p==="simulados"&&simulados){
+
+        await simulados.inicializar();
+
+        if(autorizado()){
+
+            simulados.atualizarDisponibilidade();
+
+        }
+
+    }
+
+    if(p==="erros"&&simulados){
+
+        await simulados.inicializar();
+
+        if(autorizado()){
+
+            simulados.renderErros();
+
+        }
+
+    }
+
+    if(p==="desempenho"&&simulados){
+
+        simulados.renderDesempenho();
+
+    }
+
+    refresh();
+
+    window.scrollTo(0,0);
+
+    return true;
+
+}
+
+window.go=go;
+
+/* EVENTOS DA INTERFACE */
+
+document.querySelectorAll(".nav[data-page]")
+
+    .forEach(btn=>{
+
+        btn.addEventListener("click",()=>{
+
+            go(btn.dataset.page);
+
+        });
+
+    });
+
+document.querySelectorAll("[data-go]")
+
+    .forEach(btn=>{
+
+        btn.addEventListener("click",()=>{
+
+            go(btn.dataset.go);
+
+        });
+
+    });
+
+document.querySelectorAll("[data-bank]")
+
+    .forEach(btn=>{
+
+        btn.addEventListener("click",()=>{
+
+            if(autorizado()&&simulados){
+
+                simulados.selecionarBanca(
+
+                    btn.dataset.bank
+
+                );
+
+            }
+
+        });
+
+    });
+
+["search","filterDisc","filterTrib",
+
+ "filterType","filterReview"]
+
+    .forEach(id=>{
+
+        $(id).addEventListener(
+
+            id==="search"?"input":"change",
+
+            renderLibrary
+
+        );
+
+    });
+
+["feedSearch","feedSource","feedDisc",
+
+ "feedPeriod","feedSort"]
+
+    .forEach(id=>{
+
+        $(id).addEventListener(
+
+            id==="feedSearch"?"input":"change",
+
+            ()=>{
+
+                feedLimit=20;
+
+                renderFeeds();
+
+            }
+
+        );
+
+    });
+
+$("reloadFeeds").addEventListener(
+
+    "click",
+
+    loadFeeds
+
+);
+
+$("feedMore").addEventListener("click",()=>{
+
+    feedLimit+=20;
+
+    renderFeeds();
+
+});
+
+$("trainErrors").addEventListener("click",()=>{
+
+    if(autorizado()){
+
+        simulados?.treinarErros();
+
+    }
+
+});
+
+$("clearErrors").addEventListener("click",()=>{
+
+    if(autorizado()){
+
+        simulados?.limparErros();
+
+    }
+
+});
+
+$("clearHistory").addEventListener("click",()=>{
+
+    if(autorizado()){
+
+        simulados?.limparHistorico();
+
+    }
+
+});
+
+/* INICIALIZACAO APOS APROVACAO */
+
+async function inicializar(){
+
+    if(!autorizado())return;
+
+    if(inicializacao)return inicializacao;
+
+    inicializacao=(async()=>{
+
+        const tarefas=[];
+
+        if(!bibliotecaCarregada){
+
+            tarefas.push(loadLibrary());
+
+        }
+
+        if(!feedLoaded){
+
+            tarefas.push(loadFeeds());
+
+        }
+
+        if(simulados){
+
+            tarefas.push(simulados.inicializar());
+
+        }
+
+        await Promise.allSettled(tarefas);
+
+        if(!autorizado())return;
+
+        refresh();
+
+        renderLibrary();
+
+        updateHome();
+
+        if(paginaAtual==="erros"){
+
+            simulados?.renderErros();
+
+        }
+
+        if(paginaAtual==="desempenho"){
+
+            simulados?.renderDesempenho();
+
+        }
+
+    })();
+
+    try{
+
+        await inicializacao;
+
+    }finally{
+
+        inicializacao=null;
+
+    }
+
+}
+
+/* INTEGRACAO COM AUTENTICACAO */
+
+document.addEventListener(
+
+    "delta:access-approved",
+
+    ()=>{
+
+        go("inicio");
+
+        inicializar();
+
+    }
+
+);
+
+document.addEventListener(
+
+    "delta:access-revoked",
+
+    ()=>{
+
+        simulados?.encerrarSessao();
+
+        bancoJuris.reset();
+
+        $("library").replaceChildren();
+
+        $("errorList").replaceChildren();
+
+        $("stats").replaceChildren();
+
+        ["nSim","nErrors","nReview","media"]
+
+            .forEach(id=>{
+
+                $(id).textContent="—";
+
+            });
+
+        paginaAtual="inicio";
+
+        document.querySelectorAll("main > section")
+
+            .forEach(section=>{
+
+                section.hidden=section.id!=="inicio";
+
+            });
+
+    }
+
+);
+
+/* VERIFICACAO DE DEPENDENCIAS */
+
+if(!window.deltaAuth||!window.DeltaLogin){
+
+    $("systemWarning").textContent=
+
+        "Não foi possível inicializar a autenticação. "+
+
+        "Confira os arquivos auth.js, login.js "+
+
+        "e supabase-config.js.";
+
+}else{
+
+    $("systemWarning").hidden=true;
+
+}
+
+if(!motor||!simulados){
+
+    $("simLoading").textContent=
+
+        "Motor de treinamento indisponível. "+
+
+        "Confira questoes.js e simulados.js.";
+
+    console.error(
+
+        "Delta Juris: dependências de treinamento ausentes."
+
+    );
+
+}
+
+/* SESSAO JA AUTORIZADA */
+
+if(autorizado()){
+
+    inicializar();
+
+}
+
+console.info(
+
+    "Delta Juris 4.0 — Integração principal carregada."
+
+);
+
+})();
+
 </script>
+
 </body>
 </html>
