@@ -1,0 +1,35 @@
+name: Delta Juris - Indexar assuntos das missoes
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 22 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: delta-juris-indexar-missoes
+  cancel-in-progress: false
+jobs:
+  indexar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Indexar acórdãos por assunto programado
+        run: python scripts/indexar_missoes.py
+      - name: Publicar somente o indice tematico
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/missoes-juris/
+          if git diff --cached --quiet; then
+            echo "Sem alterações"
+          else
+            git commit -m "Atualizar índice temático das missões do Delta Study"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
