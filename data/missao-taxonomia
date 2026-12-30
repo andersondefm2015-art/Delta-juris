@@ -1,0 +1,3783 @@
+{
+  "schema_version": 1,
+  "disciplinas": {
+    "direito_penal": {
+      "fundamentos e nocoes gerais do direito penal": {
+        "label": "1.Fundamentos e noções gerais do Direito Penal",
+        "terms": [
+          "classificacoes do direito penal",
+          "conceito e concepcoes do direito penal",
+          "controle social",
+          "criminalizacao",
+          "direito penal x criminologia x politica criminal",
+          "escolas penais",
+          "evolucao historica do direito penal",
+          "funcionalismo penal",
+          "funcoes ou missoes do direito penal",
+          "fundamentos e nocoes gerais do direito penal",
+          "modelos de intervencao penal",
+          "seletividade penal",
+          "velocidades do direito penal"
+        ]
+      },
+      "principios fundamentais e limitadores do direito penal": {
+        "label": "2.Princípios fundamentais e limitadores do Direito Penal",
+        "terms": [
+          "principios fundamentais e limitadores do direito penal",
+          "principios fundantes do direito penal",
+          "principios limitadores do poder punitivo"
+        ]
+      },
+      "fontes do direito penal": {
+        "label": "3.Fontes do Direito Penal",
+        "terms": [
+          "caracteristicas da lei penal",
+          "classificacao da lei penal",
+          "fontes do direito penal",
+          "fontes formais",
+          "fontes materiais",
+          "lei penal",
+          "leis penais incriminadoras"
+        ]
+      },
+      "interpretacao aplicacao integracao da lei penal e conflito aparente de normas": {
+        "label": "4.Interpretação, aplicação, integração da lei penal e conflito aparente de normas",
+        "terms": [
+          "especies de interpretacao da lei penal",
+          "integracao da lei penal",
+          "interpretacao analogica",
+          "interpretacao aplicacao integracao da lei penal e conflito aparente de normas",
+          "interpretacao da lei penal",
+          "norma penal em branco"
+        ]
+      },
+      "aplicacao da lei penal no tempo": {
+        "label": "5.Aplicação da Lei Penal no tempo",
+        "terms": [
+          "aplicacao da lei penal no tempo",
+          "crime de estelionato",
+          "crimes permanentes e crimes continuados",
+          "estelionato",
+          "sucessao de leis penais no tempo"
+        ]
+      },
+      "lei penal no espaco lugar do crime": {
+        "label": "6.Lei penal no espaço- lugar do crime",
+        "terms": [
+          "aplicacao da lei penal em relacao as pessoas",
+          "combinacao de leis penais",
+          "competencia para reconhecimento da abolitio criminis e novatio legis in mellius",
+          "crimes a distancia e crimes plurilocais",
+          "im possibilidade de retroagir norma que esteja no periodo de vacatio legis",
+          "imunidade parlamentar",
+          "lei penal no espaco lugar do crime",
+          "leis intermediarias",
+          "pena cumprida no estrangeiro",
+          "retroatividade ou nao da jurisprudencia mais benefica",
+          "territorio nacional"
+        ]
+      },
+      "introducao a teoria do crime": {
+        "label": "7.Introdução à Teoria do Crime",
+        "terms": [
+          "funcoes do bem juridico",
+          "infracao penal",
+          "introducao a teoria do crime",
+          "objeto material do crime 69",
+          "sistemas penais ou modelos penais",
+          "teoria do crime"
+        ]
+      },
+      "teorias e exclusao da conduta": {
+        "label": "8.Teorias e exclusão da conduta",
+        "terms": [
+          "especies de conduta",
+          "estrutura do fato tipico",
+          "teorias da conduta pos finalismo",
+          "teorias e exclusao da conduta"
+        ]
+      },
+      "teoria do tipo penal": {
+        "label": "9.Teoria do Tipo Penal",
+        "terms": [
+          "conceito de tipo penal",
+          "funcoes do tipo penal",
+          "teoria do tipo penal",
+          "tipo penal"
+        ]
+      },
+      "estrutura do tipo penal": {
+        "label": "10.Estrutura do Tipo Penal",
+        "terms": [
+          "estrutura do tipo penal",
+          "preceito primario",
+          "preceito secundario"
+        ]
+      },
+      "classificacao dos tipos penais": {
+        "label": "11.Classificação dos Tipos Penais",
+        "terms": [
+          "adequacao tipica tipicidade formal",
+          "classificacao dos tipos penais",
+          "tipo penal normal",
+          "tipos penais"
+        ]
+      },
+      "tipicidade e evolucao do tipo penal": {
+        "label": "12.Tipicidade e evolução do tipo penal",
+        "terms": [
+          "distincao entre tipo e tipicidade",
+          "evolucao do tipo penal",
+          "teoria dos elementos negativos do tipo merkel",
+          "tipicidade e evolucao do tipo penal"
+        ]
+      },
+      "dolo teorias e especies": {
+        "label": "13. Dolo: Teorias e Espécies",
+        "terms": [
+          "classificacao do dolo",
+          "conceito dolo",
+          "crimes de intencao ou crimes de tendencia interna transcendente",
+          "crimes de tendencia ou atitude pessoal",
+          "dolo",
+          "teorias do dolo",
+          "teorias do dolo adotadas pelo brasil",
+          "teorias e especies"
+        ]
+      },
+      "culpa elementos e especies": {
+        "label": "14. Culpa: elementos e espécies",
+        "terms": [
+          "cabe tentativa em relacao a crime culposo",
+          "culpa",
+          "culpa impropria",
+          "elementos da culpa",
+          "elementos e especies",
+          "existe compensacao de culpa",
+          "observacao importantes"
+        ]
+      },
+      "iter criminis": {
+        "label": "15. Iter Criminis",
+        "terms": [
+          "crimes complexos",
+          "fases do iter criminis",
+          "iter criminis",
+          "momento consumativo",
+          "teorias diferenciadoras da preparacao e execucao"
+        ]
+      },
+      "crime impossivel": {
+        "label": "16. Crime impossível",
+        "terms": [
+          "absoluta impropriedade do objeto",
+          "conceito de absoluta impropriedade do objeto",
+          "conceito de meio absolutamente ineficaz",
+          "crime impossivel",
+          "entrar com droga em presidio",
+          "flagrante provocado ou preparado",
+          "meio absolutamente ineficaz",
+          "sumula 567 do stj",
+          "teorias que explicam a punibilidade do crime impossivel"
+        ]
+      },
+      "desistencia voluntaria": {
+        "label": "17. Desistência Voluntária",
+        "terms": [
+          "aspectos essenciais",
+          "desistencia voluntaria"
+        ]
+      },
+      "arrependimento eficaz": {
+        "label": "18. Arrependimento eficaz",
+        "terms": [
+          "arrependimento eficaz",
+          "conceito de arrependimento eficaz",
+          "natureza juridica do arrependimento eficaz",
+          "resultado pratico do arrependimento eficaz"
+        ]
+      },
+      "arrependimento posterior": {
+        "label": "19. Arrependimento posterior",
+        "terms": [
+          "aa informativo 973 stf ano 2020129",
+          "arrependimento posterior",
+          "bb extensao do beneficio do arrependimento posterior aos correus",
+          "cc sumula 554 do stf",
+          "conceito de arrependimento posterior",
+          "dd peculato culposo",
+          "delitos extrapatrimoniais",
+          "ee furto de energia eletrica",
+          "extensao da reparacao",
+          "ff crime de moeda falsa",
+          "gg artigo 168 a cp",
+          "natureza juridica do arrependimento posterior",
+          "requisito do arrependimento posterior"
+        ]
+      },
+      "relacao de causalidade e teoria do nexo causal": {
+        "label": "20. Relação de causalidade e teoria do nexo causal",
+        "terms": [
+          "hh conceito de nexo de causalidade",
+          "ii teorias que explicam a relacao de causalidade",
+          "relacao de causalidade e teoria do nexo causal"
+        ]
+      },
+      "concausas": {
+        "label": "21. Concausas",
+        "terms": [
+          "concausas",
+          "conceito de concausas",
+          "especies de concausas"
+        ]
+      },
+      "nexo causal e crimes omissivos improprios": {
+        "label": "22. Nexo causal e crimes omissivos impróprios",
+        "terms": [
+          "nexo causal e crimes omissivos improprios",
+          "nn previsao legal",
+          "oo garantidor",
+          "pp crimes omissivos por comissao"
+        ]
+      },
+      "teoria da imputacao objetiva": {
+        "label": "23. Teoria da Imputação objetiva",
+        "terms": [
+          "qq aspectos fundamentais",
+          "teoria da imputacao objetiva"
+        ]
+      },
+      "ilicitude": {
+        "label": "24. Ilicitude",
+        "terms": [
+          "ilicitude",
+          "rr conceito de ilicitude",
+          "ss relacao entre o fato tipico e ilicitude",
+          "tt analise do artigo 23 cp",
+          "uu excludentes da ilicitude"
+        ]
+      },
+      "culpabilidade": {
+        "label": "25. Culpabilidade",
+        "terms": [
+          "aaa clausula de consciencia ou objecao de consciencia",
+          "bbb erro de proibicao",
+          "ccc coculpabilidade",
+          "culpabilidade",
+          "vv conceito",
+          "xx conceito de culpabilidade",
+          "yy pontos relevantes acerca da culpabilidade",
+          "zz elementos da culpabilidade"
+        ]
+      },
+      "teoria do erro": {
+        "label": "26. Teoria do Erro",
+        "terms": [
+          "classificacao do erro",
+          "conceito de erro",
+          "delito putativo por erro de proibicao",
+          "diferenca de erro e ignorancia",
+          "erro de proibicao",
+          "especies de erro de tipo",
+          "estudo das especies de erro de tipo",
+          "responsabilizacao de quem determina o erro",
+          "teoria do erro"
+        ]
+      },
+      "punibilidade e causas de extincao da punibilidade": {
+        "label": "27. Punibilidade e causas de extinção da punibilidade",
+        "terms": [
+          "causas extintivas da punibilidade",
+          "conceito de punibilidade",
+          "natureza juridica da punibilidade",
+          "prescricao",
+          "punibilidade",
+          "punibilidade e causas de extincao da punibilidade"
+        ]
+      },
+      "concursos de crimes": {
+        "label": "28. Concursos de crimes",
+        "terms": [
+          "concurso de crimes",
+          "concursos de crimes",
+          "crime continuado ou continuidade delitiva",
+          "sistemas de aplicacao da pena"
+        ]
+      },
+      "classificacao dos crimes": {
+        "label": "29. Classificação dos Crimes",
+        "terms": [
+          "classificacao dos crimes",
+          "classificacoes a partir de diferentes parametros",
+          "estudo das classificacoes a partir de diferentes parametros"
+        ]
+      },
+      "concurso de pessoas": {
+        "label": "30. Concurso de pessoas",
+        "terms": [
+          "concurso de pessoas",
+          "xi punibilidade dos agentes e teorias",
+          "xii modalidades do concurso de pessoas",
+          "xiii formas de participacao",
+          "xiv cooperacao dolosamente distinta",
+          "xv circunstancias incomunicaveis",
+          "xvi autoria colateral",
+          "xvii autoria incerta",
+          "xviii autoria desconhecida"
+        ]
+      },
+      "teoria da pena": {
+        "label": "31. Teoria da Pena",
+        "terms": [
+          "teoria da pena",
+          "xix principios",
+          "xx especies de pena",
+          "xxi pena privativa de liberdade",
+          "xxii penas restritivas de direitos",
+          "xxiii pena de multa",
+          "xxiv efeitos da condenacao",
+          "xxv reabilitacao",
+          "xxvi medidas de seguranca"
+        ]
+      },
+      "dosimetria da pena": {
+        "label": "32. Dosimetria da pena",
+        "terms": [
+          "dosimetria da pena",
+          "xxvii calculo da pena"
+        ]
+      },
+      "sursis penal e livramento condicional": {
+        "label": "33. Sursis penal e Livramento condicional",
+        "terms": [
+          "sursis penal e livramento condicional",
+          "xxix livramento condicional",
+          "xxviii sursis penal suspensao condicional da pena"
+        ]
+      },
+      "punibilidade": {
+        "label": "34. Punibilidade",
+        "terms": [
+          "punibilidade",
+          "xxx introducao",
+          "xxxi causas extintivas da punibilidade",
+          "xxxii prescricao"
+        ]
+      },
+      "crimes contra pessoa": {
+        "label": "1.Crimes contra pessoa",
+        "terms": [
+          "crimes contra a vida",
+          "crimes contra pessoa",
+          "crimes da periclitacao da vida e da saude",
+          "lesoes corporais"
+        ]
+      },
+      "crimes contra a honra": {
+        "label": "2.Crimes contra a honra",
+        "terms": [
+          "calunia",
+          "crimes contra a honra",
+          "difamacao",
+          "injuria"
+        ]
+      },
+      "crimes contra a liberdade pessoal": {
+        "label": "3.Crimes contra a liberdade pessoal",
+        "terms": [
+          "ameaca",
+          "constrangimento ilegal",
+          "crime de constrangimento ilegal",
+          "crimes contra a liberdade pessoal",
+          "intimidacao sistematica bullying",
+          "intimidacao sistematica virtual cyberbullying",
+          "perseguicao",
+          "reducao a condicao analoga a de escravo",
+          "sequestro e carcere privado",
+          "stalking",
+          "trafico de pessoas",
+          "violencia psicologica contra a mulher"
+        ]
+      },
+      "crimes contra a inviolabilidade do domicilio": {
+        "label": "4.Crimes contra a inviolabilidade do domicílio",
+        "terms": [
+          "crimes contra a inviolabilidade do domicilio"
+        ]
+      },
+      "crimes contra a inviolabilidade dos segredos": {
+        "label": "5.Crimes contra a inviolabilidade dos segredos",
+        "terms": [
+          "crimes contra a inviolabilidade dos segredos",
+          "invasao de dispositivo informatico"
+        ]
+      },
+      "crimes contra o patrimonio": {
+        "label": "6.Crimes contra o patrimônio",
+        "terms": [
+          "abuso de incapazes artigo 173 do cp 487",
+          "apropriacao de coisa achada artigo 169 ii do cp 468",
+          "apropriacao indebita",
+          "apropriacao indebita previdenciaria art 168 a 464 465",
+          "causas de exclusao das imunidades artigo 183 do cp 507",
+          "crime de apropriacao indebita",
+          "crime de dano",
+          "crime de extorsao",
+          "crime de extorsao indireta",
+          "crime de extorsao mediante sequestro",
+          "crime de furto",
+          "crime de furto de coisa comum",
+          "crime de roubo",
+          "crimes contra o patrimonio",
+          "estelionato artigo 171 do cp 470",
+          "extorsao",
+          "extorsao indireta",
+          "extorsao mediante sequestro",
+          "fraude no comercio artigo 175 do cp 489",
+          "furto",
+          "furto de coisa comum",
+          "imunidades absolutas artigo 181 do cp 503",
+          "imunidades relativas artigo 182 do cp 506",
+          "receptacao artigo 180 do cp 490",
+          "roubo"
+        ]
+      },
+      "crimes contra a dignidade sexual": {
+        "label": "7. Crimes contra a dignidade sexual",
+        "terms": [
+          "assedio sexual",
+          "corrupcao de menores",
+          "crime de assedio sexual",
+          "crime de corrupcao de menores",
+          "crime de estupro",
+          "crime de estupro de vulneravel",
+          "crime de favorecimento da prostituicao ou de outra forma de exploracao sexual",
+          "crime de importunacao sexual",
+          "crime de registro nao autorizado da intimidade sexual",
+          "crime de satisfacao de lascivia mediante presenca de crianca ou adolescente",
+          "crime de violacao sexual mediante fraude",
+          "crimes contra a dignidade sexual",
+          "estupro",
+          "estupro de vulneravel",
+          "favorecimento da prostituicao ou de outra forma de exploracao sexual",
+          "importunacao sexual",
+          "registro nao autorizado da intimidade sexual",
+          "regras dos crimes sexuais",
+          "satisfacao de lascivia mediante presenca de crianca ou adolescente",
+          "segredo de justica",
+          "violacao sexual mediante fraude"
+        ]
+      },
+      "crimes contra a administracao publica": {
+        "label": "8.Crimes contra a Administração Pública",
+        "terms": [
+          "concussao",
+          "corrupcao passiva",
+          "crimes contra a administracao publica",
+          "crimes praticados por funcionarios publicos contra a administracao",
+          "crimes praticados por particulares contra a administracao",
+          "peculato",
+          "prevaricacao",
+          "revisao a respeito dos crimes contra a administracao publica"
+        ]
+      },
+      "dos crimes em licitacoes e contratos administrativos": {
+        "label": "9.Dos Crimes em Licitações e Contratos Administrativos",
+        "terms": [
+          "afastamento de licitante",
+          "contratacao direta ilegal",
+          "contratacao inidonea",
+          "dos crimes em licitacoes e contratos administrativos",
+          "fraude em licitacao ou contrato",
+          "frustracao do carater competitivo de licitacao",
+          "impedimento indevido",
+          "modificacao ou pagamento irregular em contrato administrativo",
+          "multa",
+          "omissao grave de dado ou de informacao por projetista",
+          "patrocinio de contratacao indevida",
+          "perturbacao de processo licitatorio",
+          "violacao de sigilo em licitacao"
+        ]
+      },
+      "crimes contra a administracao da justica": {
+        "label": "10.Crimes contra a Administração da Justiça",
+        "terms": [
+          "arrebatamento do preso",
+          "autoacusacao falsa",
+          "coacao no curso do processo",
+          "comunicacao falsa de crime ou de contravencao",
+          "crime de autoacusacao falsa",
+          "crime de coacao no curso do processo",
+          "crime de comunicacao falsa de crime ou de contravencao",
+          "crime de denunciacao caluniosa",
+          "crime de evasao mediante violencia contra a pessoa",
+          "crime de exercicio arbitrario das proprias razoes",
+          "crime de falso testemunho",
+          "crime de favorecimento pessoal",
+          "crime de favorecimento real",
+          "crime de fraude processual",
+          "crime de fuga de pessoa presa ou submetida a medida de seguranca",
+          "crime de reingresso de estrangeiro expulso",
+          "crimes contra a administracao da justica",
+          "denunciacao caluniosa",
+          "evasao mediante violencia contra a pessoa",
+          "exercicio arbitrario das proprias razoes",
+          "falso testemunho",
+          "favorecimento pessoal",
+          "favorecimento real",
+          "fraude processual",
+          "fuga de pessoa presa ou submetida a medida de seguranca",
+          "motim de presos",
+          "reingresso de estrangeiro expulso"
+        ]
+      },
+      "crimes contra a fe publica": {
+        "label": "11.Crimes contra a Fé Pública",
+        "terms": [
+          "bem juridico protegido",
+          "crimes contra a fe publica",
+          "crimes em especie"
+        ]
+      },
+      "crimes contra o estado democratico de direito": {
+        "label": "12.Crimes Contra o Estado Democrático de Direito",
+        "terms": [
+          "crimes contra o estado democratico de direito"
+        ]
+      },
+      "dos crimes contra o sentimento religioso e contra o respeito aos mortos": {
+        "label": "13.Dos Crimes Contra o Sentimento Religioso e Contra o Respeito aos Mortos",
+        "terms": [
+          "destruicao subtracao ou ocultacao de cadaver artigo 211 do cp 580",
+          "dos crimes contra o sentimento religioso e contra o respeito aos mortos",
+          "impedimento ou perturbacao de cerimonia funeraria artigo 209 do cp",
+          "vilipendio de cadaver artigo 212 do cp 582",
+          "violacao de sepultura artigo 210 do cp 577"
+        ]
+      },
+      "dos crimes contra a propriedade imaterial": {
+        "label": "14.Dos Crimes Contra a Propriedade Imaterial",
+        "terms": [
+          "dos crimes contra a propriedade imaterial",
+          "violacao de direito autoral"
+        ]
+      },
+      "dos crimes contra a familia": {
+        "label": "15.Dos Crimes Contra a Família",
+        "terms": [
+          "abandono intelectual artigo 246 do cp 593",
+          "abandono material artigo 244 do cp 590",
+          "abandono moral artigo 247 do cp 594",
+          "bigamia artigo 235 do cp 584",
+          "conhecimento previo de impedimento artigo 237 do cp 587",
+          "dos crimes contra a familia",
+          "entrega de filho menor a pessoa inidonea artigo 245 do cp 592",
+          "simulacao de autoridade para celebracao de casamento artigo 238 do cp 588",
+          "simulacao de casamento artigo 239 do cp 589"
+        ]
+      },
+      "crimes contra a incolumidade publica": {
+        "label": "16.Crimes contra a Incolumidade Pública",
+        "terms": [
+          "crimes contra a incolumidade publica",
+          "dos crimes de perigo comum"
+        ]
+      },
+      "dos crimes contra a paz publica": {
+        "label": "17.Dos Crimes contra a Paz Pública",
+        "terms": [
+          "apologia de crime ou criminoso",
+          "associacao criminosa",
+          "constituicao de milicia privada",
+          "dos crimes contra a paz publica",
+          "incitacao ao crime"
+        ]
+      },
+      "crimes contra a saude": {
+        "label": "18.Crimes contra a Saúde",
+        "terms": [
+          "crimes contra a saude",
+          "dos crimes em especie"
+        ]
+      }
+    },
+    "administrativo": {
+      "conceito de regime juridico administrativo": {
+        "label": "1. Conceito de regime jurídico administrativo",
+        "terms": [
+          "conceito de regime juridico administrativo",
+          "diferenciacao entre regras e principio pela doutrina moderna",
+          "diferenciacao entre regras e principios para robert alexy",
+          "diferenciacao entre regras e principios segundo ronald dworkin",
+          "divisao do regime juridico segundo maria sylvia zanella di pietro",
+          "regime juridico administrativo"
+        ]
+      },
+      "principios basilares supremacia do interesse publico prerrogativas e indisponibilidade do interesse publico restricoes 6": {
+        "label": "2.Princípios basilares: Supremacia do Interesse Público (prerrogativas) e Indisponibilidade do Interesse Público (restrições)6",
+        "terms": [
+          "conceito de interesse publico",
+          "diferenciacao da doutrina classica",
+          "interesse publico",
+          "interesse publico primario e secundario",
+          "principio da indisponibilidade do interesse publico",
+          "principio da supremacia do interesse publico em relacao ao interesse privado",
+          "principios basilares",
+          "supremacia do interesse publico prerrogativas e indisponibilidade do interesse publico restricoes 6"
+        ]
+      },
+      "principios expressos da administracao publica previstos no artigo 37 caput cf 88": {
+        "label": "3.Princípios expressos da Administração Pública (previstos no artigo 37, caput, CF/88)",
+        "terms": [
+          "principio da eficiencia",
+          "principio da impessoalidade",
+          "principio da legalidade",
+          "principio da moralidade",
+          "principio da publicidade",
+          "principios expressos da administracao publica previstos no artigo 37 caput cf"
+        ]
+      },
+      "principios implicitos da administracao publica": {
+        "label": "4.Princípios implícitos da Administração Pública",
+        "terms": [
+          "presuncao da legalidade",
+          "principio da autotutela",
+          "principio da consensualidade",
+          "principio da continuidade dos servicos publicos",
+          "principio da especialidade",
+          "principio da hierarquia",
+          "principio da motivacao",
+          "principio da precaucao",
+          "principio da prestacao de contas",
+          "principio da razoabilidade e proporcionalidade",
+          "principio da seguranca juridica",
+          "principio da sindicabilidade",
+          "principio da subsidiariedade",
+          "principio do contraditorio e ampla defesa",
+          "principios implicitos da administracao publica"
+        ]
+      },
+      "direito administrativo conceitos": {
+        "label": "5.Direito Administrativo: conceitos",
+        "terms": [
+          "ciencia do direito administrativo e ciencia da administracao",
+          "criterios para definir o direito administrativo"
+        ]
+      },
+      "origem do direito administrativo": {
+        "label": "6.Origem do Direito Administrativo",
+        "terms": [
+          "caso agnes blanco",
+          "estado absolutista",
+          "estado de direito",
+          "estado liberal",
+          "estado regulador",
+          "estado social",
+          "origem do direito administrativo"
+        ]
+      },
+      "evolucao do direito administrativo": {
+        "label": "7.Evolução do Direito Administrativo",
+        "terms": [
+          "evolucao do direito administrativo",
+          "evolucao no brasil",
+          "evolucao nos paises"
+        ]
+      },
+      "fontes do direito administrativo": {
+        "label": "8.Fontes do Direito Administrativo",
+        "terms": [
+          "classificacao das fontes",
+          "fontes basicas do direito administrativo",
+          "fontes do direito administrativo"
+        ]
+      },
+      "interpretacao do direito administrativo": {
+        "label": "9.Interpretação do Direito Administrativo",
+        "terms": [
+          "interpretacao do direito administrativo"
+        ]
+      },
+      "conceituacao da administracao publica": {
+        "label": "10.Conceituação da Administração Pública",
+        "terms": [
+          "administracao publica",
+          "conceito de administracao publica",
+          "conceituacao da administracao publica",
+          "funcao administrativa",
+          "funcao de governo"
+        ]
+      },
+      "sistemas de controle da administracao publica": {
+        "label": "11.Sistemas de controle da Administração Pública",
+        "terms": [
+          "sistemas de controle da administracao publica"
+        ]
+      },
+      "organizacao administrativa": {
+        "label": "12.Organização Administrativa",
+        "terms": [
+          "administracao publica direta e indireta",
+          "autarquias",
+          "centralizacao e concentracao",
+          "desconcentracao e descentralizacao",
+          "empresas estatais",
+          "fundacoes publicas",
+          "organizacao administrativa",
+          "orgaos publicos",
+          "setores da administracao publica",
+          "sociedade de economia mista"
+        ]
+      },
+      "consorcios publicos": {
+        "label": "13.Consórcios públicos",
+        "terms": [
+          "consorcios publicos"
+        ]
+      },
+      "entidades paraestatais": {
+        "label": "14.Entidades paraestatais",
+        "terms": [
+          "entidades do 3 setor entidades paraestatais",
+          "entidades paraestatais",
+          "setores da administracao publica"
+        ]
+      },
+      "poderes da administracao publica": {
+        "label": "15.Poderes da Administração Pública",
+        "terms": [
+          "abuso de poder",
+          "deveres da administracao publica",
+          "poder de policia",
+          "poder disciplinar",
+          "poder hierarquico",
+          "poder normativo",
+          "poderes da administracao publica"
+        ]
+      },
+      "atos administrativos": {
+        "label": "16. Atos Administrativos",
+        "terms": [
+          "atos administrativos",
+          "atos da administracao publica genero",
+          "atributos do ato administrativo",
+          "classificacao dos atos administrativos",
+          "convalidacao e conversao do ato administrativo",
+          "especies de atos administrativos",
+          "extincao do ato administrativo",
+          "merito administrativo",
+          "pressupostos do ato administrativo",
+          "silencio administrativo",
+          "teoria das autolimitacoes administrativas teoria dos atos proprios",
+          "teoria dos precedentes administrativos"
+        ]
+      },
+      "licitacoes": {
+        "label": "17. Licitações",
+        "terms": [
+          "aa alienacoes de bens",
+          "agente de contratacao",
+          "agentes publicos na licitacao artigo 7",
+          "ambito de aplicacao da lei de licitacoes",
+          "artigo 15 e 16",
+          "artigo 176",
+          "artigo 49117",
+          "bb procedimentos auxiliares",
+          "cc regras especiais para equipamentos medicos do sus lei 15 210",
+          "competencia legislativa licitacoes",
+          "conceito de licitacao",
+          "contratacao direta",
+          "criterios de julgamento",
+          "disposicoes iniciais",
+          "exigencia de governanca artigo 11 paragrafo unico",
+          "fases da licitacao",
+          "formas de contratacao indireta",
+          "licitacao",
+          "licitacoes",
+          "licitacoes internacionais artigo 52 119",
+          "locacao de imoveis artigo 51 118",
+          "microempresas e empresas de pequeno porte artigo 4",
+          "modalidades de licitacao",
+          "objetivos artigo 11",
+          "objetivos da licitacao",
+          "objeto da licitacao",
+          "servicos terceirizados e regime de dedicacao exclusiva de mao de obra",
+          "vedacoes para participar da licitacao artigo 14"
+        ]
+      },
+      "contrato administrativo": {
+        "label": "18.Contrato administrativo",
+        "terms": [
+          "aa repactuacao",
+          "alocacao de riscos",
+          "artigo 104 da lei 14 133157",
+          "artigo 25 da lei 14 133",
+          "atualizacao monetaria",
+          "bb teoria da imprevisao",
+          "carater bilateral e consensual do contrato",
+          "cc fato do principe",
+          "clausulas exorbitantes",
+          "comutatividade e onerosidade do contrato",
+          "contrato administrativo",
+          "dd fato da administracao",
+          "desequilibrio do contrato administrativo",
+          "deveres das partes",
+          "duracao dos contratos",
+          "ee caso fortuito ou forca maior",
+          "empresas estatais celebram contrato administrativo",
+          "equilibrio economico financeiro",
+          "exigencia de compensacao",
+          "exigencia de garantia",
+          "formalismo moderado",
+          "formalizacao dos contratos",
+          "pessoalidade do contrato intuitu personae",
+          "pode haver contrato administrativo entre entes diversos",
+          "procedimento artigo 90 lei 14 133",
+          "reajuste",
+          "regime de transicao de contratos",
+          "revisao artigo 124 ii d da lei n 14 133"
+        ]
+      },
+      "servico publico": {
+        "label": "19.Serviço Público",
+        "terms": [
+          "autorizacao de servicos publicos",
+          "classificacao dos servicos publicos",
+          "codigo de defesa do consumidor e servicos publicos",
+          "concessao comum de servicos publicos",
+          "criacao do servico publico",
+          "defesa dos usuarios dos servicos publicos 181",
+          "delegacao de servicos publicos para iniciativa privada",
+          "parcerias publico privadas lei n 11 079",
+          "prestacao do servico publico 180",
+          "relicitacao e prorrogacao lei 13448",
+          "sentidos do servico publico",
+          "servico publico",
+          "servicos publicos"
+        ]
+      },
+      "direito de pessoal": {
+        "label": "20.Direito de Pessoal",
+        "terms": [
+          "aa incorporacao vencimentos de cargo em comissao",
+          "afastamentos",
+          "agente publico",
+          "agente publico de fato ou de direito",
+          "bb responsabilidade do servidor publico estatutario",
+          "cargo publico",
+          "categorias de servidores publicos",
+          "cc proibicoes e deveres dos servidores publicos federais",
+          "conceito de agente publico",
+          "conceito de servidores publicos",
+          "concurso publico",
+          "contagem tempo de servico",
+          "dd penas disciplinares aplicadas aos servidores publicos federais",
+          "diferentes tipos de servidores e regime juridico",
+          "direito de pessoal",
+          "ee criterios para aplicacao da pena",
+          "emprego publico",
+          "estabilidade e efetividade",
+          "estabilidade extraordinaria",
+          "estagio probatorio",
+          "ferias",
+          "ff sumulas importantes",
+          "gg observacoes",
+          "hh prescricao das penas",
+          "ii interrupcao da prescricao",
+          "investidura",
+          "jj inicio da contagem do prazo prescricional",
+          "kk processo administrativo disciplinar e sindicancia",
+          "lei n 15 175",
+          "licencas",
+          "necessidade de devolucao de valores indevidamente pagos aos servidores publicos",
+          "posse",
+          "provimento",
+          "readaptacao",
+          "regime juridico unico",
+          "servidores publicos",
+          "sistema remuneratorio",
+          "transferencia de empregado publico para acompanhar conjuge ou companheiro",
+          "vacancia"
+        ]
+      },
+      "controle da administracao publica": {
+        "label": "21.Controle da Administração Pública",
+        "terms": [
+          "autocontrole",
+          "controle da administracao publica",
+          "controle dos atos de concessao inicial de aposentadoria reforma ou pensao",
+          "controle exercido pelo tribunal de contas",
+          "controle legislativo",
+          "funcao tipica do poder legislativo",
+          "prescricao e decadencia",
+          "principio da universalidade dos tribunais de contas",
+          "processo administrativo",
+          "tribunal de contas pode exercer controle de constitucionalidade"
+        ]
+      },
+      "responsabilidade civil do estado": {
+        "label": "22.Responsabilidade Civil do Estado",
+        "terms": [
+          "acao judicial de reparacao do dano",
+          "causa de diminuicao da responsabilidade do estado",
+          "causas excludentes da responsabilidade civil do estado",
+          "conceito de responsabilidade civil do estado",
+          "dano material",
+          "dano moral",
+          "danos materiais",
+          "danos morais",
+          "elementos da responsabilidade extracontratual",
+          "origem da responsabilidade civil do estado",
+          "requisitos da responsabilidade do estado extracontratual",
+          "responsabilidade civil",
+          "responsabilidade civil do estado",
+          "responsabilidade civil do estado por omissao",
+          "responsabilidade civil objetiva do estado em alguns casos especificos"
+        ]
+      },
+      "bens publicos": {
+        "label": "23.Bens públicos",
+        "terms": [
+          "afetacao e desafetacao",
+          "alienacao dos bens publicos",
+          "aquisicao de bens pela administracao publica",
+          "bens publicos",
+          "classificacao dos bens publicos",
+          "especies de bens publicos",
+          "gestao dos bens publicos",
+          "regime juridico dos bens publicos"
+        ]
+      },
+      "intervencao do estado na propriedade privada": {
+        "label": "24.Intervenção do Estado na propriedade privada",
+        "terms": [
+          "alteracao promovida pela lei n 14 620",
+          "desapropriacao",
+          "especies de intervencao",
+          "intervencao do estado na propriedade privada",
+          "modalidades de intervencao branda ou restritiva"
+        ]
+      },
+      "intervencao do estado na ordem economica415": {
+        "label": "25.Intervenção do Estado na Ordem Econômica415",
+        "terms": [
+          "analise de impacto regulatorio",
+          "artigo 170 cf",
+          "atividade economica e servico publico",
+          "conflito entre a regulacao setorial e concorrencial",
+          "controle ou tabelamento de precos",
+          "diferenca entre monopolio e privilegio para o stf",
+          "falhas de mercado",
+          "fomento",
+          "formas de intervencao",
+          "formas de regulacao",
+          "intervencao concorrencial",
+          "intervencao direta na atividade economica",
+          "intervencao do estado na ordem economica",
+          "intervencao por meio do monopolio estatal",
+          "pressupostos iniciais",
+          "principios da ordem economica",
+          "regulacao",
+          "regulacao concorrencial",
+          "regulacao setorial",
+          "sistema brasileiro de defesa da concorrencia"
+        ]
+      },
+      "agencias reguladoras": {
+        "label": "26.Agências Reguladoras",
+        "terms": [
+          "agencias reguladoras",
+          "analise de impacto regulatorio",
+          "controle das agencias reguladoras 442",
+          "direito da concorrencia e agencias reguladoras 443",
+          "indo alem agencias executivas x agencias reguladoras x associacoes publicas",
+          "jurisprudencia 444",
+          "mandato por prazo determinado dos dirigentes das agencias reguladoras 436",
+          "teoria do risco da captura 438"
+        ]
+      },
+      "improbidade administrativa lei 8 429 92": {
+        "label": "27.Improbidade Administrativa - Lei 8.429/92",
+        "terms": [
+          "acordo de nao persecucao civil",
+          "ato de improbidade",
+          "atos de improbidade",
+          "atos de menor ofensa",
+          "competencia da acao de improbidade",
+          "conceito de improbidade administrativa",
+          "conduta que se amolda a mais de um artigo",
+          "dolo especifico",
+          "elementos para configuracao do ato de improbidade",
+          "especies de ato de improbidade administrativa artigo 9 11",
+          "improbidade administrativa",
+          "improbidade administrativa lei 8 429",
+          "improbidade de interpretacao",
+          "independencia entre instancias",
+          "legitimados ativos para propor a acao de improbidade",
+          "lei 8 429",
+          "lei 8429",
+          "liquidacao e execucao do julgado artigo 18 da lei de improbidade",
+          "medida cautelar",
+          "medidas executivas atipicas",
+          "natureza da acao de improbidade",
+          "prescricao",
+          "procedimento administrativo artigo 14 15 da lei de improbidade",
+          "procedimento judicial da acao por improbidade administrativa",
+          "ressarcimento ao erario",
+          "retroatividade da lei 14 230",
+          "sancoes aplicaveis",
+          "unificacao das penas e continuidade do ilicito",
+          "utilizacao da colaboracao premiada"
+        ]
+      },
+      "temas extras aula bonus": {
+        "label": "28. Temas extras (Aula bônus)",
+        "terms": [
+          "consorcios",
+          "empresas estatais",
+          "entidades do terceiro setor",
+          "lei anticorrupcao lei 12 846",
+          "lei de acesso a informacao",
+          "processo administrativo federal lei 9 784",
+          "temas extras aula bonus"
+        ]
+      }
+    },
+    "ambiental": {
+      "introducao e processo evolutivo do sistema normativo ambiental": {
+        "label": "1.Introdução e processo evolutivo do sistema normativo ambiental",
+        "terms": [
+          "conceito de direito ambiental",
+          "introducao e processo evolutivo do sistema normativo ambiental",
+          "lei da politica nacional do meio ambiente lei 6 938",
+          "processo evolutivo do sistema normativo ambiental vigente 1"
+        ]
+      },
+      "tutela constitucional ambiental": {
+        "label": "2.Tutela Constitucional ambiental",
+        "terms": [
+          "tutela constitucional ambiental"
+        ]
+      },
+      "reparticao de competencias em materia ambiental": {
+        "label": "3.Repartição de competências em matéria ambiental",
+        "terms": [
+          "reparticao de competencias em materia ambiental",
+          "reparticao de competencias na constituicao federal"
+        ]
+      },
+      "principios do direito ambiental": {
+        "label": "4.Princípios do Direito Ambiental",
+        "terms": [
+          "estudo dos principios",
+          "premissas basicas",
+          "principios do direito ambiental"
+        ]
+      },
+      "politica nacional do meio ambiente": {
+        "label": "5.Política Nacional do Meio Ambiente",
+        "terms": [
+          "instrumentos da politica nacional do meio ambiente",
+          "objetivos da politica nacional do meio ambiente",
+          "politica nacional do meio ambiente",
+          "sistema nacional do meio ambiente sisnama"
+        ]
+      },
+      "codigo florestal lei 12 651 12130": {
+        "label": "6.Código Florestal - Lei 12.651/12130",
+        "terms": [
+          "codigo florestal lei 12 651",
+          "espacos territoriais especialmente protegidos"
+        ]
+      },
+      "sistema nacional de unidade de conservacao snuc lei 9 985 00": {
+        "label": "7.Sistema Nacional de Unidade de Conservação (SNUC)- Lei 9.985/00",
+        "terms": [
+          "compensacao ambiental",
+          "conceitos fundamentais previstos na lei",
+          "estudo das unidades de conservacao",
+          "exploracao comercial de produtos",
+          "introducao de especies nao autoctones",
+          "licenciamento ambiental em unidades de conservacao",
+          "modalidades de unidade de conservacao",
+          "orgao do sistema nacional de unidade de conservacao",
+          "plano de manejo",
+          "plantio de organismos geneticamente modificados",
+          "realizacao de pesquisa cientifica",
+          "regras de posse e dominio",
+          "requisitos para criar e suprimir uma unidade de conservacao",
+          "reserva da biosfera",
+          "responsabilidade do estado em unidade de conservacao",
+          "sistema nacional de unidade de conservacao snuc lei 9 985",
+          "unidade de conservacao gerida por oscip",
+          "unidades de conservacao"
+        ]
+      },
+      "responsabilidade ambiental193": {
+        "label": "8.Responsabilidade Ambiental193",
+        "terms": [
+          "responsabilidade administrativa ambiental",
+          "responsabilidade ambiental",
+          "responsabilidade civil ambiental",
+          "responsabilidade penal ambiental"
+        ]
+      },
+      "politica nacional de recursos hidricos lei 9433 97": {
+        "label": "9.Política Nacional de Recursos Hídricos (Lei 9433/97)",
+        "terms": [
+          "cobranca do uso de recursos hidricos",
+          "fundamentos da lei 9 433",
+          "infracoes e penalidades",
+          "instrumentos da politica nacional de recursos hidricos",
+          "objetivos da politica nacional de recursos hidricos",
+          "politica nacional de recursos hidricos lei 9433",
+          "sistema nacional de gerenciamento de recursos hidricos"
+        ]
+      },
+      "politica nacional de residuos solidos lei 12 305 10": {
+        "label": "10.Política Nacional de Resíduos Sólidos (Lei 12.305/10)",
+        "terms": [
+          "ambito de aplicacao da lei",
+          "base principiologica da lei 12 305",
+          "conceitos essenciais",
+          "instrumentos da politica nacional de residuos solidos",
+          "objetivos da politica nacional de residuos solidos",
+          "politica nacional de residuos solidos lei 12 305",
+          "proibicoes trazidas pela lei"
+        ]
+      },
+      "politica nacional de saneamento basico": {
+        "label": "11.Política Nacional de Saneamento Básico",
+        "terms": [
+          "aspectos tecnicos",
+          "conceito de saneamento basico",
+          "contratos de prestacao de servico publico de saneamento basico",
+          "formas de exercer a titularidade",
+          "interrupcao dos servicos de saneamento basico",
+          "politica nacional de saneamento basico",
+          "remuneracao pela cobranca do servico",
+          "saneamento basico",
+          "titularidade dos servicos publicos de saneamento basico"
+        ]
+      },
+      "protecao da vegetacao nativa do bioma da mata atlantica279": {
+        "label": "12.Proteção da vegetação nativa do bioma da Mata Atlântica279",
+        "terms": [
+          "lei 11 284",
+          "lei 11 428",
+          "protecao da vegetacao nativa do bioma da mata atlantica"
+        ]
+      },
+      "protecao e conservacao da biodiversidade 321": {
+        "label": "13.Proteção e conservação da biodiversidade 321",
+        "terms": [
+          "lei de biosseguranca lei 11 105",
+          "protecao e conservacao da biodiversidade 321"
+        ]
+      },
+      "mudanca do clima324": {
+        "label": "14.Mudança do clima324",
+        "terms": [
+          "litigancia climatica no stf",
+          "mudanca do clima",
+          "politica nacional de biocombustiveis",
+          "politica nacional de manejo integrado do fogo lei 14 944",
+          "politica nacional sobre mudanca do clima lei 12 187",
+          "renovabio lei 13 576",
+          "sbce lei 15 042",
+          "sistema brasileiro de comercio de emissoes"
+        ]
+      },
+      "agrotoxicos lei 14 785 2023 332": {
+        "label": "15.Agrotóxicos (Lei 14.785/2023)332",
+        "terms": [
+          "agrotoxicos lei 14 785",
+          "responsabilidade civil e penal"
+        ]
+      },
+      "seguranca de barragens e populacoes atingidas335": {
+        "label": "16.Segurança de barragens e populações atingidas335",
+        "terms": [
+          "desastres de mariana e brumadinho",
+          "politica nacional de direitos das populacoes atingidas por barragens lei 14 755",
+          "politica nacional de seguranca de barragens lei 12 334",
+          "seguranca de barragens e populacoes atingidas"
+        ]
+      },
+      "qualidade do ar lei 14 850 2024 339": {
+        "label": "17.Qualidade do ar (Lei 14.850/2024)339",
+        "terms": [
+          "jurisprudencia e normas do conama",
+          "politica nacional de qualidade do ar",
+          "qualidade do ar lei 14 850"
+        ]
+      }
+    },
+    "civil": {
+      "lindb e parte geral codigo civil brasileiro": {
+        "label": "1.LINDB E PARTE GERAL / 1.Código Civil Brasileiro",
+        "terms": [
+          "constitucionalizacao do direito civil",
+          "decreto lei 4 657",
+          "decreto lei 4657",
+          "lei 13 655",
+          "lei 13655",
+          "lei anastasia",
+          "lei de introducao ao codigo civil",
+          "lei de introducao as normas do direito brasileiro",
+          "lei de seguranca para a inovacao publica",
+          "lindb"
+        ]
+      },
+      "lei de introducao as normas do direito brasileiro": {
+        "label": "2.Lei de Introdução às normas do Direito Brasileiro",
+        "terms": [
+          "decreto lei 4 657",
+          "decreto lei 4657",
+          "dialogo das fontes",
+          "lei 13 655",
+          "lei 13655",
+          "lei anastasia",
+          "lei de introducao ao codigo civil",
+          "lei de introducao as normas do direito brasileiro",
+          "lei de seguranca para a inovacao publica",
+          "lindb"
+        ]
+      },
+      "personalidade da pessoa natural": {
+        "label": "3.Personalidade da pessoa natural",
+        "terms": [
+          "nascimento com vida",
+          "nascituro",
+          "personalidade civil",
+          "personalidade da pessoa natural",
+          "pessoa natural"
+        ]
+      },
+      "capacidade juridica": {
+        "label": "4.Capacidade jurídica",
+        "terms": [
+          "absolutamente incapaz",
+          "capacidade civil",
+          "capacidade juridica",
+          "especies de capacidade",
+          "incapacidade civil",
+          "relativamente incapaz"
+        ]
+      },
+      "direitos da personalidade": {
+        "label": "5.Direitos da personalidade",
+        "terms": [
+          "caracteristicas dos direitos de personalidade",
+          "direito da personalidade",
+          "direitos da personalidade",
+          "formas de tutela dos direitos da personalidade",
+          "fundamento constitucional da tutela da personalidade",
+          "razoes para tutelar os direitos da personalidade"
+        ]
+      },
+      "direito ao corpo": {
+        "label": "6.Direito ao corpo",
+        "terms": [
+          "direito ao corpo",
+          "disposicao do proprio corpo",
+          "negativa a tratamento medico ou intervencao cirurgica",
+          "transplante de orgaos"
+        ]
+      },
+      "direito ao nome": {
+        "label": "7.Direito ao nome",
+        "terms": [
+          "alteracao do nome",
+          "composicao do nome",
+          "direito ao nome",
+          "protecao ao nome"
+        ]
+      },
+      "direito a imagem": {
+        "label": "8. Direito à imagem",
+        "terms": [
+          "direito a imagem",
+          "direito ao esquecimento",
+          "direito de imagem e a liberdade de informacao",
+          "imagem da crianca e do adolescente e o direito a informacao",
+          "uso ilegitimo do direito a imagem"
+        ]
+      },
+      "direito a privacidade": {
+        "label": "9.Direito à privacidade",
+        "terms": [
+          "dimensoes da tutela a privacidade",
+          "direito a intimidade",
+          "direito a privacidade"
+        ]
+      },
+      "pessoa juridica": {
+        "label": "10.Pessoa Jurídica",
+        "terms": [
+          "classificacao da pessoa juridica",
+          "desconsideracao da personalidade juridica",
+          "entes despersonalizados",
+          "pessoa juridica",
+          "principio da separacao das personalidades",
+          "surgimento da pessoa juridica"
+        ]
+      },
+      "domicilio": {
+        "label": "11.Domicílio",
+        "terms": [
+          "classificacao de domicilio",
+          "conceitos correlatos",
+          "domicilio"
+        ]
+      },
+      "bens": {
+        "label": "12.Bens",
+        "terms": []
+      },
+      "fatos juridicos e negocios juridicos": {
+        "label": "13.Fatos jurídicos e negócios jurídicos",
+        "terms": [
+          "acao dos relativamente incapazes e pessoas juridicas",
+          "devedores solidarios 211",
+          "diferenca entre prescricao e decadencia",
+          "diferenca entre prescricao e decadencia quanto as causas preclusivas",
+          "excecoes pessoais",
+          "fato juridico",
+          "fatos juridicos e negocios juridicos",
+          "interrupcao e suspensao da prescricao e credores",
+          "momento de arguicao da prescricao e decadencia",
+          "negocios juridicos",
+          "prazos da prescricao e decadencia",
+          "prescricao intercorrente",
+          "questionamentos em relacao a prescricao e decadencia",
+          "sucessao na prescricao"
+        ]
+      },
+      "contratos parte geral teoria geral dos contratos": {
+        "label": "2. CONTRATOS PARTE GERAL / 1. Teoria Geral dos Contratos",
+        "terms": [
+          "classificacao dos contratos",
+          "contrato preliminar",
+          "contratos e terceiros",
+          "contratos o tempo e fontes",
+          "contratos parte geral",
+          "elementos do contrato",
+          "eviccao",
+          "excecoes de suspensao de eficacia do contrato",
+          "extincao dos contratos",
+          "fases da relacao contratual",
+          "frustracao do fim do contrato",
+          "inadimplemento antecipado",
+          "principios contratuais",
+          "revisao judicial dos contratos",
+          "teoria geral dos contratos",
+          "vicios redibitorios"
+        ]
+      },
+      "contratos em especie contrato de compra e venda": {
+        "label": "3. CONTRATOS EM ESPÉCIE / 1. Contrato de compra e venda",
+        "terms": [
+          "clausulas especiais da compra e venda",
+          "compra e venda ad mensuram e ad corpus",
+          "contrato de compra e venda",
+          "contratos em especie",
+          "despesas da compra e venda",
+          "direito de preferencia",
+          "elementos da compra e venda",
+          "impedimentos a celebracao da compra e venda"
+        ]
+      },
+      "contrato de doacao": {
+        "label": "2.Contrato de doação",
+        "terms": [
+          "contrato de doacao",
+          "definicao classificacao promessa de doacao",
+          "doacao com encargo ou modal",
+          "modalidades de doacao",
+          "revogacao da doacao"
+        ]
+      },
+      "contrato de locacoes de imoveis": {
+        "label": "3.Contrato de locações de imóveis",
+        "terms": [
+          "aluguel",
+          "benfeitorias",
+          "caucao",
+          "contrato de locacoes de imoveis",
+          "direito de preferencia",
+          "extincao da locacao",
+          "fianca",
+          "garantias locaticias",
+          "locacao comercial",
+          "obrigacoes do locador",
+          "obrigacoes do locatario",
+          "pagamento antecipado de aluguel",
+          "seguro fianca cessao de quotas"
+        ]
+      },
+      "contrato de emprestimo": {
+        "label": "4.Contrato de empréstimo",
+        "terms": [
+          "comodato",
+          "contrato de emprestimo",
+          "contrato de mutuo"
+        ]
+      },
+      "contrato de prestacao de servico": {
+        "label": "5.Contrato de prestação de serviço",
+        "terms": [
+          "contrato de prestacao de servico",
+          "definicao e objeto",
+          "funcao social do contrato"
+        ]
+      },
+      "contrato de empreitada": {
+        "label": "6.Contrato de empreitada",
+        "terms": [
+          "contrato de empreitada",
+          "especies de empreitada",
+          "responsabilidade civil"
+        ]
+      },
+      "contrato de deposito": {
+        "label": "7.Contrato de depósito",
+        "terms": [
+          "classificacao do contrato de deposito",
+          "contrato de deposito",
+          "especies de deposito",
+          "prazo do contrato"
+        ]
+      },
+      "contrato de mandato": {
+        "label": "8.Contrato de mandato",
+        "terms": [
+          "apontamentos sobre o contrato de mandato",
+          "contrato de mandato"
+        ]
+      },
+      "contrato de seguro": {
+        "label": "9.Contrato de seguro",
+        "terms": [
+          "contrato de seguro"
+        ]
+      },
+      "obrigacoes teoria geral": {
+        "label": "4. OBRIGAÇÕES / 1. Teoria Geral",
+        "terms": [
+          "classificacao da obrigacao",
+          "definicao de obrigacao",
+          "obrigacao",
+          "obrigacoes mistas",
+          "teoria dualista das obrigacoes",
+          "teoria geral"
+        ]
+      },
+      "adimplemento obrigacional": {
+        "label": "2.Adimplemento obrigacional",
+        "terms": [
+          "adimplemento obrigacional",
+          "definicao de pagamento",
+          "efeitos do pagamento",
+          "formas de extincao das obrigacoes sem pagamento",
+          "modalidades de pagamento"
+        ]
+      },
+      "formas de extincao das obrigacoes pelo pagamento": {
+        "label": "3.Formas de extinção das obrigações pelo pagamento",
+        "terms": [
+          "dacao em pagamento",
+          "formas de extincao das obrigacoes pelo pagamento",
+          "imputacao do pagamento",
+          "pagamento com sub rogacao",
+          "pagamento direto",
+          "pagamento em consignacao"
+        ]
+      },
+      "formas de extincao das obrigacoes sem pagamento": {
+        "label": "4.Formas de extinção das obrigações sem pagamento",
+        "terms": [
+          "compensacao",
+          "confusao",
+          "formas de extincao das obrigacoes sem pagamento",
+          "novacao",
+          "remissao das dividas",
+          "transacao e compromisso"
+        ]
+      },
+      "direitos reais introducao": {
+        "label": "5. DIREITOS REAIS / 1. Introdução",
+        "terms": [
+          "direito das coisas e direitos reais",
+          "direitos reais"
+        ]
+      },
+      "posse": {
+        "label": "2.Posse",
+        "terms": [
+          "aquisicao da posse",
+          "classificacao da posse",
+          "definicao de possuidor",
+          "detencao",
+          "funcao social da posse",
+          "interversao da posse",
+          "manutencao de posse",
+          "natureza juridica da posse",
+          "perda da posse",
+          "posse",
+          "posse dos bens publicos",
+          "possessoria",
+          "reintegracao de posse",
+          "teorias da posse"
+        ]
+      },
+      "propriedade": {
+        "label": "3.Propriedade",
+        "terms": [
+          "caracteristicas da propriedade",
+          "definicao de propriedade",
+          "estrutura da propriedade",
+          "formas de aquisicao da propriedade",
+          "funcao social da propriedade",
+          "perda da propriedade",
+          "propriedade"
+        ]
+      },
+      "direito de superficie": {
+        "label": "4. Direito de Superfície",
+        "terms": [
+          "direito de preferencia",
+          "direito de superficie",
+          "direito de superficie e pessoas juridicas de direito publico interno",
+          "extincao do direito de superficie",
+          "forma de constituicao do direito de superficie",
+          "legislacao aplicavel",
+          "natureza do direito de superficie",
+          "questoes tributarias",
+          "transmissibilidade do direito de superficie"
+        ]
+      },
+      "direito de laje": {
+        "label": "5. Direito de Laje",
+        "terms": [
+          "deveres do lajeado",
+          "deveres dos lajearios",
+          "direito de laje",
+          "direitos do lajeado",
+          "direitos do lajeario",
+          "estrutura do direito real de laje",
+          "formas de constituicao do direito real de laje",
+          "formas de extincao do direito real de laje",
+          "questoes processuais"
+        ]
+      },
+      "direito de vizinhanca": {
+        "label": "6. Direito de Vizinhança",
+        "terms": [
+          "direito de vizinhanca",
+          "direitos de vizinhanca"
+        ]
+      },
+      "condominios": {
+        "label": "7. Condomínios",
+        "terms": [
+          "condominio de lotes",
+          "condominio edilicio",
+          "condominio em multipropriedade",
+          "condominio necessario",
+          "condominio voluntario",
+          "condominios",
+          "modalidades de condominio",
+          "vii deveres dos condominos e consequencias do seu inadimplemento"
+        ]
+      },
+      "direitos reais em coisa alheia": {
+        "label": "8. Direitos Reais em Coisa Alheia",
+        "terms": [
+          "direito real em coisa alheia de aquisicao",
+          "direito real em coisa alheia de fruicao",
+          "direito real em coisa alheia de garantia",
+          "direitos reais em coisa alheia"
+        ]
+      },
+      "alienacao fiduciaria": {
+        "label": "9. Alienação Fiduciária",
+        "terms": [
+          "alienacao fiduciaria",
+          "ato de constituicao da alienacao fiduciaria",
+          "bens imoveis",
+          "bens moveis",
+          "conceito de alienacao fiduciaria",
+          "desdobramento da posse",
+          "evolucao legislativa",
+          "objeto da alienacao fiduciaria"
+        ]
+      },
+      "responsabilidade civil responsabilidade civil": {
+        "label": "6. RESPONSABILIDADE CIVIL / 1.Responsabilidade civil",
+        "terms": [
+          "aa jurisprudencia e responsabilidade civil",
+          "base para a responsabilidade civil",
+          "casos de responsabilidade civil objetiva especial",
+          "classificacao dos fatos juridicos",
+          "clausula geral de responsabilidade civil por atividade de risco",
+          "culpa",
+          "culpa profissional",
+          "culpas concorrentes",
+          "dano material",
+          "dano moral",
+          "danos materiais",
+          "danos morais",
+          "dicotomias da responsabilidade civil",
+          "dolo",
+          "especies de culpa",
+          "fatos juridicos",
+          "fontes de dever",
+          "funcoes da responsabilidade civil",
+          "natureza da responsabilidade",
+          "nexo de causalidade",
+          "polemica do lucro ilegitimo",
+          "precaucao e prevencao face a insuficiencia da reparacao a posteriori",
+          "punitive damages",
+          "regras especiais de responsabilidade civil",
+          "requisitos para a caracterizacao do ato ilicito",
+          "responsabilidade civil",
+          "responsabilidade civil do estado",
+          "responsabilidade civil enriquecimento sem causa e lucro da intervencao",
+          "responsabilidade civil objetiva",
+          "responsabilidade penal",
+          "solidariedade como diretriz geral na sociedade do risco",
+          "um estudo detalhado"
+        ]
+      },
+      "direito das familias introducao direito das familias": {
+        "label": "7. DIREITO DAS FAMÍLIAS / 1.Introdução: Direito das famílias",
+        "terms": [
+          "direito das familias",
+          "especies de familia",
+          "principios do direito das familias"
+        ]
+      },
+      "casamento": {
+        "label": "2.Casamento",
+        "terms": [
+          "capacidade do casamento",
+          "casamento",
+          "casamento putativo",
+          "causas suspensivas para o casamento",
+          "dissolucao da sociedade conjugal e do vinculo conjugal",
+          "efeitos do casamento",
+          "impedimentos matrimoniais",
+          "jurisprudencias correlatas",
+          "processo de habilitacao",
+          "provas do casamento",
+          "requisitos de existencia e validade do casamento",
+          "tipos de casamento"
+        ]
+      },
+      "regime de bens": {
+        "label": "3.Regime de bens",
+        "terms": [
+          "atipicidade do regime de bens",
+          "jurisprudencias correla",
+          "outorga conjugal artigo 1647 cc 546",
+          "pacto antenupcial",
+          "principio da mutabilidade justificada",
+          "regime de bens"
+        ]
+      },
+      "parentesco": {
+        "label": "4.Parentesco",
+        "terms": [
+          "origens de parentesco artigo 1591 e seguintes do cc",
+          "parentesco"
+        ]
+      },
+      "filiacao": {
+        "label": "5.Filiação",
+        "terms": [
+          "criterios para atribuicao do status de filho",
+          "filiacao",
+          "filiacao presumida"
+        ]
+      },
+      "acao negatoria de paternidade": {
+        "label": "6.Ação negatória de paternidade",
+        "terms": [
+          "acao negatoria de paternidade",
+          "forma de obtencao da acao negatoria de paternidade",
+          "reconhecimento de filhos quando nao ha presuncao legal"
+        ]
+      },
+      "filiacao socioafetiva": {
+        "label": "7. Filiação socioafetiva",
+        "terms": [
+          "caso pratico",
+          "filiacao socioafetiva",
+          "filiacao socioafetiva apos a morte da mae ou pai",
+          "forma de estabelecimento",
+          "multiparentalidade",
+          "regulamentacao do cnj sobre filiacao socioafetiva",
+          "sumulas correlatas"
+        ]
+      },
+      "obrigacao alimentar": {
+        "label": "8.Obrigação alimentar",
+        "terms": [
+          "alimentos gravidicos",
+          "artigo 1697 cc 585 586",
+          "aspectos processuais da acao de alimentos",
+          "casamento e uniao estavel",
+          "classificacoes dos alimentos",
+          "fim da pensao alimenticia",
+          "obrigacao alimentar",
+          "observacoes relevantes",
+          "parentes obrigados a prestar alimentos artigo 1696 cc",
+          "pensao alimenticia",
+          "relacoes que geram obrigacao alimentar",
+          "requerimento de alimentos pelo idoso",
+          "sumulas e jurisprudencia correlatas",
+          "transmissao de obrigacao alimentar aos herdeiros"
+        ]
+      },
+      "bem de familia legal": {
+        "label": "9.Bem de família legal",
+        "terms": [
+          "artigo 3",
+          "bem de familia impenhoravel",
+          "bem de familia legal",
+          "conceito de bem de familia impenhoravel",
+          "excecoes em relacao a impenhorabilidade do imovel residencial",
+          "hipotese de pessoa fisica que e socia de uma pessoa juridica",
+          "hipoteses de penhora do imovel",
+          "imovel luxuoso",
+          "imovel vazio",
+          "informativo 543 stj",
+          "protecao do direito social",
+          "sumulas e jurisprudencia correlatas",
+          "vaga de garagem com matricula propria"
+        ]
+      },
+      "autoridade parental poder familiar": {
+        "label": "10.Autoridade parental / poder familiar",
+        "terms": [
+          "aspecto patrimonial do poder familiar",
+          "atributos que decorrem do poder familiar",
+          "autoridade parental",
+          "como se extingue o poder familiar",
+          "poder familiar",
+          "suspensao do poder familiar"
+        ]
+      },
+      "guarda de filhos": {
+        "label": "11.Guarda de filhos",
+        "terms": [
+          "guarda alternada",
+          "guarda de filhos",
+          "guarda unilateral",
+          "jurisprudencia correlata",
+          "observacoes importantes",
+          "regra no caso de guarda de filhos"
+        ]
+      },
+      "uniao estavel": {
+        "label": "12.União estável",
+        "terms": [
+          "casamento ou uniao estavel 677",
+          "caso concreto",
+          "contrato de namoro",
+          "pressupostos e requisitos para consolidacao da uniao estavel",
+          "sumulas e jurisprudencia",
+          "uniao estavel",
+          "unioes estaveis paralelas ou simultaneas"
+        ]
+      },
+      "curatela": {
+        "label": "13.Curatela",
+        "terms": [
+          "acao para fixacao dos limites da curatela",
+          "curador",
+          "curatela",
+          "curatela compartilhada",
+          "estatuto da pessoa com deficiencia",
+          "extensao da curatela",
+          "interesses patrimoniais e negociais",
+          "legitimados para instituir curatela",
+          "objeto da curatela",
+          "pessoas submetidas a curatela"
+        ]
+      },
+      "tomada de decisao apoiada": {
+        "label": "14.Tomada de decisão apoiada",
+        "terms": [
+          "quando sera aplicada",
+          "tomada de decisao apoiada"
+        ]
+      },
+      "alienacao parental690": {
+        "label": "15.Alienação parental690",
+        "terms": [
+          "alienacao parental",
+          "alienacao parental quando o idoso e a vitima",
+          "atos considerados alienacao parental",
+          "penalidades aplicadas"
+        ]
+      },
+      "tutela": {
+        "label": "16.Tutela",
+        "terms": [
+          "artigo 1765 do cc",
+          "escusa de tutela",
+          "especies de tutela",
+          "extincao da tutela",
+          "hipoteses de instituicao da tutela artigo 1728 cc",
+          "impedimentos para exercer tutela",
+          "prazo da tutela",
+          "principio da unidade e indivisibilidade da tutela",
+          "tutela"
+        ]
+      },
+      "direito das sucessoes introducao direito sucessorio": {
+        "label": "8. DIREITO DAS SUCESSÕES / 1.Introdução: Direito Sucessório",
+        "terms": [
+          "conceito da regra",
+          "direito das sucessoes",
+          "direito sucessorio",
+          "especies de sucessoes",
+          "momento da abertura da sucessao",
+          "principio da saisine",
+          "sucessao legitima",
+          "sucessao por vontade de lei"
+        ]
+      },
+      "cessao de direitos hereditarios": {
+        "label": "2.Cessão de direitos hereditários",
+        "terms": [
+          "cessao de direitos hereditarios",
+          "cessao ineficaz",
+          "direito de preferencia",
+          "disposicao ineficaz",
+          "formalidade essencial e legal"
+        ]
+      },
+      "vocacao hereditaria": {
+        "label": "3.Vocação hereditária",
+        "terms": [
+          "vocacao hereditaria",
+          "vocacao hereditaria daquele que ainda nao foi concebido",
+          "vocacao hereditaria e direito sucessorio do nascituro"
+        ]
+      },
+      "capacidade testamentaria passiva": {
+        "label": "4.Capacidade testamentária passiva",
+        "terms": [
+          "capacidade testamentaria passiva"
+        ]
+      },
+      "heranca jacente e heranca vacante": {
+        "label": "5.Herança jacente e herança vacante",
+        "terms": [
+          "heranca jacente",
+          "heranca jacente e heranca vacante",
+          "heranca vacante"
+        ]
+      },
+      "aceitacao e renuncia a heranca": {
+        "label": "6.Aceitação e renúncia à herança",
+        "terms": [
+          "aceitacao da heranca",
+          "aceitacao e renuncia a heranca",
+          "renuncia da heranca"
+        ]
+      },
+      "peticao de heranca": {
+        "label": "7. Petição de herança",
+        "terms": [
+          "hipoteses de cabimento",
+          "objetivos da peticao de heranca",
+          "peticao de heranca",
+          "prazo para ajuizamento da peticao de heranca",
+          "responsabilidade do herdeiro aparente",
+          "terceiro adquirente"
+        ]
+      },
+      "ordem de vocacao hereditaria na sucessao legitima": {
+        "label": "8.Ordem de vocação hereditária na sucessão legítima",
+        "terms": [
+          "ascendentes",
+          "classes de herdeiros na sucessao legitima",
+          "colaterais ate o 4 quarto grau",
+          "companheiro",
+          "conjuge",
+          "descendentes",
+          "ordem de vocacao hereditaria na sucessao legitima"
+        ]
+      },
+      "deserdacao e indignidade": {
+        "label": "9.Deserdação e Indignidade",
+        "terms": [
+          "aspectos comuns",
+          "deserdacao",
+          "deserdacao e indignidade",
+          "indignidade",
+          "quadro sistematico"
+        ]
+      },
+      "sucessao testamentaria": {
+        "label": "10.Sucessão testamentária",
+        "terms": [
+          "reducao das disposicoes testamentarias",
+          "sucessao testamentaria",
+          "testamento eficaz"
+        ]
+      },
+      "colacao": {
+        "label": "11.Colação",
+        "terms": [
+          "colacao",
+          "pessoas que devem colacionar"
+        ]
+      },
+      "fideicomisso747": {
+        "label": "12.Fideicomisso747",
+        "terms": [
+          "especies de fideicomisso",
+          "fideicomisso"
+        ]
+      },
+      "doacao inoficiosa": {
+        "label": "13.Doação inoficiosa",
+        "terms": [
+          "acao de nulidade da doacao",
+          "calculo da doacao",
+          "conceito de doacao inoficiosa",
+          "doacao inoficiosa",
+          "doacao inoficiosa aos herdeiros necessarios",
+          "doacao inoficiosa aos terceiros"
+        ]
+      }
+    },
+    "constitucional": {
+      "teorias da constituicao": {
+        "label": "1.Teorias da Constituição",
+        "terms": [
+          "constitucionalismo",
+          "teorias da constituicao"
+        ]
+      },
+      "direito constitucional e constituicao": {
+        "label": "2.Direito Constitucional e Constituição",
+        "terms": [
+          "direito constitucional e constituicao"
+        ]
+      },
+      "classificacao das constituicoes": {
+        "label": "3.Classificação das Constituições",
+        "terms": [
+          "caracteristicas das constituicoes brasileiras",
+          "classificacao conforme diferentes criterios",
+          "classificacao da constituicao federal de 1988",
+          "classificacao das constituicoes",
+          "classificacao das constituicoes conforme seu papel juridico",
+          "constituicao federal de 1988",
+          "constituicoes",
+          "constituicoes conforme seu papel juridico",
+          "outra classificacao"
+        ]
+      },
+      "poder constituinte": {
+        "label": "4.Poder Constituinte",
+        "terms": [
+          "mutacao constitucional",
+          "poder constituinte",
+          "poder constituinte derivado",
+          "poder constituinte derivado decorrente",
+          "poder constituinte derivado reformador",
+          "poder constituinte originario"
+        ]
+      },
+      "normas constitucionais": {
+        "label": "5.Normas constitucionais",
+        "terms": [
+          "classificacao das normas quanto a eficacia",
+          "classificacao das normas quanto a vocacao",
+          "normas constitucionais",
+          "normas constitucionais especiais",
+          "normas quanto a eficacia",
+          "normas quanto a vocacao",
+          "questoes praticas relacionadas ao poder constituinte",
+          "regras e principios"
+        ]
+      },
+      "hermeneutica e interpretacao constitucional": {
+        "label": "6.Hermenêutica e interpretação constitucional",
+        "terms": [
+          "ato de interpretar",
+          "hermeneutica e interpretacao constitucional",
+          "metodos especificos de interpretacao",
+          "patriotismo constitucional",
+          "sujeitos da interpretacao"
+        ]
+      },
+      "organizacao do estado": {
+        "label": "7.Organização do Estado",
+        "terms": [
+          "casos concretos envolvendo conflito de competencia",
+          "consideracoes finais sobre a reparticao de competencias e o federalismo",
+          "distrito federal",
+          "estados membros",
+          "federacao e covid 19",
+          "municipios",
+          "organizacao do estado",
+          "reparticao de competencias",
+          "territorios",
+          "uniao federal"
+        ]
+      },
+      "intervencao": {
+        "label": "8.Intervenção",
+        "terms": [
+          "intervencao",
+          "intervencao estadual",
+          "intervencao federal"
+        ]
+      },
+      "organizacao dos poderes": {
+        "label": "9.Organização dos Poderes",
+        "terms": [
+          "organizacao dos poderes",
+          "separacao dos poderes"
+        ]
+      },
+      "poder legislativo atribuicoes e estrutura": {
+        "label": "10.Poder Legislativo: atribuições e estrutura",
+        "terms": [
+          "atribuicoes do poder legislativo",
+          "atribuicoes e estrutura",
+          "funcionamento do poder legislativo",
+          "funcoes atipicas",
+          "funcoes tipicas",
+          "poder legislativo"
+        ]
+      },
+      "poder legislativo comissoes parlamentares de inquerito cpi": {
+        "label": "11.Poder Legislativo: Comissões Parlamentares de Inquérito (CPI)",
+        "terms": [
+          "aspectos fundamentais",
+          "comissoes parlamentares de inquerito cpi",
+          "poder legislativo"
+        ]
+      },
+      "poder legislativo parlamentares": {
+        "label": "12.Poder Legislativo: parlamentares",
+        "terms": [
+          "aspectos relacionados ao mandato",
+          "parlamentares",
+          "poder legislativo"
+        ]
+      },
+      "poder legislativo funcao fiscalizatoria": {
+        "label": "13.Poder Legislativo: função fiscalizatória",
+        "terms": [
+          "funcao fiscalizatoria",
+          "poder legislativo"
+        ]
+      },
+      "poder legislativo processo legislativo": {
+        "label": "14.Poder Legislativo: processo legislativo",
+        "terms": [
+          "decretos legislativos e resolucoes",
+          "emenda constitucional",
+          "esquema do processo legislativo",
+          "leis delegadas",
+          "medidas provisorias",
+          "poder legislativo",
+          "processo legislativo"
+        ]
+      },
+      "poder executivo": {
+        "label": "15.Poder Executivo",
+        "terms": [
+          "administracao publica",
+          "poder executivo",
+          "poder executivo estadual e municipal",
+          "poder executivo federal",
+          "responsabilidade do presidente da republica",
+          "sistema parlamentarista",
+          "sistema presidencialista"
+        ]
+      },
+      "poder judiciario": {
+        "label": "16.Poder Judiciário",
+        "terms": [
+          "conselho nacional de justica",
+          "eleicao dos orgaos diretivos dos tribunais de justica 217",
+          "estatuto da magistratura",
+          "poder judiciario",
+          "precatorios",
+          "quinto constitucional"
+        ]
+      },
+      "funcoes essenciais a justica": {
+        "label": "17.Funções essenciais à Justiça",
+        "terms": [
+          "advocacia privada",
+          "advocacia publica",
+          "defensoria publica",
+          "funcoes essenciais a justica",
+          "ministerio publico"
+        ]
+      },
+      "defesa do estado e das instituicoes democraticas": {
+        "label": "18.Defesa do Estado e das instituições democráticas",
+        "terms": [
+          "defesa do estado e das instituicoes democraticas",
+          "estado de defesa art 136 da cf",
+          "estado de sitio arts 137 a 139 da cf",
+          "forcas armadas",
+          "seguranca publica"
+        ]
+      },
+      "controle de constitucionalidade introducao": {
+        "label": "19.Controle de Constitucionalidade: introdução",
+        "terms": [
+          "acao direta de inconstitucionalidade",
+          "arguicao de descumprimento de preceito fundamental",
+          "controle concentrado",
+          "controle concentrado principal de constitucionalidade",
+          "controle de constitucionalidade",
+          "controle de constitucionalidade difuso incidental",
+          "controle difuso",
+          "especies de inconstitucionalidades",
+          "estado de coisas inconstitucionais",
+          "fenomeno da inconstitucionalidade",
+          "modalidades de controle de constitucionalidade",
+          "sistemas de controle de constitucionalidade",
+          "teoria geral do controle de constitucionalidade"
+        ]
+      },
+      "controle concentrado acoes": {
+        "label": "20.Controle concentrado: ações",
+        "terms": [
+          "acao declaratoria de constitucionalidade adc",
+          "acao direta de inconstitucionalidade adi",
+          "acao direta de inconstitucionalidade por omissao ado",
+          "arguicao de descumprimento de preceito fundamental adpf",
+          "controle concentrado"
+        ]
+      },
+      "controle de constitucionalidade estadual": {
+        "label": "21.Controle de Constitucionalidade Estadual",
+        "terms": [
+          "acao direta de inconstitucionalidade",
+          "arguicao de descumprimento de preceito fundamental",
+          "controle concentrado",
+          "controle concentrado principal",
+          "controle de constitucionalidade",
+          "controle de constitucionalidade estadual",
+          "controle difuso",
+          "controle difuso incidental"
+        ]
+      },
+      "direitos fundamentais": {
+        "label": "22.Direitos Fundamentais",
+        "terms": [
+          "ambito de protecao dos direitos fundamentais",
+          "aplicacao e eficacia dos direitos fundamentais",
+          "classificacao dos direitos fundamentais",
+          "dimensoes objetiva e subjetiva dos direitos fundamentais",
+          "direitos fundamentais",
+          "relacoes especiais de sujeicao",
+          "teoria geral"
+        ]
+      },
+      "direitos fundamentais em especie": {
+        "label": "23.Direitos Fundamentais em espécie",
+        "terms": [
+          "direito a igualdade",
+          "direito a inviolabilidade do domicilio",
+          "direito a liberdade",
+          "direito a privacidade",
+          "direito a propriedade",
+          "direito a vida",
+          "direito de heranca",
+          "direitos autorais e propriedade intelectual",
+          "direitos fundamentais em especie",
+          "direitos fundamentais individuais"
+        ]
+      },
+      "garantias fundamentais": {
+        "label": "24.Garantias fundamentais",
+        "terms": [
+          "garantias fundamentais",
+          "remedios constitucionais",
+          "seguranca juridica"
+        ]
+      },
+      "direitos sociais": {
+        "label": "25.Direitos sociais",
+        "terms": [
+          "assistencia social",
+          "decisoes do stf sobre direitos sociais",
+          "direito a alimentacao",
+          "direito a cultura",
+          "direito a educacao",
+          "direito a moradia",
+          "direito a saude",
+          "direito a seguridade social",
+          "direito dos trabalhadores",
+          "direitos sociais",
+          "previdencia social",
+          "principio da vedacao ao retrocesso",
+          "teoria da reserva do possivel"
+        ]
+      },
+      "direitos politicos": {
+        "label": "26.Direitos políticos",
+        "terms": [
+          "alistamento",
+          "direitos politicos",
+          "direitos positivados",
+          "partidos politicos",
+          "perda e suspensao dos direitos politicos"
+        ]
+      },
+      "direitos da nacionalidade": {
+        "label": "27.Direitos da nacionalidade",
+        "terms": [
+          "brasileiros natos",
+          "brasileiros naturalizados",
+          "conflito de nacionalidades",
+          "criterios de nacionalidade",
+          "direitos da nacionalidade",
+          "especies de nacionalidade",
+          "perda da nacionalidade"
+        ]
+      }
+    },
+    "processo_civil": {
+      "neoconstitucionalismo e processo civil": {
+        "label": "1. Neoconstitucionalismo e Processo Civil",
+        "terms": [
+          "corrente procedimentalista ou substancialista",
+          "forca normativa da constituicao artigo 1 cpc",
+          "hermeneutica juridica",
+          "neoconstitucionalismo e processo civil",
+          "teoria das fontes"
+        ]
+      },
+      "fontes do direito processual civil lei processual no espaco e tempo": {
+        "label": "2.Fontes do Direito Processual Civil; lei processual no espaço e tempo",
+        "terms": [
+          "competencia para editar normas processuais civis",
+          "fontes do direito doutrina moderna",
+          "fontes do direito processual civil",
+          "fontes do direito processual civil doutrina tradicional",
+          "lei processual civil no espaco",
+          "lei processual civil no tempo",
+          "lei processual no espaco e tempo",
+          "non liquet",
+          "novas fontes"
+        ]
+      },
+      "objetivos do codigo de processo civil e normas fundamentais": {
+        "label": "3.Objetivos do Código de Processo Civil e normas fundamentais",
+        "terms": [
+          "normas fundamentais do processo civil artigo 1 15 cpc 11",
+          "objetivos do codigo de processo civil e normas fundamentais",
+          "objetivos principais do novo cpc"
+        ]
+      },
+      "jurisdicao": {
+        "label": "4.Jurisdição",
+        "terms": [
+          "caracteristicas da jurisdicao segundo daniel assumpcao",
+          "conceito de jurisdicao",
+          "equivalentes jurisdicionais",
+          "escopos da jurisdicao dinamarco",
+          "especies de jurisdicao",
+          "jurisdicao",
+          "limites da jurisdicao",
+          "principios da jurisdicao",
+          "teorias da jurisdicao",
+          "tutela jurisdicional"
+        ]
+      },
+      "competencia": {
+        "label": "5.Competência",
+        "terms": [
+          "casos da jurisprudencia sobre competencia",
+          "classificacao da competencia",
+          "competencia da justica do trabalho ou justica comum",
+          "competencia da justica federal",
+          "competencia do stj",
+          "competencia no estatuto do idoso e acao civil publica",
+          "competencias do stf",
+          "cooperacao nacional",
+          "criterios determinativos de competencia 71",
+          "fixacao modificacao e conflito de competencias",
+          "forum shopping",
+          "passos para verificar juizo competente",
+          "verificacao da competencia territorial ou de foro",
+          "verificacao de competencia do trf ou tj"
+        ]
+      },
+      "acao": {
+        "label": "6.Ação",
+        "terms": [
+          "acepcoes do conceito de acao didier",
+          "classificacao da acao",
+          "condicoes da acao",
+          "demanda autodeterminada",
+          "demanda heterodeterminada",
+          "elementos da acao",
+          "evolucao historica do direito de acao",
+          "pressupostos basicos"
+        ]
+      },
+      "processo": {
+        "label": "7. Processo",
+        "terms": [
+          "classificacao dos processos",
+          "conceitos de processo",
+          "mitos sobre pressupostos processuais didier",
+          "pressupostos de validade do processo",
+          "pressupostos existenciais processuais 126",
+          "pressupostos negativos nao podem existir no processo",
+          "processo autos",
+          "processo e procedimento"
+        ]
+      },
+      "deveres das partes e procuradores": {
+        "label": "8.Deveres das partes e procuradores",
+        "terms": [
+          "ato atentatorio a dignidade da justica",
+          "atos de litigancia de ma fe",
+          "custas taxas emolumentos multas e honorarios",
+          "despesas processuais",
+          "deveres das partes",
+          "deveres das partes e procuradores",
+          "pressupostos iniciais para entender os deveres das partes"
+        ]
+      },
+      "procuradores das partes": {
+        "label": "9.Procuradores das Partes",
+        "terms": [
+          "procuracao",
+          "procuradores das partes",
+          "substabelecimento"
+        ]
+      },
+      "gratuidade da justica": {
+        "label": "10.Gratuidade da Justiça",
+        "terms": [
+          "assistencia judiciaria",
+          "assistencia juridica",
+          "beneficiarios da gratuidade da justica",
+          "conceito de gratuidade da justica",
+          "efeitos da concessao da gratuidade",
+          "gratuidade da justica",
+          "impugnacao a gratuidade da justica",
+          "objeto da gratuidade da justica",
+          "requerimento da gratuidade"
+        ]
+      },
+      "sujeitos do processo": {
+        "label": "11.Sujeitos do processo",
+        "terms": [
+          "analise dos sujeitos do processo",
+          "sujeitos do processo"
+        ]
+      },
+      "litisconsorcio": {
+        "label": "12.Litisconsórcio",
+        "terms": [
+          "andamento do processo",
+          "classificacao do litisconsorcio",
+          "conceito iniciais",
+          "cumulacao de pedidos",
+          "litisconsorcio",
+          "litisconsorcio passivo entre os entes federativos no caso de direito a saude",
+          "modalidades de litisconsorcio",
+          "possibilidade de formacao de litisconsorcio ativo necessario",
+          "prazo em dobro",
+          "quais os vicios da ausencia do litisconsorcio ativo necessario",
+          "recursos e litisconsorcio",
+          "relacao dos litisconsorte",
+          "revelia e litisconsorcio"
+        ]
+      },
+      "intervencao de terceiros introducao": {
+        "label": "13.Intervenção de terceiros: introdução",
+        "terms": [
+          "cabimento da intervencao de terceiros",
+          "classificacao de terceiros",
+          "conceito de terceiros",
+          "controle pelo magistrado da intervencao de terceiros",
+          "efeitos da intervencao de terceiros",
+          "especies de intervencao de terceiros",
+          "fundamentos intervencao de terceiros",
+          "intervencao de terceiros",
+          "intervencao de terceiros atipicas",
+          "vedacoes a intervencao de terceiros"
+        ]
+      },
+      "intervencao de terceiros assistencia": {
+        "label": "14.Intervenção de terceiros: assistência",
+        "terms": [
+          "alienacao de coisa litigiosa artigo 109 cpc 264",
+          "assistencia",
+          "efeitos da coisa julgada artigo 123 cpc 263",
+          "especies de assistencia",
+          "intervencao de terceiros"
+        ]
+      },
+      "intervencao anomala": {
+        "label": "15.Intervenção anômala",
+        "terms": [
+          "aspectos essenciais",
+          "intervencao anomala"
+        ]
+      },
+      "intervencao de terceiros amicus curiae": {
+        "label": "16.Intervenção de terceiros: amicus curiae",
+        "terms": [
+          "amicus curiae",
+          "amicus curiae e parte",
+          "ate quando o amicus curiae pode entrar no processo",
+          "cabimento do amicus curiae",
+          "intervencao de terceiros",
+          "natureza juridica do amicus curiae",
+          "poderes do amicus curiae"
+        ]
+      },
+      "intervencao de terceiros incidente de desconsideracao da personalidade juridica": {
+        "label": "17.Intervenção de terceiros: incidente de desconsideração da personalidade jurídica",
+        "terms": [
+          "cabimento do incidente de desconsideracao da personalidade juridica",
+          "desconsideracao da personalidade juridica",
+          "desconsideracao indireta e expansiva",
+          "desconsideracao inversa da personalidade juridica",
+          "incidente de desconsideracao",
+          "incidente de desconsideracao da personalidade juridica",
+          "intervencao de terceiros",
+          "procedimento do incidente de desconsideracao da personalidade juridica",
+          "requisitos para a desconsideracao da personalidade juridica no codigo civil",
+          "teoria menor da desconsideracao",
+          "teorias da desconsideracao da personalidade juridica"
+        ]
+      },
+      "intervencao de terceiros chamamento ao processo": {
+        "label": "18.Intervenção de terceiros: chamamento ao processo",
+        "terms": [
+          "analise do artigo 1698 cc",
+          "chamamento ao processo",
+          "chamamento ao processo e codigo de defesa do consumidor cdc 288",
+          "intervencao de terceiros",
+          "qual a posicao do chamado ao processo"
+        ]
+      },
+      "intervencao de terceiros denunciacao da lide": {
+        "label": "19.Intervenção de terceiros: Denunciação da Lide",
+        "terms": [
+          "cabimento da denunciacao da lide artigo 125 cpc",
+          "denunciacao da lide",
+          "intervencao de terceiros",
+          "jurisprudencias relevantes",
+          "qual a posicao do denunciado"
+        ]
+      },
+      "atos processuais conceitos principios negocios juridicos": {
+        "label": "20. Atos processuais: conceitos, princípios, negócios jurídicos.",
+        "terms": [
+          "atos processuais",
+          "calendario processual",
+          "conceitos principios negocios juridicos",
+          "elementos do negocio juridico",
+          "negocio juridico processual",
+          "principios dos atos processuais",
+          "regras interpretativas dos negocios juridicos"
+        ]
+      },
+      "atos das partes e do juiz forma e tempo dos atos processuais": {
+        "label": "21.Atos das partes e do juiz: forma e tempo dos atos processuais",
+        "terms": [
+          "atos das partes e do juiz",
+          "atos do escrivao e chefe de secretaria",
+          "atos praticados pelo juiz",
+          "comunicacao dos atos processuais",
+          "forma e tempo dos atos processuais",
+          "lugar dos atos do processo",
+          "prazos processuais",
+          "preclusao dos atos processuais",
+          "tempo dos atos processuais"
+        ]
+      },
+      "comunicacao dos atos citacao e intimacao": {
+        "label": "22.Comunicação dos atos: Citação e Intimação",
+        "terms": [
+          "citacao direta",
+          "citacao e intimacao",
+          "citacao e intimacao podem ser feitas por whatsapp",
+          "citacao indireta",
+          "citacao ordenada por juiz incompetente",
+          "comunicacao dos atos",
+          "efeitos processuais e materiais da citacao art 240 cpc 360",
+          "intimacao",
+          "local e tempo da citacao",
+          "modalidades de citacao",
+          "modalidades de citacao e canais de intimacao",
+          "questoes importantes sobre citacao e intimacao"
+        ]
+      },
+      "comunicacao dos atos cartas": {
+        "label": "23. Comunicação dos atos: cartas",
+        "terms": [
+          "comunicacao dos atos",
+          "especies de cartas"
+        ]
+      },
+      "invalidades processuais": {
+        "label": "24.Invalidades processuais",
+        "terms": [
+          "defeito e diferente de sancao",
+          "dispositivos legais aplicaveis 400",
+          "escada ponteana",
+          "invalidades processuais",
+          "principios que regem a invalidade"
+        ]
+      },
+      "tutela provisoria i tutelas provisorias": {
+        "label": "25. Tutela provisória / i.Tutelas provisórias",
+        "terms": [
+          "competencia para julgar a tutela provisoria",
+          "determinacao da medida que considerar adequada para efetivacao da tutela provisoria",
+          "discricionariedade e fundamentacao da tutela provisoria",
+          "divisao das tutelas de urgencia",
+          "divisoes das tutelas provisorias",
+          "estudo da tutela de evidencia",
+          "estudo da tutela de urgencia",
+          "estudo da tutela de urgencia antecipada antecedente",
+          "estudo da tutela de urgencia cautelar antecedente",
+          "juiz pode voltar atras em relacao a uma tutela concedida",
+          "legitimidade para requerer a tutela provisoria",
+          "pagamento de custas da tutela provisoria",
+          "precariedade da tutela provisoria",
+          "tutela de evidencia",
+          "tutela de urgencia",
+          "tutela de urgencia antecipada antecedente",
+          "tutela de urgencia cautelar antecedente",
+          "tutela provisoria",
+          "tutela provisoria contra a fazenda",
+          "tutelas provisorias"
+        ]
+      },
+      "formacao suspensao e extincao do processo": {
+        "label": "26.Formação, Suspensão e extinção do processo",
+        "terms": [
+          "como forma o processo",
+          "extincao do processo",
+          "formacao suspensao e extincao do processo",
+          "suspensao do processo"
+        ]
+      },
+      "procedimento comum requisitos da peticao inicial e emenda": {
+        "label": "27.Procedimento Comum: requisitos da petição inicial e emenda",
+        "terms": [
+          "aditamento e alteracao do pedido",
+          "despacho para citar o reu",
+          "emenda da inicial",
+          "indeferimento da peticao inicial",
+          "procedimento comum",
+          "requisitos da peticao inicial",
+          "requisitos da peticao inicial e emenda"
+        ]
+      },
+      "audiencia de conciliacao e mediacao": {
+        "label": "28.Audiência de Conciliação e mediação",
+        "terms": [
+          "audiencia de conciliacao e mediacao"
+        ]
+      },
+      "defesa classificacoes e contestacao": {
+        "label": "29.Defesa: classificações e contestação",
+        "terms": [
+          "classificacoes das defesas",
+          "classificacoes e contestacao",
+          "contestacao",
+          "reconvencao",
+          "revelia"
+        ]
+      },
+      "providencia preliminares e extincao julgamento antecipado do merito total e parcial": {
+        "label": "30.Providência preliminares e extinção, julgamento antecipado do mérito total e parcial",
+        "terms": [
+          "julgamento do processo no estado em que se encontre",
+          "providencia preliminares e extincao julgamento antecipado do merito total e parcial",
+          "providencias preliminares"
+        ]
+      },
+      "saneamento do processo": {
+        "label": "31.Saneamento do Processo",
+        "terms": [
+          "saneamento do processo"
+        ]
+      },
+      "audiencia de instrucao e julgamento": {
+        "label": "32.Audiência de Instrução e Julgamento",
+        "terms": [
+          "audiencia de instrucao e julgamento"
+        ]
+      },
+      "teoria geral das provas": {
+        "label": "33.Teoria Geral das Provas",
+        "terms": [
+          "classificacao das provas",
+          "destinatario da prova",
+          "direito constitucional a producao de provas",
+          "finalidade das provas",
+          "hipotese de desnecessidade de provas",
+          "objeto da prova",
+          "onus da prova",
+          "poder instrutorio do juiz",
+          "presuncoes",
+          "prova do direito",
+          "prova emprestada",
+          "prova ilicita",
+          "sistema de valoracao das provas",
+          "standards probatorios",
+          "teoria geral das provas",
+          "verdade das provas"
+        ]
+      },
+      "producao antecipada de provas": {
+        "label": "34.Produção antecipada de provas",
+        "terms": [
+          "producao antecipada de provas"
+        ]
+      },
+      "meios de prova em especie": {
+        "label": "35.Meios de Prova em espécie",
+        "terms": [
+          "ata notarial",
+          "confissao",
+          "depoimento pessoal",
+          "inspecao judicial ou ocular",
+          "meios de prova em especie",
+          "prova documental",
+          "prova pericial",
+          "prova testemunhal"
+        ]
+      },
+      "fase decisoria sentenca": {
+        "label": "36.Fase decisória: sentença",
+        "terms": [
+          "capitulos da sentenca",
+          "classificacao da sentenca",
+          "conceito de sentenca",
+          "efeitos da sentenca",
+          "elementos da sentenca",
+          "fase decisoria",
+          "fatos supervenientes",
+          "principio da congruencia",
+          "publicacao da sentenca e invariabilidade",
+          "sentenca determinativa",
+          "sentenca estrutural"
+        ]
+      },
+      "liquidacao da sentenca": {
+        "label": "37.Liquidação da Sentença",
+        "terms": [
+          "competencia da liquidacao",
+          "legitimidade para requerer liquidacao",
+          "liquidacao com dano zero",
+          "liquidacao da sentenca",
+          "liquidacao de sentenca e capitulos da decisao",
+          "liquidacao provisoria",
+          "principio da fidelidade ao titulo",
+          "processo de liquidacao autonomo",
+          "sobre a decisao que julga a liquidacao",
+          "tipos de liquidacao"
+        ]
+      },
+      "coisa julgada": {
+        "label": "38.Coisa Julgada",
+        "terms": [
+          "classificacao da coisa julgada",
+          "coisa julgada",
+          "coisa julgada secundum eventum litis",
+          "coisa julgada secundum eventum probationis",
+          "funcoes ou efeitos da coisa julgada",
+          "fundamento constitucional",
+          "imutabilidade da coisa julgada",
+          "limites subjetivos e objetivos da coisa julgada",
+          "pressupostos da coisa julgada"
+        ]
+      },
+      "fase executiva": {
+        "label": "39. Fase executiva",
+        "terms": [
+          "classificacao da execucao",
+          "competencia da execucao",
+          "execucao",
+          "fase executiva",
+          "fraude a execucao",
+          "fraude a execucao e desconsideracao da personalidade juridica",
+          "fraudes do devedor",
+          "impenhorabilidade",
+          "impenhorabilidade do bem de familia",
+          "intervencao de terceiros",
+          "outras responsabilidades",
+          "responsabilidade patrimonial",
+          "titulo executivo extrajudicial",
+          "titulos executivos judiciais"
+        ]
+      },
+      "cumprimento de sentenca": {
+        "label": "40.Cumprimento de Sentença",
+        "terms": [
+          "cumprimento de obrigacao de entregar coisa",
+          "cumprimento de sentenca",
+          "cumprimento definitivo de obrigacao de fazer",
+          "cumprimento definitivo de sentenca da obrigacao de pagar quantia",
+          "cumprimento provisorio de sentenca"
+        ]
+      },
+      "processo de execucao autonomo": {
+        "label": "41.Processo de Execução autônomo",
+        "terms": [
+          "aspectos fundamentais",
+          "execucao das obrigacoes",
+          "processo de execucao autonomo"
+        ]
+      },
+      "cumprimento de sentenca e processo de execucao aspectos gerais": {
+        "label": "42.Cumprimento de sentença e processo de execução: aspectos gerais",
+        "terms": [
+          "cumprimento de sentenca",
+          "cumprimento de sentenca e processo de execucao",
+          "prescricao intercorrente",
+          "processo de execucao de pagar quantia"
+        ]
+      },
+      "processo de execucao de alimentos nocoes gerais": {
+        "label": "43.Processo de Execução de alimentos: noções gerais",
+        "terms": [
+          "competencia para execucao de alimentos",
+          "processo de execucao de alimentos"
+        ]
+      },
+      "procedimento do cumprimento de sentenca de alimentos": {
+        "label": "44.Procedimento do cumprimento de sentença de alimentos",
+        "terms": [
+          "procedimento do cumprimento de sentenca de alimentos"
+        ]
+      },
+      "processo de execucao de alimentos": {
+        "label": "45.Processo de Execução de alimentos",
+        "terms": [
+          "processo de execucao de alimentos"
+        ]
+      },
+      "execucao contra a fazenda publica": {
+        "label": "46.Execução contra a Fazenda Pública",
+        "terms": [
+          "conceito de fazenda publica",
+          "cumprimento de sentenca contra a fazenda publica",
+          "execucao contra a fazenda publica",
+          "execucao fundada em titulo extrajudicial em face da fazenda publica",
+          "fazenda publica",
+          "panorama geral"
+        ]
+      },
+      "precedentes conceito efeitos e tecnicas de superacao": {
+        "label": "47.Precedentes- conceito, efeitos e técnicas de superação",
+        "terms": [
+          "aplicacao dos precedentes",
+          "conceito de jurisprudencia e sumula",
+          "conceito de precedentes",
+          "efeitos do precedente",
+          "jurisprudencia e sumula",
+          "precedentes",
+          "precedentes conceito efeitos e tecnicas de superacao",
+          "sistema de precedentes no brasil",
+          "tecnicas para nao seguir o precedente"
+        ]
+      },
+      "ordem dos processos nos tribunais": {
+        "label": "48.Ordem dos processos nos tribunais",
+        "terms": [
+          "distribuicao nos tribunais",
+          "fato superveniente a decisao recorrida e questao apreciavel de oficio",
+          "ordem dos processos nos tribunais",
+          "poderes do relator",
+          "sessao de julgamento",
+          "tecnica de ampliacao do colegiado",
+          "tecnica de complementacao de julgamento nao unanime"
+        ]
+      },
+      "incidente de resolucao de demandas repetitivas irdr": {
+        "label": "49.Incidente de Resolução de Demandas Repetitivas (IRDR)",
+        "terms": [
+          "incidente de resolucao de demandas repetitivas irdr",
+          "sujeitos que podem participar do incidente"
+        ]
+      },
+      "incidente de assuncao de competencia iac": {
+        "label": "50.Incidente de assunção de competência (IAC)",
+        "terms": [
+          "alguns apontamentos",
+          "incidente de assuncao de competencia iac"
+        ]
+      },
+      "incidente de arguicao de inconstitucionalidade": {
+        "label": "51.Incidente de arguição de inconstitucionalidade",
+        "terms": [
+          "incidente de arguicao de inconstitucionalidade"
+        ]
+      },
+      "homologacao de sentenca estrangeira": {
+        "label": "52.Homologação de Sentença Estrangeira",
+        "terms": [
+          "homologacao de sentenca estrangeira"
+        ]
+      },
+      "acao rescisoria823": {
+        "label": "53.Ação Rescisória823",
+        "terms": [
+          "acao rescisoria",
+          "apontamentos importantes",
+          "competencia acao rescisoria",
+          "pedido da acao rescisoria"
+        ]
+      },
+      "reclamacao": {
+        "label": "54.Reclamação",
+        "terms": [
+          "hipoteses de cabimento",
+          "reclamacao"
+        ]
+      },
+      "impugnacao as decisoes judiciais e sucedaneos recursais": {
+        "label": "55.Impugnação às decisões judiciais e sucedâneos recursais",
+        "terms": [
+          "impugnacao as decisoes judiciais e sucedaneos recursais",
+          "impugnacao as decisoes judiciais genero",
+          "suspensao de liminar suspensao de seguranca ou suspensao de sentenca 866"
+        ]
+      },
+      "recursos": {
+        "label": "56.Recursos",
+        "terms": [
+          "efeitos do recurso",
+          "honorarios recursais",
+          "juizo de admissibilidade e merito",
+          "recursos em especie",
+          "teoria da causa madura"
+        ]
+      },
+      "procedimentos especiais": {
+        "label": "57. Procedimentos especiais",
+        "terms": [
+          "acao de exigir contas",
+          "acao monitoria",
+          "consignacao em pagamento",
+          "embargos de terceiro",
+          "oposicao",
+          "procedimentos especiais"
+        ]
+      }
+    },
+    "processo_penal": {
+      "principios e sistemas processuais penais": {
+        "label": "1.Princípios e sistemas processuais penais",
+        "terms": [
+          "diferenca entre principios e regras",
+          "funcoes dos principios processuais penais",
+          "principios e sistemas processuais penais",
+          "principios processuais penais",
+          "regime juridico processual penal",
+          "sistemas processuais penais"
+        ]
+      },
+      "lei processual penal no tempo e no espaco": {
+        "label": "2.Lei processual penal no tempo e no espaço",
+        "terms": [
+          "lei processual penal no espaco",
+          "lei processual penal no tempo",
+          "lei processual penal no tempo e no espaco"
+        ]
+      },
+      "investigacao criminal": {
+        "label": "3.Investigação Criminal",
+        "terms": [
+          "investigacao criminal"
+        ]
+      },
+      "acao penal": {
+        "label": "4.Ação Penal",
+        "terms": [
+          "acao civil ex delicto",
+          "acao penal",
+          "acoes penais",
+          "aditamento da denuncia",
+          "classificacao das acoes penais",
+          "direito de acao",
+          "evolucao do processo",
+          "trilogia estrutural do processo"
+        ]
+      },
+      "competencia": {
+        "label": "5.Competência",
+        "terms": [
+          "criterios que fixam a competencia",
+          "formas de arguicao dos vicios de incompetencias"
+        ]
+      },
+      "questoes prejudiciais e processos incidentes": {
+        "label": "6.Questões prejudiciais e processos incidentes",
+        "terms": [
+          "conflitos de jurisdicao",
+          "incidente de falsidade",
+          "incidente de insanidade mental",
+          "medidas assecuratorias",
+          "questoes prejudiciais",
+          "questoes prejudiciais e processos incidentes",
+          "restituicao das coisas e bens apreendidos"
+        ]
+      },
+      "direito probatorio": {
+        "label": "7.Direito probatório",
+        "terms": [
+          "direito probatorio",
+          "meios de prova",
+          "principio da proporcionalidade e prova ilicita pro societate"
+        ]
+      },
+      "comunicacao dos atos processuais": {
+        "label": "8.Comunicação dos atos processuais",
+        "terms": [
+          "citacao",
+          "comunicacao dos atos processuais",
+          "intimacao e notificacao"
+        ]
+      },
+      "procedimentos processuais penais": {
+        "label": "9.Procedimentos Processuais Penais",
+        "terms": [
+          "procedimento comum",
+          "procedimento especial do tribunal do juri",
+          "procedimentos processuais penais"
+        ]
+      },
+      "sentenca penal e nulidades": {
+        "label": "10.Sentença penal e nulidades",
+        "terms": [
+          "nulidades",
+          "provimentos jurisdicionais",
+          "sentenca penal e nulidades"
+        ]
+      },
+      "recursos": {
+        "label": "11.Recursos",
+        "terms": [
+          "recursos em especie",
+          "teoria geral dos recursos"
+        ]
+      },
+      "acoes autonomas de impugnacao": {
+        "label": "12.Ações autônomas de impugnação",
+        "terms": [
+          "acoes autonomas de impugnacao",
+          "especies de acoes autonomas de impugnacao"
+        ]
+      },
+      "leis processuais penais especiais": {
+        "label": "13.Leis processuais penais especiais",
+        "terms": [
+          "lei de crimes organizados lei 12850",
+          "lei de drogas lei n 11343",
+          "lei do juizado especial criminal lei 9099",
+          "lei raul jungmann lei 15 358",
+          "leis processuais penais especiais",
+          "marco legal do combate ao crime organizado"
+        ]
+      },
+      "prisoes e medidas cautelares pessoais": {
+        "label": "14.Prisões e medidas cautelares pessoais",
+        "terms": [
+          "caracteristicas das medidas cautelares de natureza pessoal",
+          "principios que orientam as medidas cautelares de natureza pessoal",
+          "prisoes e medidas cautelares pessoais",
+          "requisitos para a aplicacao das medidas",
+          "tutela cautelar no processo penal"
+        ]
+      },
+      "prisao em flagrante": {
+        "label": "15.Prisão em flagrante",
+        "terms": [
+          "analise do artigo 309 do cpp",
+          "auto de prisao em flagrante apf x termo circunstanciado tco",
+          "especies de prisao em flagrante",
+          "etapas do flagrante",
+          "flagrante e ctb 9 503",
+          "flagrante forjado",
+          "flagrante retardado e acao controlada",
+          "formalidades do apf",
+          "lavratura do auto de prisao em flagrante apf",
+          "possibilidade de relaxamento da prisao pelo delegado",
+          "prisao em flagrante"
+        ]
+      },
+      "prisao preventiva": {
+        "label": "16.Prisão Preventiva",
+        "terms": [
+          "coleta obrigatoria de material genetico",
+          "compatibilidade da prisao preventiva com os regimes",
+          "custodia preventiva",
+          "decretacao da preventiva",
+          "especies de periculum libertatis",
+          "fundamentacao da prisao preventiva",
+          "hipoteses de admissibilidade da prisao preventiva",
+          "novas circunstancias que recomendam a preventiva art 310 5",
+          "periculosidade concreta e vedacao a gravidade abstrata",
+          "pressupostos hipoteses para decretacao de prisao preventiva",
+          "prisao preventiva"
+        ]
+      },
+      "prisao domiciliar": {
+        "label": "17.Prisão domiciliar",
+        "terms": [
+          "excecoes a concessao de prisao domiciliar art 318 a do cpp",
+          "hipoteses do art 318 cpp",
+          "prisao domiciliar"
+        ]
+      },
+      "aprofundamento cautelares diversas da prisao": {
+        "label": "18.Aprofundamento Cautelares diversas da prisão",
+        "terms": [
+          "aprofundamento cautelares diversas da prisao"
+        ]
+      },
+      "aprofundamento prisao temporaria": {
+        "label": "19.Aprofundamento Prisão Temporária",
+        "terms": [
+          "aprofundamento prisao temporaria",
+          "lei 7 960",
+          "lei 7960",
+          "prisao temporaria"
+        ]
+      },
+      "inquerito policial": {
+        "label": "20.Inquérito Policial",
+        "terms": [
+          "arquivamento",
+          "destinatario do inquerito policial",
+          "formas de instauracao inquerito",
+          "garantias do indiciado",
+          "indiciamento",
+          "inquerito policial",
+          "investigacao pelo ministerio publico",
+          "limitacao da analise tecnico juridica",
+          "policia investigativa",
+          "policia judiciaria",
+          "prazos para conclusao do inquerito",
+          "relatorio do inquerito",
+          "reparticao constitucional da seguranca publica",
+          "valor probatorio do inquerito",
+          "vicios do inquerito policial e sua interferencia no processo"
+        ]
+      },
+      "prisao temporaria": {
+        "label": "21.Prisão temporária",
+        "terms": [
+          "lei 7 960",
+          "lei 7960",
+          "prisao temporaria"
+        ]
+      },
+      "provas digitais no processo penal": {
+        "label": "22.Provas Digitais no Processo Penal",
+        "terms": [
+          "audiencias virtuais",
+          "cadeia de custodia digital",
+          "captacao de conversas telefonicas",
+          "definicao de prova digital",
+          "entre a privacidade individual e a investigacao criminal",
+          "evidencia digital",
+          "evidencias digitais",
+          "geracao de prova",
+          "julgados importantes envolvendo provas digitais",
+          "legislacao e jurisprudencia relevante",
+          "persecucao penal e novas tecnologias",
+          "prova digital",
+          "provas digitais",
+          "provas digitais no processo penal"
+        ]
+      },
+      "a introducao": {
+        "label": "a. Introdução",
+        "terms": []
+      },
+      "b o dilema juridico da coleta de provas digitais entre a": {
+        "label": "b. O Dilema Jurídico da Coleta de Provas Digitais: entre a",
+        "terms": [
+          "cadeia de custodia digital",
+          "entre a",
+          "evidencia digital",
+          "evidencias digitais",
+          "prova digital",
+          "provas digitais"
+        ]
+      },
+      "c legislacao e jurisprudencia relevante": {
+        "label": "c. Legislação e Jurisprudência Relevante",
+        "terms": [
+          "legislacao e jurisprudencia relevante"
+        ]
+      },
+      "d definicao de prova digital": {
+        "label": "d. Definição de prova digital",
+        "terms": [
+          "definicao de prova digital"
+        ]
+      },
+      "e geracao de prova": {
+        "label": "e. Geração de prova",
+        "terms": [
+          "geracao de prova"
+        ]
+      },
+      "f captacao de conversas telefonicas": {
+        "label": "f. Captação de conversas telefônicas",
+        "terms": [
+          "captacao de conversas telefonicas"
+        ]
+      },
+      "g julgados importantes envolvendo provas digitais": {
+        "label": "g. Julgados importantes envolvendo provas digitais",
+        "terms": [
+          "cadeia de custodia digital",
+          "evidencia digital",
+          "evidencias digitais",
+          "julgados importantes envolvendo provas digitais",
+          "prova digital",
+          "provas digitais"
+        ]
+      },
+      "h persecucao penal e novas tecnologias": {
+        "label": "h. Persecução Penal e Novas Tecnologias",
+        "terms": [
+          "persecucao penal e novas tecnologias"
+        ]
+      },
+      "i audiencias virtuais": {
+        "label": "i. Audiências virtuais",
+        "terms": [
+          "audiencias virtuais"
+        ]
+      }
+    },
+    "direitos_humanos": {
+      "teoria geral dos direitos humanos": {
+        "label": "1.Teoria Geral dos Direitos Humanos",
+        "terms": [
+          "caracteristicas dos direitos humanos",
+          "contexto historico do surgimento dos direitos humanos",
+          "diferenca entre direito e garantia",
+          "dignidade da pessoa humana",
+          "dimensoes dos direitos humanos",
+          "direitos humanos como principio regente das relacoes internacionais",
+          "eficacia horizontal e vertical dos direitos humanos",
+          "historico dos direitos humanos de 1 geracao",
+          "historico dos direitos humanos de 2 geracao e 3 geracao",
+          "instrumentos para interpretar os direitos humanos",
+          "limitacao dos direitos humanos",
+          "relacao entre o estado e individuo no contexto dos direitos humanos",
+          "teoria geral dos direitos humanos",
+          "teorias de legitimacao dos direitos humanos",
+          "titularidade dos direitos humanos"
+        ]
+      },
+      "grupos vulneraveis": {
+        "label": "2.Grupos Vulneráveis",
+        "terms": [
+          "comunidades tradicionais",
+          "criancas e adolescentes",
+          "grupos vulneraveis",
+          "idosos",
+          "lgbtqia",
+          "mecanismo de protecao",
+          "mulheres",
+          "pessoas com deficiencia",
+          "povos indigenas",
+          "refugiados"
+        ]
+      },
+      "constituicao e direitos humanos": {
+        "label": "3.Constituição e Direitos Humanos",
+        "terms": [
+          "aplicacao imediata das normas contidas em tratados internacionais",
+          "artigo 5 direitos como clausulas petreas",
+          "constituicao e direitos humanos",
+          "denuncia de tratado internacional de direitos humanos em face do direito brasileiro",
+          "deslocamento de competencia para a justica federal",
+          "incorporacao dos tratados internacionais"
+        ]
+      },
+      "protecao internacional de direitos humanos": {
+        "label": "4.Proteção Internacional de Direitos Humanos",
+        "terms": [
+          "acontecimento historico definitivo",
+          "fiscalizacao do cumprimento das obrigacoes",
+          "organizacao das nacoes unidas",
+          "precedentes historicos",
+          "protecao internacional de direitos humanos",
+          "responsabilidade internacional dos estados",
+          "sistema internacional de protecao dos direitos humanos",
+          "tribunal de nuremberg"
+        ]
+      },
+      "sistema universal de direitos humanos ou sistema global": {
+        "label": "5.Sistema Universal de Direitos Humanos ou Sistema Global",
+        "terms": [
+          "estudo da dudh",
+          "sistema universal de direitos humanos ou sistema global"
+        ]
+      },
+      "principais documentos globais de protecao dos direitos humanos": {
+        "label": "6.Principais Documentos Globais de Proteção dos Direitos Humanos",
+        "terms": [
+          "codigo de conduta para os funcionarios responsaveis pela aplicacao da lei",
+          "convencao de merida convencao das nacoes unidas de combate a corrupcao",
+          "convencao para prevencao e punicao do crime de genocidio",
+          "convencao sobre a diversidade biologica",
+          "convencao sobre a eliminacao de todas as formas de discriminacao racial",
+          "convencao sobre os direitos da crianca",
+          "declaracao das nacoes unidas sobre os direitos dos povos indigenas",
+          "principais documentos globais de protecao dos direitos humanos"
+        ]
+      },
+      "sistema interamericano de direitos humanos": {
+        "label": "7.Sistema Interamericano de Direitos Humanos",
+        "terms": [
+          "conceito e consideracoes iniciais",
+          "convencao americana sobre direitos humanos",
+          "declaracao americana dos direitos e deveres do homem",
+          "evolucao historica da criacao do sistema",
+          "monitoramento do sistema interamericano de direitos humanos",
+          "protocolo de sao salvador",
+          "sistema interamericano de direitos humanos"
+        ]
+      },
+      "comissao interamericana de direitos humanos cidh": {
+        "label": "8. Comissão Interamericana de Direitos Humanos (CIDH)",
+        "terms": [
+          "casos brasileiros perante a cidh",
+          "comissao interamericana de direitos humanos cidh",
+          "composicao e mandato",
+          "funcoes da cidh",
+          "institucionalizacao da cidh",
+          "medidas cautelares",
+          "outros conceitos que formam seu trabalho",
+          "periodo de sessoes",
+          "procedimento perante a cidh 4 fases",
+          "quorum de deliberacao",
+          "regime de impedimentos",
+          "regime de incompatibilidades",
+          "sistema de peticao perante a cidh",
+          "tres pilares da cidh"
+        ]
+      },
+      "corte interamericana de direitos humanos": {
+        "label": "9.Corte Interamericana de Direitos Humanos",
+        "terms": [
+          "casos brasileiros perante a corte idh",
+          "composicao da corte idh",
+          "corte interamericana de direitos humanos",
+          "formacao de precedentes na corte idh",
+          "jurisdicao consultiva da corte interamericana de direitos humanos",
+          "jurisdicao contenciosa da corte interamericana de direitos humanos",
+          "medidas de urgencia no sistema interamericano",
+          "procedimento contencioso da corte idh",
+          "regime juridico"
+        ]
+      },
+      "tribunal penal internacional": {
+        "label": "10.Tribunal Penal Internacional",
+        "terms": [
+          "analise do julgamento no tpi",
+          "competencia e jurisdicao",
+          "conceito e natureza do tribunal penal internacional",
+          "crimes julgados pelo tpi",
+          "diferenciacao de outras cortes internacionais",
+          "elementos processuais",
+          "historico e justificativa de criacao",
+          "investigacoes no ambito do tpi",
+          "organizacao do tribunal",
+          "panorama global de investigacoes do tpi atualizado ate 09",
+          "penas e ordens de prisao",
+          "recursos e revisao no tpi",
+          "tribunal penal internacional"
+        ]
+      },
+      "educacao em direitos humanos": {
+        "label": "11.Educação em Direitos Humanos",
+        "terms": [
+          "educacao em direitos humanos",
+          "lei de diretrizes e bases da educacao lei 9 394",
+          "pndh e sua epoca politica",
+          "politica nacional de direitos humanos pndh",
+          "programas nacionais de direitos humanos"
+        ]
+      }
+    },
+    "crianca_adolescente": {
+      "introducao": {
+        "label": "1. Introdução",
+        "terms": [
+          "criterio de competencia da lei n 8 069",
+          "fundamento constitucional do estatuto da crianca e do adolescente",
+          "protecao integral"
+        ]
+      },
+      "doutrina da situacao irregular e doutrina da protecao integral": {
+        "label": "2.Doutrina da situação irregular e doutrina da proteção integral",
+        "terms": [
+          "doutrina da protecao integral",
+          "doutrina da situacao irregular",
+          "doutrina da situacao irregular e doutrina da protecao integral"
+        ]
+      },
+      "principios no estatuto da crianca e do adolescente": {
+        "label": "3.Princípios no Estatuto da Criança e do Adolescente",
+        "terms": [
+          "art 100 paragrafo unico",
+          "art 12216 do eca",
+          "principios no estatuto da crianca e do adolescente"
+        ]
+      },
+      "medidas de protecao e acolhimento": {
+        "label": "4.Medidas de proteção e acolhimento",
+        "terms": [
+          "acolhimento",
+          "medidas de protecao e acolhimento",
+          "medidas protetivas"
+        ]
+      },
+      "adocao familia natural extensa e substituta": {
+        "label": "5.Adoção, família natural, extensa e substituta",
+        "terms": [
+          "adocao",
+          "adocao e destituicao do poder familiar",
+          "adocao familia natural extensa e substituta",
+          "adocao tutela e guarda",
+          "apadrinhamento",
+          "especies de adocao",
+          "estagio de convivencia",
+          "habilitacao e cadastro para adocao",
+          "licenca paternidade ou maternidade",
+          "medidas pertinentes aos pais ou responsavel",
+          "poder familiar",
+          "prioridade no cadastro de adocao",
+          "sigilo sobre nascimento consentimento retratacao e arrependimento",
+          "toque de recolher"
+        ]
+      },
+      "primeira infancia": {
+        "label": "6.Primeira Infância",
+        "terms": [
+          "alteracoes promovidas no eca",
+          "definicoes e analises",
+          "primeira infancia"
+        ]
+      },
+      "afastamento do agressor da moradia da crianca ou adolescente depoimento especial e veca": {
+        "label": "7. Afastamento do agressor da moradia da criança ou adolescente, depoimento especial e VECA",
+        "terms": [
+          "depoimento sem dano ou depoimento especial"
+        ]
+      },
+      "direito a educacao": {
+        "label": "8.Direito à educação",
+        "terms": [
+          "direito a educacao",
+          "direito a educacao no eca",
+          "educacao escolar"
+        ]
+      },
+      "conselho tutelar e prevencao": {
+        "label": "9.Conselho Tutelar e prevenção",
+        "terms": [
+          "conselho tutelar",
+          "conselho tutelar e prevencao"
+        ]
+      },
+      "acesso a justica da infancia e juventude": {
+        "label": "10.Acesso à Justiça da Infância e Juventude",
+        "terms": [
+          "acesso a justica da infancia e juventude",
+          "assistencia judiciaria"
+        ]
+      },
+      "ato infracional": {
+        "label": "11. Ato infracional",
+        "terms": [
+          "acao socioeducativa",
+          "ato infracional",
+          "conceitos do eca",
+          "contagem dos prazos do eca",
+          "evolucao historica",
+          "execucao das medidas socioeducativas",
+          "medidas aplicaveis a criancas e adolescentes",
+          "medidas socioeducativas em especie",
+          "prazo e duracao das medidas socioeducativas",
+          "prescricao da pretensao socioeducativa",
+          "uso de algemas e transporte em veiculo policial"
+        ]
+      }
+    },
+    "execucao_penal": {
+      "execucao penal a introducao": {
+        "label": "1.Execução Penal / a.Introdução",
+        "terms": [
+          "agravo em execucao",
+          "autorizacao de saida",
+          "execucao penal",
+          "faltas disciplinares",
+          "incidentes da execucao",
+          "livramento condicional",
+          "prazo para definicao do estabelecimento adequado",
+          "progressao de regime",
+          "regimes de cumprimento de pena",
+          "regressao",
+          "remicao",
+          "transferencia emergencial"
+        ]
+      },
+      "b principios": {
+        "label": "b.Princípios",
+        "terms": []
+      },
+      "c partes": {
+        "label": "c.Partes",
+        "terms": []
+      },
+      "d direitos e deveres": {
+        "label": "d.Direitos e Deveres",
+        "terms": []
+      },
+      "e faltas disciplinares": {
+        "label": "e.Faltas Disciplinares",
+        "terms": [
+          "faltas disciplinares"
+        ]
+      },
+      "f regimes de cumprimento de pena": {
+        "label": "f.Regimes de Cumprimento de Pena",
+        "terms": [
+          "regimes de cumprimento de pena"
+        ]
+      },
+      "g progressao de regime": {
+        "label": "g.Progressão de Regime",
+        "terms": [
+          "progressao de regime"
+        ]
+      },
+      "h regressao": {
+        "label": "h.Regressão",
+        "terms": [
+          "regressao"
+        ]
+      },
+      "i remicao": {
+        "label": "i.Remição",
+        "terms": [
+          "remicao"
+        ]
+      },
+      "j autorizacao de saida": {
+        "label": "j.Autorização de Saída",
+        "terms": [
+          "autorizacao de saida"
+        ]
+      },
+      "k livramento condicional": {
+        "label": "k.Livramento Condicional",
+        "terms": [
+          "livramento condicional"
+        ]
+      },
+      "l incidentes da execucao": {
+        "label": "l.Incidentes da Execução",
+        "terms": [
+          "incidentes da execucao"
+        ]
+      },
+      "m agravo em execucao": {
+        "label": "m.Agravo em Execução",
+        "terms": [
+          "agravo em execucao"
+        ]
+      },
+      "n prazo para definicao do estabelecimento adequado": {
+        "label": "n.Prazo para definição do estabelecimento adequado",
+        "terms": [
+          "prazo para definicao do estabelecimento adequado"
+        ]
+      },
+      "o transferencia emergencial": {
+        "label": "o.Transferência emergencial",
+        "terms": [
+          "transferencia emergencial"
+        ]
+      }
+    },
+    "legislacao_penal_especial": {
+      "crimes hediondos": {
+        "label": "1. Crimes Hediondos",
+        "terms": [
+          "crime hediondo",
+          "crimes hediondos",
+          "lei 8 072",
+          "lei 8072",
+          "lei n 8 072"
+        ]
+      },
+      "lei de tortura": {
+        "label": "2.Lei de Tortura",
+        "terms": [
+          "crime de tortura",
+          "lei 9 455",
+          "lei 9455",
+          "lei de tortura",
+          "lei n 9 455",
+          "tortura"
+        ]
+      },
+      "estatuto do desarmamento": {
+        "label": "3.Estatuto do Desarmamento",
+        "terms": [
+          "causas de aumento de pena",
+          "crimes em especie",
+          "estatuto do desarmamento",
+          "lei n 15 306",
+          "pontos importantes do estatuto do desarmamento",
+          "sistema nacional de armas sinarm"
+        ]
+      },
+      "lei de organizacao criminosa": {
+        "label": "4.Lei de Organização Criminosa",
+        "terms": [
+          "capitulo 01 da organizacao criminosa",
+          "lei 12 850",
+          "lei 12850",
+          "lei de organizacao criminosa",
+          "organizacao criminosa",
+          "organizacoes criminosas"
+        ]
+      },
+      "crime de transito": {
+        "label": "5.Crime de Trânsito",
+        "terms": [
+          "crime de transito",
+          "delitos em especies",
+          "infracao administrativa",
+          "substituicao da pena privativa de liberdade por restritiva de direitos"
+        ]
+      },
+      "lei antiterrorismo": {
+        "label": "6.Lei Antiterrorismo",
+        "terms": [
+          "lei antiterrorismo"
+        ]
+      },
+      "lavagem de capitais": {
+        "label": "7.Lavagem de Capitais",
+        "terms": [
+          "lavagem de capitais",
+          "lei 9 613 de 1998"
+        ]
+      },
+      "lei de drogas lei 11 343 06": {
+        "label": "8.Lei de Drogas - Lei 11.343/06",
+        "terms": [
+          "conceito de droga",
+          "droga",
+          "lei 11 343",
+          "lei 11343",
+          "lei de drogas",
+          "lei de drogas lei 11 343",
+          "trafico de drogas",
+          "trafico de entorpecentes"
+        ]
+      },
+      "lei de abuso de autoridade lei 13 869 19": {
+        "label": "9.Lei de Abuso de Autoridade - Lei 13.869/19",
+        "terms": [
+          "lei de abuso de autoridade lei 13 869"
+        ]
+      },
+      "lei do racismo lei 7 716 89": {
+        "label": "10.Lei do Racismo - Lei 7.716/89",
+        "terms": [
+          "artigos da lei",
+          "homotransfobia",
+          "introducao e contexto historico",
+          "lei do racismo lei 7 716"
+        ]
+      },
+      "lei maria da penha": {
+        "label": "11.Lei Maria da Penha",
+        "terms": [
+          "aplicacao da lei maria da penha",
+          "artigo 10 da lei maria da penha",
+          "artigo 5 da lei maria da penha",
+          "artigo 6 da lei maria da penha",
+          "artigo 7da lei maria da penha",
+          "disposicoes finais",
+          "lei maria da penha",
+          "medidas protetivas de urgencia",
+          "nomenclatura e historico",
+          "observacoes finais",
+          "providencias a serem adotadas pela autoridade policial",
+          "relevantes informativos de jurisprudencia",
+          "sumulas e jurisprudencia dos tribunais superiores"
+        ]
+      },
+      "lei de crimes ambientais lei 9 605 98": {
+        "label": "12.Lei de Crimes Ambientais - Lei 9.605/98",
+        "terms": [
+          "crimes ambientais e principio da insignificancia",
+          "dos crimes contra o meio ambiente",
+          "lei de crimes ambientais lei 9 605"
+        ]
+      },
+      "lei da prisao temporaria": {
+        "label": "13. Lei da Prisão Temporária",
+        "terms": [
+          "lei 7 960",
+          "lei 7960",
+          "lei da prisao temporaria",
+          "lei n 7 960",
+          "prisao temporaria"
+        ]
+      },
+      "lei dos crimes contra a ordem tributaria lei 8 137 90": {
+        "label": "14.Lei dos Crimes contra a Ordem Tributária - Lei 8.137/90",
+        "terms": [
+          "competencia para processamento e julgamento",
+          "denuncia nos crimes societarios",
+          "estudo dos delitos",
+          "extincao da punibilidade pelo pagamento",
+          "inexigibilidade de conduta diversa",
+          "lei dos crimes contra a ordem tributaria lei 8 137",
+          "natureza dos delitos",
+          "principio da insignificancia",
+          "prisao nos crimes contra a ordem tributaria",
+          "relacao entre instancia administrativa e penal",
+          "responsabilidade penal das pessoas juridicas",
+          "suspensao da pretensao punitiva"
+        ]
+      },
+      "lei de interceptacao telefonica": {
+        "label": "15.Lei de Interceptação Telefônica",
+        "terms": [
+          "acesso a protecao das comunicacoes interceptadas",
+          "acesso ao telefone celular pela autoridade policial",
+          "aspectos procedimentais da interceptacao telefonica",
+          "captacao ambiental",
+          "distincoes importantes",
+          "exploracao de dados interceptados para fins nao penais",
+          "finalidade da interceptacao telefonica",
+          "hipoteses de nao cabimento interceptacao telefonica e captacao ambiental",
+          "lei de interceptacao telefonica",
+          "quebra do sigilo de dados telefonicos",
+          "regras processuais e cautelares da interceptacao telefonica",
+          "sigilo das correspondencia das comunicacoes telegraficas de dados e das comunicacoes telefonicas",
+          "uso de prova emprestada contra partes que nao participaram do contraditorio original"
+        ]
+      },
+      "lei n 2 889 1956 genocidio": {
+        "label": "16.Lei nº 2.889/1956 — Genocídio",
+        "terms": [
+          "genocidio",
+          "lei n 2 889",
+          "nocoes essenciais"
+        ]
+      },
+      "lei do bullying e do cyberbullying lei 14 811 2024 171": {
+        "label": "17.Lei do Bullying e do Cyberbullying (Lei 14.811/2024)171",
+        "terms": [
+          "alteracoes feitas em outras legislacoes",
+          "crime de intimidacao sistematica bullying",
+          "crime de intimidacao sistematica virtual cyberbullying",
+          "intimidacao sistematica bullying",
+          "intimidacao sistematica virtual cyberbullying",
+          "lei do bullying e do cyberbullying lei 14 811"
+        ]
+      },
+      "estatuto da crianca e do adolescente": {
+        "label": "18.Estatuto da Criança e do Adolescente",
+        "terms": [
+          "art 190 f",
+          "ato infracional",
+          "constituicao federal",
+          "crianca e adolescente",
+          "disposicoes gerais atualizadas em 2026",
+          "dos crimes",
+          "estatuto da crianca e do adolescente",
+          "infiltracao de agentes",
+          "ronda virtual"
+        ]
+      },
+      "lei henry borel": {
+        "label": "19. Lei Henry Borel",
+        "terms": [
+          "lei henry borel",
+          "medidas protetivas de urgencia"
+        ]
+      },
+      "marco legal do combate ao crime organizado lei raul jungmann lei n 15 358 2026": {
+        "label": "20. Marco Legal do Combate ao Crime Organizado / Lei Raul Jungmann (Lei nº 15.358/2026)",
+        "terms": [
+          "lei raul jungmann lei n 15 358",
+          "marco legal do combate ao crime organizado"
+        ]
+      },
+      "a introducao b aplicacao e alcance c objetivo da lei d relacao com outras leis": {
+        "label": "a. Introdução / b. Aplicação e Alcance / c. Objetivo da Lei / d. Relação com outras Leis",
+        "terms": []
+      },
+      "e mudancas trazidas pela lei": {
+        "label": "e. Mudanças trazidas pela Lei",
+        "terms": []
+      },
+      "f do atendimento policial g medidas protetivas de urgencia": {
+        "label": "f. Do atendimento policial / g. Medidas protetivas de Urgência",
+        "terms": [
+          "medidas protetivas de urgencia"
+        ]
+      },
+      "h competencia judicial": {
+        "label": "h. Competência Judicial",
+        "terms": []
+      },
+      "i delitos previstos na lei": {
+        "label": "i. Delitos previstos na Lei",
+        "terms": []
+      },
+      "j dia nacional de combate a violencia domestica e": {
+        "label": "j. Dia Nacional de Combate à Violência Doméstica e",
+        "terms": [
+          "dia nacional de combate a violencia domestica e",
+          "lei 11 340",
+          "lei 11340",
+          "lei maria da penha",
+          "violencia domestica"
+        ]
+      }
+    }
+  }
+}
