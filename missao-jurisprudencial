@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jurisprudências da missão | Delta Juris</title>
+<style>
+:root{color-scheme:dark;--bg:#0c1320;--panel:#131e2e;--line:#29374a;--ink:#edf2f8;--muted:#aab9cc;--accent:#e9bb70;--blue:#8dc7f6}
+[hidden]{display:none!important}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+header{border-bottom:1px solid var(--line);background:#0b1523}.top{max-width:1100px;margin:auto;padding:16px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:750;letter-spacing:.035em;color:var(--accent)}
+main{max-width:1100px;margin:auto;padding:28px 24px 50px}h1{font-size:clamp(26px,4vw,36px);line-height:1.17;margin:0 0 16px;letter-spacing:-.03em}h2{font-size:19px;margin:12px 0}h3{font-size:17px;margin:8px 0}
+.panel,.record{border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:18px;margin:0 0 14px}.summary{border-left:4px solid var(--accent)}.muted{color:var(--muted);font-size:13px}
+.topics{padding-left:20px;margin:8px 0 0}.topics li{margin:6px 0}.note{color:#d4dfeb;background:#1d2734;border:1px solid var(--line);border-radius:9px;padding:12px 14px;margin:14px 0}
+.controls{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end}.control{flex:1 1 210px;min-width:0}.control label{display:block;font-size:13px;color:var(--muted);margin-bottom:5px}select,button{font:inherit;color:var(--ink);border:1px solid var(--line);background:#152235;border-radius:8px;padding:9px 12px}select{width:100%}button{cursor:pointer}button:disabled{opacity:.4;cursor:not-allowed}
+.chip{display:inline-block;border:1px solid var(--line);border-radius:6px;padding:3px 7px;margin:0 6px 5px 0;font-size:12px;color:var(--muted)}.pending{border-color:#65502d;color:#f0c986}.verified{border-color:#345e43;color:#9ae6b4}.actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:12px}.pager{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-top:16px}.empty{padding:20px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:10px}.attention{color:#f0c986}footer{border-top:1px solid var(--line);margin-top:30px;padding-top:12px;color:var(--muted);font-size:12px}
+@media(max-width:640px){main{padding:20px 13px}.top{padding:12px 14px;flex-wrap:wrap}.panel,.record{padding:14px}}
+</style>
+<script src="mission-juris-17.9.28.js" defer></script>
+</head>
+<body>
+<header><div class="top"><a class="brand" href="./">DELTA JURIS</a><a href="banco-jurisprudencial.html">Banco jurisprudencial completo</a></div></header>
+<main>
+<h1>Jurisprudências da missão</h1>
+<section class="panel summary" aria-label="Assuntos da missão">
+ <h2 id="subject">Consultando matéria…</h2>
+ <ul class="topics" id="topics"></ul>
+ <p class="muted" id="coverage"></p>
+</section>
+<div class="note">Seleção por termos identificados na fonte oficial. Correspondência temática automática não comprova que o entendimento esteja vigente ou juridicamente revisado. Confira a situação da revisão e o documento oficial.</div>
+<section class="controls panel" id="controls" hidden aria-label="Filtros dentro da missão">
+ <div class="control"><label for="topicFilter">Assunto da tarefa</label><select id="topicFilter"><option value="">Todos os assuntos da tarefa</option></select></div>
+ <div class="control"><label for="reviewFilter">Revisão jurídica</label><select id="reviewFilter"><option value="">Todos os registros selecionados</option><option value="verificado">Somente revisados</option></select></div>
+</section>
+<h2 id="resultCount" role="status" aria-live="polite">Carregando seleção temática…</h2>
+<div id="results"></div>
+<div class="pager" id="pager" hidden><button type="button" id="prev">Anterior</button><span class="muted" id="page"></span><button type="button" id="next">Próxima</button></div>
+<footer>Registros do banco jurisprudencial Delta Juris, indexados a partir das fontes oficiais. O inteiro teor prevalece.</footer>
+</main>
+<script>
+document.addEventListener("DOMContentLoaded", async () => {
+"use strict";
+const $=id=>document.getElementById(id), api=window.DeltaJurisMission;
+const el=(tag,value,cls)=>{const n=document.createElement(tag);if(value!=null)n.textContent=value;if(cls)n.className=cls;return n;};
+const format=n=>Number(n).toLocaleString("pt-BR");
+const fmtDate=v=>/^\d{4}-\d{2}-\d{2}$/.test(v||"")?v.split("-").reverse().join("/"):"Não informada";
+const pageSize=25;
+let rows=[],topicRows=[],current=0,requested=null,scope=null;
+function empty(message){$("results").replaceChildren(el("div",message,"empty"));}
+function addLink(parent,value,title){const url=api.officialLink(value);if(!url)return;const a=el("a",title);a.href=url;a.target="_blank";a.rel="noopener noreferrer";parent.append(a);}
+function card(entry){
+ const r=entry.row, box=el("article",null,"record"), tags=el("div");
+ tags.append(el("span",r.tribunal||"Tribunal","chip"),el("span",r.assunto||"Assunto do banco","chip"),el("span",r.status==="verificado"?"Revisado juridicamente":"Revisão pendente",r.status==="verificado"?"chip verified":"chip pending"));
+ box.append(tags,el("h3",r.titulo||r.processo||r.id));
+ box.append(el("p",(r.processo||r.id)+" · "+(r.orgao_julgador||"Órgão não informado"),"muted"));
+ box.append(el("p","Relatoria: "+(r.relator||"Não informada")+" · Publicação: "+fmtDate(r.data_publicacao),"muted"));
+ box.append(el("p","Assunto(s) da missão: "+entry.match.topics.join("; ")));
+ box.append(el("p","Termos encontrados na indexação: "+entry.match.terms.join("; "),"muted"));
+ if(r.status==="verificado"){
+  if(r.tese)box.append(el("p","Tese: "+r.tese));
+  if(r.resumo)box.append(el("p","Resumo: "+r.resumo));
+  if(r.exemplo)box.append(el("p","Exemplo: "+r.exemplo));
+ }
+ const actions=el("div",null,"actions");
+ addLink(actions,r.inteiro_teor,"Consultar inteiro teor");addLink(actions,r.consulta_oficial,"Pesquisar no tribunal");addLink(actions,r.fonte?.url,"Fonte oficial");box.append(actions);return box;
+}
+function render(){
+ let items=rows.filter(e=>(!$("topicFilter").value||e.match.topics.includes($("topicFilter").value))&&(!$("reviewFilter").value||e.row.status===$("reviewFilter").value));
+ if(requested)items=items.filter(e=>e.row.id===requested);
+ const pages=Math.max(1,Math.ceil(items.length/pageSize)); current=Math.max(0,Math.min(current,pages-1));
+ $("resultCount").textContent=format(items.length)+" acórdão(s) da seleção";
+ $("results").replaceChildren();
+ if(!items.length)empty(requested?"O julgado solicitado não consta mais nesta seleção.":"Nenhum julgado atende aos filtros desta tarefa.");
+ else for(const row of items.slice(current*pageSize,(current+1)*pageSize))$("results").append(card(row));
+ $("controls").hidden=Boolean(requested)||!rows.length;$("pager").hidden=items.length<=pageSize;
+ $("page").textContent="Página "+(current+1)+" de "+pages;$("prev").disabled=current===0;$("next").disabled=current>=pages-1;
+}
+function topicDisplay(items){$("topics").replaceChildren();for(const t of items)$("topics").append(el("li",t.label+(t.indexed==null?"":t.indexed?" — "+format(t.count)+" correspondência(s)":" — sem termos indexados"),t.indexed===false?"attention":""));}
+try{
+ if(!api)throw Error("Integração não carregada.");
+ scope=api.queryFromURL(location.href);requested=scope.record;
+ topicDisplay(scope.topics.map(label=>({label})));
+ if(!scope.slug||!scope.topics.length){
+  $("subject").textContent="Missão não identificada";$("resultCount").textContent="Seleção ausente";
+  empty("Abra esta página pelo cartão de jurisprudência da Missão do dia. Nenhum resultado genérico foi exibido.");return;
+ }
+ const b=await api.load(scope.slug);
+ if(b.kind!=="ready"){
+  $("subject").textContent=b.meta?.nome||"Matéria sem indexação";$("resultCount").textContent="Sem seleção temática disponível";
+  empty(b.reason);return;
+ }
+ $("subject").textContent=b.meta.nome;
+ const matching=api.match(b.index,scope.topics);topicRows=matching.perTopic;topicDisplay(topicRows);
+ const coverage="Índice: "+format(b.index.indexed)+" de "+format(b.index.total)+" acórdãos da matéria examinados";
+ $("coverage").textContent=coverage+(b.index.indexed<b.index.total?" — indexação parcial.":"")+".";
+ if(!matching.rows.length){
+  $("resultCount").textContent="0 acórdãos com correspondência temática";
+  empty("Nenhum julgado da matéria corresponde aos termos indexados desses assuntos. Não foram incluídas decisões genéricas.");return;
+ }
+ // Sempre lê os registros reais e a revisão atual do banco. O índice contém apenas referências.
+ const bank=await api.loadBank(scope.slug);
+ if(bank.meta.total!==b.index.total)$("coverage").textContent+=" O banco já possui "+format(bank.meta.total)+" registros; a próxima indexação atualizará a cobertura.";
+ const byId=new Map(bank.rows.filter(r=>r?.disciplina_id===scope.slug).map(r=>[r.id,r]));
+ rows=matching.rows.filter(m=>byId.has(m.id)).map(m=>({match:m,row:byId.get(m.id)}));
+ if(rows.length<matching.rows.length)$("coverage").textContent+=" Alguns registros do índice não estão mais na matéria atual e foram omitidos.";
+ if(requested){
+  const a=el("a","Ver todos os julgados da tarefa");a.href=api.missionURL(scope.slug,scope.topics);$("coverage").after(a);
+ }
+ for(const t of topicRows){const option=el("option",t.label);option.value=t.label;$("topicFilter").append(option);}
+ for(const id of ["topicFilter","reviewFilter"])$(id).addEventListener("change",()=>{current=0;render();});
+ $("prev").addEventListener("click",()=>{current--;render();$("resultCount").scrollIntoView({block:"start"});});
+ $("next").addEventListener("click",()=>{current++;render();$("resultCount").scrollIntoView({block:"start"});});
+ render();
+}catch(e){
+ $("subject").textContent=$("subject").textContent==="Consultando matéria…"?"Índice temático indisponível":$("subject").textContent;
+ $("resultCount").textContent="Não foi possível carregar a seleção";
+ empty("Execute ou aguarde o workflow Delta Juris - Indexar assuntos das missoes e a publicação do GitHub Pages. Nenhum julgado genérico foi exibido.");
+}
+});
+</script>
+</body>
+</html>
