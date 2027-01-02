@@ -3,33 +3,62 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '30 22 * * *'
+
 permissions:
   contents: write
+
 concurrency:
   group: delta-juris-indexar-missoes
   cancel-in-progress: false
+
 jobs:
   indexar:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
+          ref: main
           fetch-depth: 0
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      - name: Indexar acórdãos por assunto programado
-        run: python scripts/indexar_missoes.py
-      - name: Publicar somente o indice tematico
+
+      - name: Indexar e publicar somente o indice tematico
+        shell: bash
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/missoes-juris/
-          if git diff --cached --quiet; then
-            echo "Sem alterações"
-          else
+
+          for tentativa in 1 2 3; do
+            echo "Tentativa ${tentativa}/3"
+            # Atualiza apenas a cópia temporária criada para este job.
+            git fetch origin refs/heads/main:refs/remotes/origin/main
+            git reset --hard refs/remotes/origin/main
+            base=$(git rev-parse HEAD)
+
+            python scripts/indexar_missoes.py
+            git add -- data/missoes-juris/
+            if git diff --cached --quiet; then
+              echo "Sem alterações no índice."
+              exit 0
+            fi
+
             git commit -m "Atualizar índice temático das missões do Delta Study"
-            git pull --rebase origin main
-            git push origin HEAD:main
-          fi
+            if git push origin HEAD:refs/heads/main; then
+              echo "Índice publicado no repositório."
+              exit 0
+            fi
+
+            git fetch origin refs/heads/main:refs/remotes/origin/main
+            if [ "$(git rev-parse refs/remotes/origin/main)" = "$base" ]; then
+              echo "::error::Falha no push sem mudança na main. Confira permissões e logs."
+              exit 1
+            fi
+
+            echo "::warning::A main mudou durante a indexação. O índice será recalculado sobre a versão mais recente."
+          done
+
+          echo "::error::A main mudou nas três tentativas. Nenhuma publicação forçada foi realizada."
+          exit 1
